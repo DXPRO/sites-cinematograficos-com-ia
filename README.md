@@ -17,7 +17,7 @@ A conta é esta:
 
 Cada receita traz roteiro em cinco cenas, estrutura da página, direção visual, mídia necessária, cuidados com celular e acessibilidade, prompt completo para colar na IA e checklist de aceite. Não é só um nome bonito numa lista.
 
-Quer ver funcionando antes de baixar qualquer coisa? A [demonstração pública](https://2base64.org/sites-cinematograficos/) tem busca real sobre os 640 modelos, com filtro por segmento, estrutura e força da combinação.
+Quer ver funcionando antes de baixar qualquer coisa? A [demonstração pública](https://2base64.org/sites-cinematograficos/) tem busca real sobre os 640 modelos, com filtro por segmento, estrutura e força da combinação. E a [Casa Navalha](https://2base64.org/modelo-barbearia/) mostra um modelo único aplicado até o fim: barbearia fictícia com entrar no lugar, filme na rolagem, serviços e agendamento em prévia.
 
 ## Sendo direto sobre o que tem aqui
 
