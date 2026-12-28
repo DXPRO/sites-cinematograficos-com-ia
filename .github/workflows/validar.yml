@@ -1,0 +1,38 @@
+name: Validar catálogo
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Conferir sintaxe dos scripts
+        run: python -m py_compile scripts/gerar_catalogo.py scripts/gerar_demos.py scripts/modelos.py site-demonstracao/gerar-dados.py
+
+      - name: Regerar catálogo e demonstrações
+        run: |
+          python scripts/gerar_catalogo.py
+          python scripts/gerar_demos.py
+          python site-demonstracao/gerar-dados.py
+
+      - name: Validar a promessa dos 640 modelos
+        run: python scripts/modelos.py validar
+
+      - name: Rodar testes
+        run: python -m unittest discover -s testes -v
+
+      - name: Conferir se a geração está atualizada
+        run: git diff --exit-code
