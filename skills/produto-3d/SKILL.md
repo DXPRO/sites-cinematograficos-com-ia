@@ -1,0 +1,40 @@
+---
+name: produto-3d
+description: Cria página com produto 3D giratório, produto que se abre em camadas, configurador visual ou cena interativa de objeto no navegador. Use para produto premium, equipamento, embalagem, peça, veículo, imóvel em miniatura e qualquer objeto que precise ser inspecionado antes da compra.
+---
+
+# Produto 3D
+
+3D bom coloca um objeto grande no centro, com luz boa, respondendo à mão do visitante. 3D ruim coloca uma forma girando atrás de texto e chama isso de inovação. Se o modelo ficar pior que uma foto boa, use foto boa.
+
+Leia primeiro `../criar-site-cinematografico/SKILL.md` e a receita escolhida no catálogo.
+
+## Um objeto, grande e bem iluminado
+
+O objeto principal ocupa metade da tela ou mais na abertura. Fundo com cor ou brilho que recorte a silhueta. Luz de ambiente, uma luz principal forte e um contorno colorido discreto costumam resolver mais que detalhe de modelagem.
+
+Título, preço, condição e botão são HTML de verdade ao redor da cena. Texto desenhado dentro do 3D só quando o efeito exigir, mantendo o mesmo conteúdo acessível fora da cena.
+
+## De onde vem o objeto
+
+Use nesta ordem: modelo real do produto fornecido pelo dono, objeto simples construído em código quando a forma permite, sequência de fotos em volta do produto, foto forte com detalhe ampliável. Garrafa, lata, caixa, cartão, estojo e anel costumam funcionar em código. Rosto, comida complexa e produto com textura crítica pedem foto ou modelo de verdade.
+
+Nunca entregue uma massa aproximada chamando de produto. Cor, material, medida, fecho, rótulo e acessório precisam bater com o que chega na caixa do cliente.
+
+## Interação que ensina
+
+Arrastar gira. Pinçar ou rolar com controle claro aproxima. Botões levam a ângulos importantes. Pontos de detalhe abrem explicação curta sem sair da cena. Variação real muda cor, tamanho ou acabamento e atualiza o resumo da escolha.
+
+No celular, o dedo sobre o objeto gira o objeto, mas a página ainda precisa rolar. Deixe área clara fora do objeto ou botão de continuar. Página presa dentro do 3D perde cliente.
+
+Um único valor suavizado deve mandar em giro, câmera, luz e texto quando a cena for guiada por rolagem. Voltar a rolagem precisa desfazer o caminho sem salto.
+
+## Desempenho e reserva
+
+A primeira tela mostra pôster, título e botão antes do 3D carregar. Reduza nitidez e efeito em aparelho fraco. Pause a cena fora da tela e quando a aba estiver escondida. Sem WebGL, com erro de contexto gráfico ou com menos movimento ligado, mostre fotos e o mesmo conteúdo de decisão.
+
+Informe o peso total do que a página baixa. Modelo bonito que demora a abrir no celular comum não está pronto para vender.
+
+## Confira pelo pior ângulo
+
+Capture abertura, giro, detalhe, variação e fechamento no computador e no celular. Olhe o objeto pelo ângulo menos favorável: buraco, face preta, brilho estourado, texto cortado e peça flutuando reprovam a cena. Toque, teclado e leitor de tela precisam alcançar detalhe, variação e botão.

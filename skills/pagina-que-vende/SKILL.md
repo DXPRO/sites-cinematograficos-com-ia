@@ -1,0 +1,44 @@
+---
+name: pagina-que-vende
+description: Cria página direta de vendas, landing page para anúncio, página de oferta com preço e página de captação em português, com prova verdadeira, condição sem letra miúda e botão claro. Use quando a pessoa precisa converter, vender, captar pedido ou agendamento sem rodeio visual.
+---
+
+# Página que vende
+
+Página de vendas não é concurso de efeito. É uma conversa curta com quem já tem um problema e quer saber se você resolve, quanto custa, qual é o risco e qual é o próximo passo.
+
+Leia primeiro `../criar-site-cinematografico/SKILL.md` e a receita escolhida no catálogo.
+
+## Primeira tela decide
+
+A primeira tela diz o que é, para quem é, qual prova sustenta e qual botão apertar. Se a pessoa precisar rolar para descobrir o que você vende, a página já perdeu gente boa.
+
+Foto ou vídeo curto do produto ou serviço real ajuda quando prova alguma coisa. Sem mídia boa, tipografia forte, cor bem usada e prova clara vencem imagem genérica.
+
+## Oferta sem maquiagem
+
+Preço, taxa, prazo, garantia, área atendida, forma de pagamento e limite da oferta entram antes do formulário. Escassez só entra se for real e conferível. Contagem regressiva falsa, vaga inventada e desconto que nunca existiu destroem confiança e podem virar problema para o negócio.
+
+Benefício precisa de prova perto. Em vez de prometer resultado solto, mostre processo, trabalho entregue autorizado, avaliação verdadeira, equipe identificada ou número com fonte e período.
+
+Diga também para quem não é, quando isso evitar cliente errado. Página honesta filtra antes do WhatsApp e economiza tempo dos dois lados.
+
+## Como funciona em três passos
+
+Explique o caminho em três passos que uma pessoa leiga entende: como começa, o que acontece no meio e como termina. Cada passo diz o que o cliente faz e o que a empresa faz. Surpresa no meio do caminho é onde a venda morre.
+
+## Formulário curto e erro humano
+
+Peça só o dado necessário para o próximo passo. Rótulo visível em cada campo, erro específico abaixo do campo e valores preservados quando algo falhar. Não bloqueie colar telefone ou código. Aceite formato com espaço, hífen e parênteses.
+
+Formulário precisa enviar de verdade e confirmar o recebimento. Se for prévia, diga que é prévia. Nunca mostre confirmação de agendamento, compra ou reserva que não aconteceu.
+
+## Movimento com função
+
+Entrada única, botão que responde ao toque e pergunta frequente abrindo sem pular a página já bastam na maioria dos casos. Movimento que atrasa preço, botão ou leitura sai da página.
+
+No celular, botão alcançável com o polegar, preço legível sem zoom e barra fixa sem esconder conteúdo importante. Com menos movimento ligado, a oferta continua completa.
+
+## Confira como cliente apressado
+
+Abra no celular e tente decidir em menos de um minuto: o que é, para quem é, quanto custa ou qual é a condição, qual é a prova e onde clica. Depois teste formulário com dado errado, botão principal, links e captura de computador e celular. Se alguma resposta depender de explicação sua fora da página, a página ainda não terminou o trabalho.
