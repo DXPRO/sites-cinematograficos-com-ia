@@ -1,8 +1,9 @@
 (function () {
   "use strict";
 
-  var catalogo = window.CATALOGO_MODELOS || { modelos: [] };
-  var modelos = catalogo.modelos || [];
+  var modelos = [];
+  var buscaIniciada = false;
+  var carregandoDados = null;
   var limiteAtual = 24;
   var resultadosAtuais = modelos.slice();
 
@@ -186,17 +187,40 @@
     }
   }
 
-  preencherSelect(campoSegmento, valoresUnicos("segmento"));
-  preencherSelect(campoEstrutura, valoresUnicos("estrutura"));
+  function iniciarBusca() {
+    if (buscaIniciada) return;
+    buscaIniciada = true;
+    preencherSelect(campoSegmento, valoresUnicos("segmento"));
+    preencherSelect(campoEstrutura, valoresUnicos("estrutura"));
+    atualizar(true);
+  }
+
+  function carregarDados() {
+    if (buscaIniciada) return Promise.resolve();
+    if (carregandoDados) return carregandoDados;
+    carregandoDados = new Promise(function (resolve, reject) {
+      var script = document.createElement("script");
+      script.src = "dados.js";
+      script.onload = function () {
+        modelos = (window.CATALOGO_MODELOS || {}).modelos || [];
+        resultadosAtuais = modelos.slice();
+        iniciarBusca();
+        resolve();
+      };
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+    return carregandoDados;
+  }
 
   [campoTexto, campoSegmento, campoEstrutura, campoForca].forEach(function (campo) {
-    campo.addEventListener("input", function () { atualizar(true); });
-    campo.addEventListener("change", function () { atualizar(true); });
+    campo.addEventListener("input", function () { carregarDados().then(function () { atualizar(true); }); });
+    campo.addEventListener("change", function () { carregarDados().then(function () { atualizar(true); }); });
   });
 
   document.getElementById("filtros").addEventListener("submit", function (evento) {
     evento.preventDefault();
-    atualizar(true);
+    carregarDados().then(function () { atualizar(true); });
   });
 
   botaoLimpar.addEventListener("click", function () {
@@ -204,7 +228,7 @@
     campoSegmento.value = "";
     campoEstrutura.value = "";
     campoForca.value = "";
-    atualizar(true);
+    carregarDados().then(function () { atualizar(true); });
     campoTexto.focus();
   });
 
@@ -219,7 +243,7 @@
       campoSegmento.value = "";
       campoEstrutura.value = botao.getAttribute("data-estrutura");
       campoForca.value = "";
-      atualizar(true);
+      carregarDados().then(function () { atualizar(true); });
       document.getElementById("buscar").scrollIntoView({ behavior: "smooth", block: "start" });
       campoEstrutura.focus({ preventScroll: true });
     });
@@ -231,7 +255,7 @@
       campoSegmento.value = "";
       campoEstrutura.value = "";
       campoForca.value = botao.getAttribute("data-forca") || "";
-      atualizar(true);
+      carregarDados().then(function () { atualizar(true); });
       campoTexto.focus();
     });
   });
@@ -239,8 +263,10 @@
   document.querySelectorAll("[data-abrir-modelo]").forEach(function (botao) {
     botao.addEventListener("click", function () {
       var codigo = botao.getAttribute("data-abrir-modelo");
-      var modelo = modelos.filter(function (item) { return item.id === codigo; })[0];
-      if (modelo) abrirDetalhe(modelo);
+      carregarDados().then(function () {
+        var modelo = modelos.filter(function (item) { return item.id === codigo; })[0];
+        if (modelo) abrirDetalhe(modelo);
+      });
     });
   });
 
@@ -249,7 +275,18 @@
     if (evento.target === dialogo) fecharDetalhe();
   });
 
-  atualizar(true);
+  var secaoBusca = document.getElementById("buscar");
+  if ("IntersectionObserver" in window && secaoBusca) {
+    var observadorBusca = new IntersectionObserver(function (entradas) {
+      if (entradas[0].isIntersecting) {
+        carregarDados();
+        observadorBusca.disconnect();
+      }
+    }, { rootMargin: "900px 0px" });
+    observadorBusca.observe(secaoBusca);
+  } else {
+    carregarDados();
+  }
 
   var cenas = Array.prototype.slice.call(document.querySelectorAll(".cena"));
   var codigo = document.getElementById("historia-codigo");

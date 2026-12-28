@@ -31,6 +31,7 @@ REQUIRED_HEADINGS = [
     "## Movimento e interação",
     "## Mídia necessária",
     "## Celular, acessibilidade e velocidade",
+    "## Régua de qualidade antes de dizer pronto",
     "## Cuidado com a promessa",
     "## Prompt completo para colar na sua IA",
     "## Checklist de aceite",
@@ -160,6 +161,13 @@ def validate() -> list[str]:
                 errors.append(f"Seção ausente em {model['arquivo']}: {heading}")
         if "```text" not in text or "[NOME REAL DO NEGÓCIO]" not in text:
             errors.append(f"Prompt completo ausente: {model['arquivo']}")
+        for phrase in (
+            "360, 390, 768 e 1280",
+            "4,5 para 1",
+            "100 em Performance, Acessibilidade, Boas práticas e SEO",
+        ):
+            if phrase not in text:
+                errors.append(f"Régua de qualidade incompleta em {model['arquivo']}: {phrase}")
         if "\u2014" in text or "\u2013" in text:
             errors.append(f"Travessão encontrado: {model['arquivo']}")
 

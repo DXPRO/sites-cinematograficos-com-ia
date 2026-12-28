@@ -16,6 +16,14 @@ class PacoteTest(unittest.TestCase):
             self.assertIn("description:", text)
             self.assertNotIn("\u2014", text)
             self.assertNotIn("\u2013", text)
+            self.assertIn("Régua de qualidade obrigatória", text)
+            self.assertIn("360, 390, 768 e 1280", text)
+            self.assertIn("100 em Performance, Acessibilidade, Boas práticas e SEO", text)
+
+    def test_regua_de_qualidade(self):
+        doc = (ROOT / "docs/regua-de-qualidade.md").read_text(encoding="utf-8")
+        for phrase in ("360 pixels", "4,5 para 1", "3 vezes no celular", "mediana", "sem arredondar"):
+            self.assertIn(phrase, doc)
 
     def test_demos_sem_recurso_externo(self):
         demos = sorted((ROOT / "demos").glob("*.html"))

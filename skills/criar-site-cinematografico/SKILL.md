@@ -58,7 +58,7 @@ Regras de construção:
 - HTML semântico, título real da página, texto alternativo útil e foco de teclado visível.
 - Contraste de texto comum de pelo menos 4,5 para 1 sobre o fundo real.
 - Alvo de toque de pelo menos 44 por 44 pixels.
-- Sem rolagem horizontal em 390 pixels de largura.
+- Sem rolagem horizontal em 360 e 390 pixels de largura. Topo, marca e botão cabem em uma linha no celular, com nome curto no botão quando o nome inteiro não couber.
 - Com menos movimento ligado, conteúdo, prova, preço e botão continuam acessíveis.
 - Imagem fora da primeira tela carrega depois, com espaço reservado para o layout não pular.
 - Biblioteca externa só com versão fixada e problema real para resolver. Sem biblioteca, a página ainda precisa funcionar no conteúdo principal.
@@ -80,8 +80,20 @@ Corrija primeiro o que bloqueia: mídia quebrada, texto cortado, botão escondid
 
 Se você não conseguir capturar ou abrir a página, diga isso com todas as letras. Não declare conferência visual que não aconteceu.
 
+
+## Régua de qualidade obrigatória
+
+Antes de dizer que está pronto, aplique a régua completa de `../../docs/regua-de-qualidade.md`. Resumo que não pode ser pulado:
+
+- Responsividade olhada em capturas de 360, 390, 768 e 1280 pixels: sem rolagem horizontal, sem texto cortado, sem botão quebrado em duas linhas sem necessidade, sem botão escondido atrás de barra fixa e sem dois botões iguais competindo na mesma tela.
+- Filme na rolagem contínuo, acompanhando o dedo do começo ao fim das cenas e voltando ao rolar para cima, testado cena por cena no celular. Seção longa demais, salto de cena ou cena em branco esperando imagem reprova.
+- Contraste calculado sobre o fundo real de cada texto e de cada botão, incluindo botão secundário, botão fixo, selo, preço e nota de rodapé. Texto comum com pelo menos 4,5 para 1, mirando 5 para 1 ou mais em texto pequeno e sobre foto.
+- PageSpeed e Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, no celular e no computador. Meça o endereço publicado quando existir, rode 3 vezes no celular e use a mediana. Leia as auditorias que falharam, corrija a causa e meça de novo.
+- Só afirme 100 em tudo citando endereço e número de execuções. Se ficar em 99, entregue 99 com o motivo. Nunca arredonde nota na conversa.
+- Entrega inclui capturas olhadas, notas medidas, pares de contraste principais e pendências. Conferência que não pôde ser feita é declarada, nunca omitida.
+
 ## Entrega
 
-Entregue o site funcionando, como abrir ou onde ele entrou no projeto, captura final de computador e celular, modelo escolhido e o que foi adaptado. Liste separadamente texto de exemplo, dado pendente e mídia que precisa ser produzida.
+Entregue o site funcionando, como abrir ou onde ele entrou no projeto, captura final de computador e celular, notas medidas de PageSpeed ou Lighthouse com endereço e número de execuções, pares de contraste principais, modelo escolhido e o que foi adaptado. Liste separadamente texto de exemplo, dado pendente e mídia que precisa ser produzida.
 
 Formulário que não envia nada se apresenta como prévia. Botão sem destino real não pode fingir agendamento, compra ou reserva concluída.

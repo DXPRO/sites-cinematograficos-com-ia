@@ -42,3 +42,15 @@ No celular, botão alcançável com o polegar, preço legível sem zoom e barra 
 ## Confira como cliente apressado
 
 Abra no celular e tente decidir em menos de um minuto: o que é, para quem é, quanto custa ou qual é a condição, qual é a prova e onde clica. Depois teste formulário com dado errado, botão principal, links e captura de computador e celular. Se alguma resposta depender de explicação sua fora da página, a página ainda não terminou o trabalho.
+
+
+## Régua de qualidade obrigatória
+
+Antes de dizer que está pronto, aplique a régua completa de `../../docs/regua-de-qualidade.md`. Resumo que não pode ser pulado:
+
+- Responsividade olhada em capturas de 360, 390, 768 e 1280 pixels: sem rolagem horizontal, sem texto cortado, sem botão quebrado em duas linhas sem necessidade, sem botão escondido atrás de barra fixa e sem dois botões iguais competindo na mesma tela.
+- Filme na rolagem contínuo, acompanhando o dedo do começo ao fim das cenas e voltando ao rolar para cima, testado cena por cena no celular. Seção longa demais, salto de cena ou cena em branco esperando imagem reprova.
+- Contraste calculado sobre o fundo real de cada texto e de cada botão, incluindo botão secundário, botão fixo, selo, preço e nota de rodapé. Texto comum com pelo menos 4,5 para 1, mirando 5 para 1 ou mais em texto pequeno e sobre foto.
+- PageSpeed e Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, no celular e no computador. Meça o endereço publicado quando existir, rode 3 vezes no celular e use a mediana. Leia as auditorias que falharam, corrija a causa e meça de novo.
+- Só afirme 100 em tudo citando endereço e número de execuções. Se ficar em 99, entregue 99 com o motivo. Nunca arredonde nota na conversa.
+- Entrega inclui capturas olhadas, notas medidas, pares de contraste principais e pendências. Conferência que não pôde ser feita é declarada, nunca omitida.
