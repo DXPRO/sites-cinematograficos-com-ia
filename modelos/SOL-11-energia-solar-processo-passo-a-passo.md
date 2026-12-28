@@ -1,0 +1,171 @@
+---
+id: "SOL-11"
+segmento: "Energia solar"
+estrutura: "Processo passo a passo"
+publico: "famílias e empresas cansadas da conta de luz"
+acao_principal: "Pedir um estudo"
+forca_da_combinacao: "forte"
+---
+
+# SOL-11: Energia solar: Processo passo a passo
+
+O caminho inteiro aparece em etapas claras, do primeiro contato até a entrega.
+
+## Para quem este modelo serve
+
+- **Segmento:** Energia solar
+- **Público:** famílias e empresas cansadas da conta de luz
+- **Desejo que a página precisa despertar:** entender quanto gera, quanto custa e quando se paga
+- **Oferta que a página apresenta:** estudo do telhado, projeto aprovado e instalação acompanhada
+- **Ação principal:** Pedir um estudo
+- **Prova que sustenta a página:** equipamentos reais, garantia, processo de homologação e contas somente autorizadas
+
+**Use quando:** Para serviço com medo de surpresa, prazo, obra, tratamento, curso ou implantação.
+
+**Evite quando:** Quando o processo é simples demais e a página vira burocracia visual.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por aplicativo mostrando geração real e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. A primeira etapa mostra como começar sem compromisso escondido.
+2. A avaliação explica o que será conferido antes de prometer.
+3. A execução aparece com responsáveis e cuidados reais.
+4. A conferência mostra como erro é pego antes da entrega.
+5. A entrega termina com garantia ou suporte real e botão para Pedir um estudo.
+
+## Estrutura da página
+
+1. **Primeiro contato.** Mostre painel solar captando a primeira luz do dia e deixe claro, em uma frase, que a oferta é estudo do telhado, projeto aprovado e instalação acompanhada.
+2. **Avaliação ou escolha.** Conecte a cena ao desejo real de famílias e empresas cansadas da conta de luz: entender quanto gera, quanto custa e quando se paga.
+3. **Execução.** Traga a prova sem enfeite: equipamentos reais, garantia, processo de homologação e contas somente autorizadas.
+4. **Conferência.** Explique condição, limite e próximo passo em linguagem simples. Não prometa zerar a conta nem retorno em prazo fixo sem estudo do consumo e da tarifa.
+5. **Entrega e próximo passo.** Feche com um único botão chamado "Pedir um estudo" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** painel solar captando a primeira luz do dia
+- **Composição:** Linha de caminho com etapas, imagem ou ícone por etapa e tempo estimado somente se for real.
+- **Assinatura deste modelo:** fundo texturizado com véu de leitura, blocos alternando alinhamento, botão principal em cor de ação única em toda a página.
+- **Paleta de partida:** fundo `#071827`, destaque `#facc15`, texto `#e0f2fe`.
+- **Tipografia de partida:** DM Serif Display nos títulos e DM Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Clareza para decidir, beleza para lembrar". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- telhado antes
+- instalação dos painéis
+- inversor em funcionamento
+- casa usando a energia
+
+### Detalhes que dão verdade à página
+
+- sol refletindo no vidro
+- cabo sendo conectado
+- aplicativo mostrando geração real
+- conta sendo comparada com período claro
+
+## Movimento e interação
+
+Rolagem acende etapa por etapa. Etapa concluída muda de estado sem esconder as próximas.
+
+Tocar em uma etapa para ver o que a pessoa precisa fazer e o que a empresa faz.
+
+Movimento bom explica, guia ou responde ao toque. Se ele só enfeita, corte. Página cansativa no celular perde cliente antes de mostrar a oferta.
+
+## Mídia necessária
+
+Fotos do processo real, telas do sistema ou ilustrações simples da mesma família visual.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Etapas verticais, texto curto e botão de ajuda sempre perto.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Use lista ordenada de verdade no HTML. Movimento é enfeite, a ordem precisa existir sem JavaScript.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa zerar a conta nem retorno em prazo fixo sem estudo do consumo e da tarifa.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento energia solar, usando o modelo SOL-11: Processo passo a passo.
+
+Público: famílias e empresas cansadas da conta de luz.
+Desejo principal: entender quanto gera, quanto custa e quando se paga.
+Oferta real: estudo do telhado, projeto aprovado e instalação acompanhada.
+Ação principal: Pedir um estudo.
+Prova permitida: equipamentos reais, garantia, processo de homologação e contas somente autorizadas.
+Assunto visual principal: painel solar captando a primeira luz do dia.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Primeiro contato
+2. Avaliação ou escolha
+3. Execução
+4. Conferência
+5. Entrega e próximo passo
+
+Roteiro visual:
+1. A primeira etapa mostra como começar sem compromisso escondido.
+2. A avaliação explica o que será conferido antes de prometer.
+3. A execução aparece com responsáveis e cuidados reais.
+4. A conferência mostra como erro é pego antes da entrega.
+5. A entrega termina com garantia ou suporte real e botão para Pedir um estudo.
+
+Composição: Linha de caminho com etapas, imagem ou ícone por etapa e tempo estimado somente se for real. Assinatura visual deste modelo: fundo texturizado com véu de leitura, blocos alternando alinhamento, botão principal em cor de ação única em toda a página.
+Movimento: Rolagem acende etapa por etapa. Etapa concluída muda de estado sem esconder as próximas.
+Interação: Tocar em uma etapa para ver o que a pessoa precisa fazer e o que a empresa faz.
+Mídia: Fotos do processo real, telas do sistema ou ilustrações simples da mesma família visual.
+Celular: Etapas verticais, texto curto e botão de ajuda sempre perto.
+Técnica: Use lista ordenada de verdade no HTML. Movimento é enfeite, a ordem precisa existir sem JavaScript.
+
+Direção visual inicial: fundo #071827, cor de destaque #facc15, texto #e0f2fe. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: DM Serif Display nos títulos e DM Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Clareza para decidir, beleza para lembrar". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

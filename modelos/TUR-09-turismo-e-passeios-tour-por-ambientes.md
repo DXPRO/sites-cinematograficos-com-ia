@@ -1,0 +1,171 @@
+---
+id: "TUR-09"
+segmento: "Turismo e passeios"
+estrutura: "Tour por ambientes"
+publico: "viajantes querendo aproveitar o lugar sem cair em furada"
+acao_principal: "Reservar meu passeio"
+forca_da_combinacao: "forte"
+---
+
+# TUR-09: Turismo e passeios: Tour por ambientes
+
+A pessoa visita os espaços em ordem, com mapa simples e pontos de interesse.
+
+## Para quem este modelo serve
+
+- **Segmento:** Turismo e passeios
+- **Público:** viajantes querendo aproveitar o lugar sem cair em furada
+- **Desejo que a página precisa despertar:** se imaginar no passeio e saber exatamente o que está incluído
+- **Oferta que a página apresenta:** roteiro guiado, ponto de encontro claro e grupo no tamanho certo
+- **Ação principal:** Reservar meu passeio
+- **Prova que sustenta a página:** roteiro real, duração, o que inclui, o que não inclui e política de chuva
+
+**Use quando:** Para hotel, clínica, escola, academia, imóvel e qualquer lugar com vários ambientes.
+
+**Evite quando:** Quando os ambientes são poucos e uma boa foto resolve.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+A cena pode ser bonita, mas quem decide é a confiança. Por isso roteiro real, duração, o que inclui, o que não inclui e política de chuva precisa aparecer perto da oferta, não escondido no rodapé.
+
+## Roteiro em cinco cenas
+
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é ponto de encontro, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Reservar meu passeio, com rota ou contato real.
+
+## Estrutura da página
+
+1. **Visão geral.** Mostre barco ou trilha revelando a paisagem principal e deixe claro, em uma frase, que a oferta é roteiro guiado, ponto de encontro claro e grupo no tamanho certo.
+2. **Ambientes principais.** Conecte a cena ao desejo real de viajantes querendo aproveitar o lugar sem cair em furada: se imaginar no passeio e saber exatamente o que está incluído.
+3. **Detalhes de conforto ou segurança.** Traga a prova sem enfeite: roteiro real, duração, o que inclui, o que não inclui e política de chuva.
+4. **Regras e prova.** Explique condição, limite e próximo passo em linguagem simples. Não esconda taxa, esforço físico, risco ou tempo de deslocamento. Natureza não aceita promessa de clima perfeito.
+5. **Reserva ou visita.** Feche com um único botão chamado "Reservar meu passeio" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** barco ou trilha revelando a paisagem principal
+- **Composição:** Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada.
+- **Assinatura deste modelo:** imagem sangrando até a borda, título sobre área limpa da foto, botão principal logo abaixo da prova curta.
+- **Paleta de partida:** fundo `#eef8f5`, destaque `#0e7490`, texto `#12333d`.
+- **Tipografia de partida:** Lora nos títulos e Nunito Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "O cuidado aparece nos detalhes". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- ponto de encontro
+- caminho até a vista
+- parada principal
+- retorno no fim do dia
+
+### Detalhes que dão verdade à página
+
+- mapa na mão
+- água e vento em movimento
+- guia apontando o detalhe
+- foto do grupo autorizada
+
+## Movimento e interação
+
+Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+
+Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não esconda taxa, esforço físico, risco ou tempo de deslocamento. Natureza não aceita promessa de clima perfeito.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento turismo e passeios, usando o modelo TUR-09: Tour por ambientes.
+
+Público: viajantes querendo aproveitar o lugar sem cair em furada.
+Desejo principal: se imaginar no passeio e saber exatamente o que está incluído.
+Oferta real: roteiro guiado, ponto de encontro claro e grupo no tamanho certo.
+Ação principal: Reservar meu passeio.
+Prova permitida: roteiro real, duração, o que inclui, o que não inclui e política de chuva.
+Assunto visual principal: barco ou trilha revelando a paisagem principal.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Visão geral
+2. Ambientes principais
+3. Detalhes de conforto ou segurança
+4. Regras e prova
+5. Reserva ou visita
+
+Roteiro visual:
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é ponto de encontro, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Reservar meu passeio, com rota ou contato real.
+
+Composição: Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada. Assinatura visual deste modelo: imagem sangrando até a borda, título sobre área limpa da foto, botão principal logo abaixo da prova curta.
+Movimento: Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+Interação: Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+Mídia: Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+Celular: Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+Técnica: Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Direção visual inicial: fundo #eef8f5, cor de destaque #0e7490, texto #12333d. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Lora nos títulos e Nunito Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "O cuidado aparece nos detalhes". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

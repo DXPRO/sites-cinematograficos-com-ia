@@ -1,0 +1,171 @@
+---
+id: "SAL-05"
+segmento: "Salão de beleza"
+estrutura: "Primeira tela viva"
+publico: "clientes que buscam cuidado, autoestima e um resultado que combine com elas"
+acao_principal: "Reservar meu momento"
+forca_da_combinacao: "forte"
+---
+
+# SAL-05: Salão de beleza: Primeira tela viva
+
+A primeira tela já mostra o mundo do negócio em movimento, com uma frase forte e um botão claro.
+
+## Para quem este modelo serve
+
+- **Segmento:** Salão de beleza
+- **Público:** clientes que buscam cuidado, autoestima e um resultado que combine com elas
+- **Desejo que a página precisa despertar:** se reconhecer no espelho e sentir que foi cuidada
+- **Oferta que a página apresenta:** cabelo, unhas e tratamentos com avaliação antes do serviço
+- **Ação principal:** Reservar meu momento
+- **Prova que sustenta a página:** antes e depois autorizado, equipe real e depoimentos verificáveis
+
+**Use quando:** Quando a decisão é rápida e a imagem certa vende em segundos.
+
+**Evite quando:** Quando movimento de fundo atrapalha leitura, preço ou confiança.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+A cena pode ser bonita, mas quem decide é a confiança. Por isso antes e depois autorizado, equipe real e depoimentos verificáveis precisa aparecer perto da oferta, não escondido no rodapé.
+
+## Roteiro em cinco cenas
+
+1. A primeira imagem mostra cabelo em movimento diante do espelho sem precisar de explicação.
+2. O título promete somente o que a oferta sustenta.
+3. Uma prova curta aparece perto do botão.
+4. A rolagem revela como funciona em três passos simples.
+5. O fechamento repete a ação principal: Reservar meu momento.
+
+## Estrutura da página
+
+1. **Primeira tela.** Mostre cabelo em movimento diante do espelho e deixe claro, em uma frase, que a oferta é cabelo, unhas e tratamentos com avaliação antes do serviço.
+2. **Benefícios prováveis.** Conecte a cena ao desejo real de clientes que buscam cuidado, autoestima e um resultado que combine com elas: se reconhecer no espelho e sentir que foi cuidada.
+3. **Como funciona.** Traga a prova sem enfeite: antes e depois autorizado, equipe real e depoimentos verificáveis.
+4. **Prova.** Explique condição, limite e próximo passo em linguagem simples. Não prometa resultado igual para todo cabelo e não use foto de cliente sem autorização.
+5. **Oferta e ação.** Feche com um único botão chamado "Reservar meu momento" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** cabelo em movimento diante do espelho
+- **Composição:** Mídia em tela cheia ou metade da tela, título grande, prova curta e botão sem concorrência.
+- **Assinatura deste modelo:** imagem sangrando até a borda, título sobre área limpa da foto, botão principal logo abaixo da prova curta.
+- **Paleta de partida:** fundo `#fff7f2`, destaque `#b85c70`, texto `#5d4037`.
+- **Tipografia de partida:** DM Serif Display nos títulos e DM Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Clareza para decidir, beleza para lembrar". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- recepção clara
+- lavatório
+- cadeiras de atendimento
+- cantinho de finalização
+
+### Detalhes que dão verdade à página
+
+- brilho natural do fio
+- tecidos leves
+- flores ou plantas reais
+- mãos trabalhando com delicadeza
+
+## Movimento e interação
+
+Movimento ambiente lento, entrada única do título e microinteração no botão. Sem efeito em tudo.
+
+Botão principal, rolagem natural e prova acessível sem abrir dez telas.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Vídeo curto em loop sem som, foto forte ou cena desenhada em código. A imagem precisa ser do negócio ou claramente ilustrativa.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Título curto, botão acima da dobra e vídeo leve ou foto no celular fraco.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Defina fundo e título antes da mídia chegar. Use imagem de pôster e respeite a preferência por menos movimento.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa resultado igual para todo cabelo e não use foto de cliente sem autorização.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento salão de beleza, usando o modelo SAL-05: Primeira tela viva.
+
+Público: clientes que buscam cuidado, autoestima e um resultado que combine com elas.
+Desejo principal: se reconhecer no espelho e sentir que foi cuidada.
+Oferta real: cabelo, unhas e tratamentos com avaliação antes do serviço.
+Ação principal: Reservar meu momento.
+Prova permitida: antes e depois autorizado, equipe real e depoimentos verificáveis.
+Assunto visual principal: cabelo em movimento diante do espelho.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Primeira tela
+2. Benefícios prováveis
+3. Como funciona
+4. Prova
+5. Oferta e ação
+
+Roteiro visual:
+1. A primeira imagem mostra cabelo em movimento diante do espelho sem precisar de explicação.
+2. O título promete somente o que a oferta sustenta.
+3. Uma prova curta aparece perto do botão.
+4. A rolagem revela como funciona em três passos simples.
+5. O fechamento repete a ação principal: Reservar meu momento.
+
+Composição: Mídia em tela cheia ou metade da tela, título grande, prova curta e botão sem concorrência. Assinatura visual deste modelo: imagem sangrando até a borda, título sobre área limpa da foto, botão principal logo abaixo da prova curta.
+Movimento: Movimento ambiente lento, entrada única do título e microinteração no botão. Sem efeito em tudo.
+Interação: Botão principal, rolagem natural e prova acessível sem abrir dez telas.
+Mídia: Vídeo curto em loop sem som, foto forte ou cena desenhada em código. A imagem precisa ser do negócio ou claramente ilustrativa.
+Celular: Título curto, botão acima da dobra e vídeo leve ou foto no celular fraco.
+Técnica: Defina fundo e título antes da mídia chegar. Use imagem de pôster e respeite a preferência por menos movimento.
+
+Direção visual inicial: fundo #fff7f2, cor de destaque #b85c70, texto #5d4037. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: DM Serif Display nos títulos e DM Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Clareza para decidir, beleza para lembrar". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

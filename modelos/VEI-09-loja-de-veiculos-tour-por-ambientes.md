@@ -1,0 +1,171 @@
+---
+id: "VEI-09"
+segmento: "Loja de veículos"
+estrutura: "Tour por ambientes"
+publico: "pessoas comprando carro com medo de defeito escondido"
+acao_principal: "Agendar uma visita"
+forca_da_combinacao: "forte"
+---
+
+# VEI-09: Loja de veículos: Tour por ambientes
+
+A pessoa visita os espaços em ordem, com mapa simples e pontos de interesse.
+
+## Para quem este modelo serve
+
+- **Segmento:** Loja de veículos
+- **Público:** pessoas comprando carro com medo de defeito escondido
+- **Desejo que a página precisa despertar:** entrar no carro, ver detalhes e confiar no histórico
+- **Oferta que a página apresenta:** veículos revisados, documentação conferida e financiamento explicado
+- **Ação principal:** Agendar uma visita
+- **Prova que sustenta a página:** ano, quilometragem, laudo quando houver e condições completas
+
+**Use quando:** Para hotel, clínica, escola, academia, imóvel e qualquer lugar com vários ambientes.
+
+**Evite quando:** Quando os ambientes são poucos e uma boa foto resolve.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Na prática, o que segura esta página não é o efeito. É porta fechando firme aparecendo na hora certa, com fachada da loja reconhecível para quem já conhece o lugar ou o produto.
+
+## Roteiro em cinco cenas
+
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é fachada da loja, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Agendar uma visita, com rota ou contato real.
+
+## Estrutura da página
+
+1. **Visão geral.** Mostre carro girando sob luz de estúdio e deixe claro, em uma frase, que a oferta é veículos revisados, documentação conferida e financiamento explicado.
+2. **Ambientes principais.** Conecte a cena ao desejo real de pessoas comprando carro com medo de defeito escondido: entrar no carro, ver detalhes e confiar no histórico.
+3. **Detalhes de conforto ou segurança.** Traga a prova sem enfeite: ano, quilometragem, laudo quando houver e condições completas.
+4. **Regras e prova.** Explique condição, limite e próximo passo em linguagem simples. Não esconda batida, leilão, quilometragem ou custo do financiamento. Foto precisa ser do veículo anunciado.
+5. **Reserva ou visita.** Feche com um único botão chamado "Agendar uma visita" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** carro girando sob luz de estúdio
+- **Composição:** Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada.
+- **Assinatura deste modelo:** recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+- **Paleta de partida:** fundo `#0f172a`, destaque `#e11d48`, texto `#f8fafc`.
+- **Tipografia de partida:** Manrope nos títulos e Manrope no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Do primeiro olhar ao próximo passo". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Antes de fechar a paleta, olhe a página no celular com brilho comum, fora do ambiente escuro do escritório. Se precisar apertar o olho para ler, o contraste ainda não está bom.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- fachada da loja
+- interior do carro
+- motor e porta-malas
+- rua em teste
+
+### Detalhes que dão verdade à página
+
+- porta fechando firme
+- volante em detalhe
+- farol acendendo
+- chave na mão
+
+## Movimento e interação
+
+Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+
+Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+
+Movimento bom explica, guia ou responde ao toque. Se ele só enfeita, corte. Página cansativa no celular perde cliente antes de mostrar a oferta.
+
+## Mídia necessária
+
+Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+
+Quando a mídia ideal não existir, entregue a versão honesta primeiro e anote o que falta produzir. O dono do negócio precisa saber exatamente o que fotografar, não receber um pedido vago de mais conteúdo.
+
+## Celular, acessibilidade e velocidade
+
+Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não esconda batida, leilão, quilometragem ou custo do financiamento. Foto precisa ser do veículo anunciado.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento loja de veículos, usando o modelo VEI-09: Tour por ambientes.
+
+Público: pessoas comprando carro com medo de defeito escondido.
+Desejo principal: entrar no carro, ver detalhes e confiar no histórico.
+Oferta real: veículos revisados, documentação conferida e financiamento explicado.
+Ação principal: Agendar uma visita.
+Prova permitida: ano, quilometragem, laudo quando houver e condições completas.
+Assunto visual principal: carro girando sob luz de estúdio.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Visão geral
+2. Ambientes principais
+3. Detalhes de conforto ou segurança
+4. Regras e prova
+5. Reserva ou visita
+
+Roteiro visual:
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é fachada da loja, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Agendar uma visita, com rota ou contato real.
+
+Composição: Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada. Assinatura visual deste modelo: recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+Movimento: Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+Interação: Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+Mídia: Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+Celular: Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+Técnica: Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Direção visual inicial: fundo #0f172a, cor de destaque #e11d48, texto #f8fafc. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Manrope nos títulos e Manrope no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Do primeiro olhar ao próximo passo". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.
