@@ -93,6 +93,18 @@ Imagem acima do texto, capítulo curto e botão fixo discreto quando fizer senti
 - Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
 - A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
 - Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+- Topo, marca e botão cabem em uma linha no celular. Se o nome inteiro do botão não couber, o topo usa nome curto e o botão principal da página mantém o nome completo.
+- Botão fixo não duplica o botão do topo na mesma tela. Ele aparece quando o botão principal saiu de vista e some perto do formulário.
+
+## Régua de qualidade antes de dizer pronto
+
+- Responsividade olhada em capturas de 360, 390, 768 e 1280 pixels, incluindo primeira tela, topo, cenas, serviços ou produtos, formulário e rodapé.
+- Filme na rolagem contínuo, acompanhando o dedo do começo ao fim das cenas e voltando ao rolar para cima, testado cena por cena no celular. Seção longa demais, salto de cena ou cena em branco esperando imagem reprova.
+- Contraste calculado de cada texto e de cada botão sobre o fundo real. Texto comum com pelo menos 4,5 para 1, mirando 5 para 1 ou mais em texto pequeno e sobre foto.
+- PageSpeed ou Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, no celular e no computador, medindo o endereço publicado quando ele existir.
+- No celular, 3 execuções e mediana. Auditoria que falhar vira correção e nova medição, não nota arredondada na conversa.
+- Imagem da primeira tela em WebP ou AVIF, com variantes para celular e computador, largura e altura no HTML e prioridade alta só para ela. O resto carrega depois.
+- Entrega com capturas olhadas, notas medidas com endereço e número de execuções, pares de contraste principais e pendências declaradas.
 
 ## Nota técnica para quem for construir
 
@@ -151,7 +163,9 @@ Regras que não podem ser quebradas:
 4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
 5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
 6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
-7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+7. Antes de entregar, aplique a régua de qualidade completa: capturas olhadas em 360, 390, 768 e 1280 pixels, sem rolagem horizontal, sem botão quebrado ou escondido e sem dois botões iguais competindo na mesma tela.
+8. Calcule o contraste de cada texto e de cada botão sobre o fundo real, incluindo botão secundário, botão fixo, selo, preço e nota de rodapé. Texto comum com pelo menos 4,5 para 1.
+9. Meça PageSpeed ou Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, no celular e no computador. No celular, rode 3 vezes e use a mediana. Corrija as auditorias que falharem e meça de novo. Só afirme 100 em tudo citando endereço e número de execuções. Se ficar abaixo, entregue a nota real com o motivo.
 
 Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
 ```
@@ -167,5 +181,8 @@ Entregue o site funcionando, a lista do que foi inventado como texto de exemplo 
 - [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
 - [ ] Contraste conferido no texto comum, no texto grande e no botão.
 - [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
-- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] Capturas de 360, 390, 768 e 1280 pixels foram olhadas antes da entrega.
+- [ ] Nenhum botão quebra em duas linhas sem necessidade, fica escondido ou duplica outro botão igual na mesma tela.
+- [ ] PageSpeed ou Lighthouse medido no celular e no computador, com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO.
+- [ ] Nota abaixo de 100 foi entregue com o número real, a auditoria que falhou e a correção feita ou pendente.
 - [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

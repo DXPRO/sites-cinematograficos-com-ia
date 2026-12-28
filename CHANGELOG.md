@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 1.1.0, 28 de dezembro de 2026
+
+- Régua de qualidade obrigatória nas 5 skills e nas 640 receitas: responsividade em 360, 390, 768 e 1280 pixels, contraste calculado de cada texto e botão e PageSpeed ou Lighthouse com meta de 100 em tudo, medido 3 vezes no celular com mediana.
+- Site modelo Casa Navalha corrigido no celular depois de conferência em aparelho real: topo em uma linha, botão curto, sem duplicação com botão fixo, imagens responsivas e medição antes da entrega.
+- Validador passou a reprovar receita sem a régua de qualidade.
+
 ## 1.0.0, 28 de dezembro de 2026
 
 Primeira versão pública.
