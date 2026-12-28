@@ -47,7 +47,7 @@ Contraste se calcula sobre o fundo real onde o texto aparece, não sobre a cor i
 - Opacidade em texto pequeno costuma derrubar o contraste. Prefira cor sólida calculada.
 - Cor da marca que não passa no texto pode ficar em área grande, borda ou detalhe. O texto muda de tom dentro da mesma família.
 - Estado de foco, hover, selecionado e desabilitado também precisa ser visível sem depender só de cor.
-- Número aprovado não basta se o botão parece sujo na tela. Tom médio terroso com texto preto, por exemplo, pode passar na conta e continuar sem força sobre foto. Olhe a captura no celular: botão principal precisa saltar da tela sem apertar o olho. Na dúvida, use par de extremos da paleta, como fundo claro com texto escuro ou fundo escuro com texto claro, e deixe a cor da marca para detalhe, borda e área grande.
+- Número aprovado não basta se o botão parece sujo na tela. Tom médio terroso com texto preto, por exemplo, pode passar na conta e continuar sem força sobre foto. Olhe a captura no celular: botão principal precisa saltar da tela sem apertar o olho. Na dúvida, use par de extremos da paleta, como fundo claro com texto escuro ou fundo escuro com texto claro, e deixe a cor da marca para detalhe, borda e área grande. Sobre fundo escuro ou foto, botão branco puro com texto escuro é a escolha segura: salta da tela e não depende do tom da imagem.
 
 Registre os pares principais com a razão calculada quando entregar. Exemplo de registro: texto escuro sobre botão dourado, 6,9 para 1, aprovado.
 
