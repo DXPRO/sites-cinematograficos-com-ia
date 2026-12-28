@@ -1,0 +1,20 @@
+{
+  "name": "sites-cinematograficos",
+  "description": "Catálogo gratuito em português com 640 receitas de modelos de site, 5 skills, demonstrações e validador de contagem.",
+  "owner": {
+    "name": "David Ricardo",
+    "url": "https://github.com/DXPRO"
+  },
+  "plugins": [
+    {
+      "name": "sites-cinematograficos-com-ia",
+      "source": "./",
+      "description": "Crie sites que parecem filme sem inventar dado: 40 segmentos x 16 estruturas = 640 receitas completas, com força de cada combinação marcada.",
+      "author": {
+        "name": "David Ricardo"
+      },
+      "homepage": "https://2base64.org/sites-cinematograficos/",
+      "category": "design"
+    }
+  ]
+}

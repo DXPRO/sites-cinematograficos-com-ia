@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coleção em carrossel 3D | Demonstração</title>
+<meta name="description" content="Itens giram em prateleira curva e o centro abre a história.">
+<style>:root{--bg:#17121c;--surface:#241a2e;--ink:#f7eef3;--accent:#c08497;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.shelf{height:460px;display:grid;place-items:center;perspective:1100px;overflow:hidden}.ring{position:relative;width:220px;height:300px;transform-style:preserve-3d;transition:transform .55s}.item{position:absolute;inset:0;border-radius:26px;display:grid;place-items:end start;padding:22px;font-weight:850;background:linear-gradient(160deg,#f7eef3,#c08497);color:#2b1622;backface-visibility:hidden}.controls{display:flex;gap:12px;justify-content:center}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><h1>Gire a coleção.</h1><p class='lead'>O item do centro ganha nome, história e botão. Os outros continuam visíveis para comparar.</p><section class='card'><div class='shelf'><div class='ring' id='ring'></div></div><div class='controls'><button class='btn secondary' id='prev'>Anterior</button><button class='btn' id='next'>Próximo</button></div><p class='note' id='caption'>Item 1 de 6: capa forte, detalhe curto e ação clara.</p></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Coleção em carrossel 3D. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script>const names=['Coleção um','Coleção dois','Coleção três','Coleção quatro','Coleção cinco','Coleção seis'];const ring=document.getElementById('ring');names.forEach((name,i)=>{const el=document.createElement('div');el.className='item';el.textContent=name;el.style.transform='rotateY('+(i*60)+'deg) translateZ(330px)';ring.appendChild(el)});let index=0;function show(){ring.style.transform='rotateY('+(-index*60)+'deg)';caption.textContent='Item '+(index+1)+' de 6: '+names[index]+', com detalhe e ação no item escolhido.'}next.onclick=()=>{index=(index+1)%6;show()};prev.onclick=()=>{index=(index+5)%6;show()};show();</script>
+</body>
+</html>

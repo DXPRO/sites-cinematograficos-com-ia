@@ -1,0 +1,171 @@
+---
+id: "APP-05"
+segmento: "Aplicativo mobile"
+estrutura: "Primeira tela viva"
+publico: "pessoas decidindo baixar e dar uma chance ao app"
+acao_principal: "Baixar o aplicativo"
+forca_da_combinacao: "forte"
+---
+
+# APP-05: Aplicativo mobile: Primeira tela viva
+
+A primeira tela já mostra o mundo do negócio em movimento, com uma frase forte e um botão claro.
+
+## Para quem este modelo serve
+
+- **Segmento:** Aplicativo mobile
+- **Público:** pessoas decidindo baixar e dar uma chance ao app
+- **Desejo que a página precisa despertar:** entender em segundos o que o app resolve
+- **Oferta que a página apresenta:** benefício principal, telas reais e download direto
+- **Ação principal:** Baixar o aplicativo
+- **Prova que sustenta a página:** telas atuais, avaliações reais e requisitos do aparelho
+
+**Use quando:** Quando a decisão é rápida e a imagem certa vende em segundos.
+
+**Evite quando:** Quando movimento de fundo atrapalha leitura, preço ou confiança.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por ícone reconhecível e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. A primeira imagem mostra celular na mão resolvendo a tarefa principal sem precisar de explicação.
+2. O título promete somente o que a oferta sustenta.
+3. Uma prova curta aparece perto do botão.
+4. A rolagem revela como funciona em três passos simples.
+5. O fechamento repete a ação principal: Baixar o aplicativo.
+
+## Estrutura da página
+
+1. **Primeira tela.** Mostre celular na mão resolvendo a tarefa principal e deixe claro, em uma frase, que a oferta é benefício principal, telas reais e download direto.
+2. **Benefícios prováveis.** Conecte a cena ao desejo real de pessoas decidindo baixar e dar uma chance ao app: entender em segundos o que o app resolve.
+3. **Como funciona.** Traga a prova sem enfeite: telas atuais, avaliações reais e requisitos do aparelho.
+4. **Prova.** Explique condição, limite e próximo passo em linguagem simples. Não use tela antiga, avaliação inventada nem botão de loja que leva para lugar errado.
+5. **Oferta e ação.** Feche com um único botão chamado "Baixar o aplicativo" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** celular na mão resolvendo a tarefa principal
+- **Composição:** Mídia em tela cheia ou metade da tela, título grande, prova curta e botão sem concorrência.
+- **Assinatura deste modelo:** coluna lateral fixa no computador, conteúdo principal largo e calmo, botão principal visível na coluna e no fechamento.
+- **Paleta de partida:** fundo `#f6f7fb`, destaque `#2563eb`, texto `#172554`.
+- **Tipografia de partida:** DM Serif Display nos títulos e DM Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "O cuidado aparece nos detalhes". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- tela inicial
+- fluxo principal
+- notificação útil
+- resultado na mão do usuário
+
+### Detalhes que dão verdade à página
+
+- dedo tocando o botão
+- tela respondendo rápido
+- ícone reconhecível
+- uso na rua ou em casa
+
+## Movimento e interação
+
+Movimento ambiente lento, entrada única do título e microinteração no botão. Sem efeito em tudo.
+
+Botão principal, rolagem natural e prova acessível sem abrir dez telas.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Vídeo curto em loop sem som, foto forte ou cena desenhada em código. A imagem precisa ser do negócio ou claramente ilustrativa.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Título curto, botão acima da dobra e vídeo leve ou foto no celular fraco.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Defina fundo e título antes da mídia chegar. Use imagem de pôster e respeite a preferência por menos movimento.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não use tela antiga, avaliação inventada nem botão de loja que leva para lugar errado.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento aplicativo mobile, usando o modelo APP-05: Primeira tela viva.
+
+Público: pessoas decidindo baixar e dar uma chance ao app.
+Desejo principal: entender em segundos o que o app resolve.
+Oferta real: benefício principal, telas reais e download direto.
+Ação principal: Baixar o aplicativo.
+Prova permitida: telas atuais, avaliações reais e requisitos do aparelho.
+Assunto visual principal: celular na mão resolvendo a tarefa principal.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Primeira tela
+2. Benefícios prováveis
+3. Como funciona
+4. Prova
+5. Oferta e ação
+
+Roteiro visual:
+1. A primeira imagem mostra celular na mão resolvendo a tarefa principal sem precisar de explicação.
+2. O título promete somente o que a oferta sustenta.
+3. Uma prova curta aparece perto do botão.
+4. A rolagem revela como funciona em três passos simples.
+5. O fechamento repete a ação principal: Baixar o aplicativo.
+
+Composição: Mídia em tela cheia ou metade da tela, título grande, prova curta e botão sem concorrência. Assinatura visual deste modelo: coluna lateral fixa no computador, conteúdo principal largo e calmo, botão principal visível na coluna e no fechamento.
+Movimento: Movimento ambiente lento, entrada única do título e microinteração no botão. Sem efeito em tudo.
+Interação: Botão principal, rolagem natural e prova acessível sem abrir dez telas.
+Mídia: Vídeo curto em loop sem som, foto forte ou cena desenhada em código. A imagem precisa ser do negócio ou claramente ilustrativa.
+Celular: Título curto, botão acima da dobra e vídeo leve ou foto no celular fraco.
+Técnica: Defina fundo e título antes da mídia chegar. Use imagem de pôster e respeite a preferência por menos movimento.
+
+Direção visual inicial: fundo #f6f7fb, cor de destaque #2563eb, texto #172554. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: DM Serif Display nos títulos e DM Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "O cuidado aparece nos detalhes". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

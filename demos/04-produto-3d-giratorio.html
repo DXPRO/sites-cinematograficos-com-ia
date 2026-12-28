@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produto 3D giratório | Demonstração</title>
+<meta name="description" content="Arraste para girar o objeto e use botões para ângulos importantes.">
+<style>:root{--bg:#0f172a;--surface:#16233d;--ink:#f8fafc;--accent:#38bdf8;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.stage{height:480px;display:grid;place-items:center;perspective:1000px;touch-action:pan-y}.object{width:230px;height:320px;border-radius:42px;background:linear-gradient(145deg,#e0f2fe,#38bdf8 45%,#075985);display:grid;place-items:center;color:#082f49;font-weight:900;font-size:2rem;box-shadow:0 40px 80px rgb(0 0 0/.35);cursor:grab;user-select:none}.controls{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><h1>Gire com a mão.</h1><p class='lead'>Arraste o objeto, toque nos ângulos e confira o detalhe antes de decidir.</p><section class='card'><div class='stage'><div class='object' id='object' tabindex='0' role='img' aria-label='Objeto de demonstração que gira com arraste ou setas do teclado'>OBJETO</div></div><div class='controls'><button class='btn secondary' data-angle='-35'>Lado esquerdo</button><button class='btn' data-angle='0'>Frente</button><button class='btn secondary' data-angle='35'>Lado direito</button></div><p class='note'>Sem WebGL ou com modelo ruim, foto boa e detalhe ampliável vencem o 3D forçado.</p></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Produto 3D giratório. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script>let angle=0,drag=false,start=0;const obj=document.getElementById('object');function draw(){obj.style.transform='rotateY('+angle+'deg) rotateX(4deg)'}obj.addEventListener('pointerdown',e=>{drag=true;start=e.clientX;obj.setPointerCapture(e.pointerId)});obj.addEventListener('pointermove',e=>{if(!drag)return;angle+=(e.clientX-start)*.45;start=e.clientX;draw()});obj.addEventListener('pointerup',()=>drag=false);obj.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')angle-=12;if(e.key==='ArrowRight')angle+=12;draw()});document.querySelectorAll('[data-angle]').forEach(b=>b.onclick=()=>{angle=+b.dataset.angle;draw()});draw();</script>
+</body>
+</html>

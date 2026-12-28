@@ -1,0 +1,171 @@
+---
+id: "ADV-08"
+segmento: "Advocacia"
+estrutura: "Vitrine viva"
+publico: "pessoas com um problema jurídico e medo de dar o passo errado"
+acao_principal: "Falar com o escritório"
+forca_da_combinacao: "experimental"
+---
+
+# ADV-08: Advocacia: Vitrine viva
+
+Cardápio, catálogo ou coleção vira uma vitrine que a pessoa explora sem se perder.
+
+## Para quem este modelo serve
+
+- **Segmento:** Advocacia
+- **Público:** pessoas com um problema jurídico e medo de dar o passo errado
+- **Desejo que a página precisa despertar:** entender direitos e caminhos sem juridiquês
+- **Oferta que a página apresenta:** análise do caso, estratégia explicada e sigilo no atendimento
+- **Ação principal:** Falar com o escritório
+- **Prova que sustenta a página:** área de atuação, registro profissional e limites do atendimento
+
+**Use quando:** Para muitos itens, sabores, peças, serviços ou planos que precisam de comparação.
+
+**Evite quando:** Quando há um único produto e a vitrine só cria distração.
+
+**Força desta combinação: experimental.** A combinação é possível, mas exige tradução cuidadosa: transforme itens, ambientes ou camadas em serviços, etapas, provas ou objetos reais deste segmento. Se a tradução ficar forçada, escolha uma combinação forte em vez de enfeitar a página.
+
+Se eu tivesse que escolher um detalhe para caprichar, seria caneta pousando. É o tipo de coisa pequena que faz a pessoa acreditar no resto.
+
+## Roteiro em cinco cenas
+
+1. Um item de destaque abre a vitrine e mostra o padrão de qualidade.
+2. As categorias ajudam pessoas com um problema jurídico e medo de dar o passo errado a achar rápido o que procura.
+3. Cada item mostra nome, descrição curta e preço somente se for real.
+4. O detalhe abre com opções verdadeiras e sem surpresa no fim.
+5. O botão final chama para Falar com o escritório com o item escolhido já indicado.
+
+## Estrutura da página
+
+1. **Destaque do dia ou da coleção.** Mostre pasta do caso sendo aberta com calma e deixe claro, em uma frase, que a oferta é análise do caso, estratégia explicada e sigilo no atendimento.
+2. **Categorias.** Conecte a cena ao desejo real de pessoas com um problema jurídico e medo de dar o passo errado: entender direitos e caminhos sem juridiquês.
+3. **Itens com preço real.** Traga a prova sem enfeite: área de atuação, registro profissional e limites do atendimento.
+4. **Detalhe do item.** Explique condição, limite e próximo passo em linguagem simples. Não prometa ganhar causa, prazo de decisão ou valor de indenização. Publicidade jurídica tem regra própria.
+5. **Pedido ou contato.** Feche com um único botão chamado "Falar com o escritório" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** pasta do caso sendo aberta com calma
+- **Composição:** Grade viva com destaque rotativo, filtros simples e detalhe abrindo sem sair da página.
+- **Assinatura deste modelo:** recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+- **Paleta de partida:** fundo `#101826`, destaque `#b9975b`, texto `#eef2f7`.
+- **Tipografia de partida:** DM Serif Display nos títulos e DM Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Conheça o trabalho por dentro". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- escritório reservado
+- mesa de reunião
+- documentos organizados
+- assinatura consciente
+
+### Detalhes que dão verdade à página
+
+- papel alinhado
+- caneta pousando
+- luz de janela
+- aperto de mão sóbrio
+
+## Movimento e interação
+
+Troca de categoria com movimento curto, item escolhido crescendo e botão de pedido sempre visível.
+
+Filtrar, tocar para detalhar, favoritar quando fizer sentido e agir.
+
+Animação não conserta texto fraco. Primeiro a pessoa entende o que você vende. Depois o movimento ajuda ela a continuar olhando.
+
+## Mídia necessária
+
+Foto real de cada item importante. Item sem foto coerente entra sem foto, nunca com imagem errada.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Busca e categorias alcançáveis com o polegar. Preço e disponibilidade legíveis sem zoom.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Carregue imagens fora da tela com atraso, reserve espaço para não pular o layout e mantenha filtro funcionando sem animação.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa ganhar causa, prazo de decisão ou valor de indenização. Publicidade jurídica tem regra própria.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento advocacia, usando o modelo ADV-08: Vitrine viva.
+
+Público: pessoas com um problema jurídico e medo de dar o passo errado.
+Desejo principal: entender direitos e caminhos sem juridiquês.
+Oferta real: análise do caso, estratégia explicada e sigilo no atendimento.
+Ação principal: Falar com o escritório.
+Prova permitida: área de atuação, registro profissional e limites do atendimento.
+Assunto visual principal: pasta do caso sendo aberta com calma.
+Força da combinação: experimental. A combinação é possível, mas exige tradução cuidadosa: transforme itens, ambientes ou camadas em serviços, etapas, provas ou objetos reais deste segmento. Se a tradução ficar forçada, escolha uma combinação forte em vez de enfeitar a página.
+
+Estrutura obrigatória, nesta ordem:
+1. Destaque do dia ou da coleção
+2. Categorias
+3. Itens com preço real
+4. Detalhe do item
+5. Pedido ou contato
+
+Roteiro visual:
+1. Um item de destaque abre a vitrine e mostra o padrão de qualidade.
+2. As categorias ajudam pessoas com um problema jurídico e medo de dar o passo errado a achar rápido o que procura.
+3. Cada item mostra nome, descrição curta e preço somente se for real.
+4. O detalhe abre com opções verdadeiras e sem surpresa no fim.
+5. O botão final chama para Falar com o escritório com o item escolhido já indicado.
+
+Composição: Grade viva com destaque rotativo, filtros simples e detalhe abrindo sem sair da página. Assinatura visual deste modelo: recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+Movimento: Troca de categoria com movimento curto, item escolhido crescendo e botão de pedido sempre visível.
+Interação: Filtrar, tocar para detalhar, favoritar quando fizer sentido e agir.
+Mídia: Foto real de cada item importante. Item sem foto coerente entra sem foto, nunca com imagem errada.
+Celular: Busca e categorias alcançáveis com o polegar. Preço e disponibilidade legíveis sem zoom.
+Técnica: Carregue imagens fora da tela com atraso, reserve espaço para não pular o layout e mantenha filtro funcionando sem animação.
+
+Direção visual inicial: fundo #101826, cor de destaque #b9975b, texto #eef2f7. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: DM Serif Display nos títulos e DM Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Conheça o trabalho por dentro". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

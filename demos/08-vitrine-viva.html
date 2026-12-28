@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitrine viva | Demonstração</title>
+<meta name="description" content="Categorias filtram itens e o detalhe aparece sem perder a pessoa.">
+<style>:root{--bg:#fff6e8;--surface:#ffffff;--ink:#2e1a12;--accent:#c0392b;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.filters button{min-height:44px;border-radius:999px;border:1px solid #0003;background:white;padding:8px 16px;font-weight:750}.filters button[aria-pressed=true]{background:var(--accent);color:white}.item{min-height:190px;display:grid;align-content:end;background:linear-gradient(160deg,#fff,#ffe3c2)}.item[hidden]{display:none}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><h1>Escolha sem se perder.</h1><p class='lead'>Categoria clara, item com descrição curta e preço somente quando ele é real.</p><div class='filters' aria-label='Filtrar itens'><button aria-pressed='true' data-filter='todos'>Todos</button><button aria-pressed='false' data-filter='classicos'>Clássicos</button><button aria-pressed='false' data-filter='especiais'>Especiais</button><button aria-pressed='false' data-filter='doces'>Doces</button></div><section class='grid three' id='items'><article class='card item' data-cat='classicos'><h2>Item clássico</h2><p>Descrição curta e honesta do item.</p></article><article class='card item' data-cat='especiais'><h2>Item especial</h2><p>O diferencial aparece sem adjetivo vazio.</p></article><article class='card item' data-cat='doces'><h2>Item doce</h2><p>Foto real entra aqui quando existir.</p></article><article class='card item' data-cat='classicos'><h2>Outro clássico</h2><p>Disponibilidade precisa estar certa.</p></article><article class='card item' data-cat='especiais'><h2>Especial da casa</h2><p>Ingrediente e tamanho sem surpresa.</p></article><article class='card item' data-cat='doces'><h2>Doce do dia</h2><p>Item sem foto coerente entra sem foto.</p></article></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Vitrine viva. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script>document.querySelectorAll('[data-filter]').forEach(btn=>btn.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');document.querySelectorAll('.item').forEach(item=>item.hidden=btn.dataset.filter!=='todos'&&item.dataset.cat!==btn.dataset.filter)});</script>
+</body>
+</html>

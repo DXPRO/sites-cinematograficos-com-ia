@@ -1,0 +1,1650 @@
+{
+  "versao": "1.0.0",
+  "conta": "40 segmentos x 16 estruturas = 640 receitas de modelos",
+  "segmentos": [
+    {
+      "codigo": "BAR",
+      "slug": "barbearia",
+      "nome": "Barbearia",
+      "publico": "homens que querem sair prontos sem perder tempo",
+      "desejo": "confiança no visual e atendimento no horário",
+      "oferta": "corte, barba e acabamento com agendamento simples",
+      "acao": "Agendar meu horário",
+      "prova": "fotos reais de cortes, avaliações e profissionais da casa",
+      "heroi": "cadeira de barbeiro, navalha e espelho iluminado",
+      "ambientes": [
+        "fachada à noite",
+        "corredor de cadeiras",
+        "espelho principal",
+        "bancada de finalização"
+      ],
+      "detalhes": [
+        "textura de couro e madeira",
+        "luz quente no rosto",
+        "ferramentas alinhadas",
+        "detalhe do acabamento"
+      ],
+      "cuidado": "Não invente preço, nota, endereço nem horário. Use somente dados confirmados pela barbearia.",
+      "paleta": {
+        "fundo": "#17130f",
+        "destaque": "#c98a3d",
+        "texto": "#f4e7d3"
+      }
+    },
+    {
+      "codigo": "SAL",
+      "slug": "salao-de-beleza",
+      "nome": "Salão de beleza",
+      "publico": "clientes que buscam cuidado, autoestima e um resultado que combine com elas",
+      "desejo": "se reconhecer no espelho e sentir que foi cuidada",
+      "oferta": "cabelo, unhas e tratamentos com avaliação antes do serviço",
+      "acao": "Reservar meu momento",
+      "prova": "antes e depois autorizado, equipe real e depoimentos verificáveis",
+      "heroi": "cabelo em movimento diante do espelho",
+      "ambientes": [
+        "recepção clara",
+        "lavatório",
+        "cadeiras de atendimento",
+        "cantinho de finalização"
+      ],
+      "detalhes": [
+        "brilho natural do fio",
+        "tecidos leves",
+        "flores ou plantas reais",
+        "mãos trabalhando com delicadeza"
+      ],
+      "cuidado": "Não prometa resultado igual para todo cabelo e não use foto de cliente sem autorização.",
+      "paleta": {
+        "fundo": "#fff7f2",
+        "destaque": "#b85c70",
+        "texto": "#5d4037"
+      }
+    },
+    {
+      "codigo": "ODO",
+      "slug": "clinica-odontologica",
+      "nome": "Clínica odontológica",
+      "publico": "pessoas com dor, vergonha do sorriso ou tratamento adiado",
+      "desejo": "voltar a sorrir, mastigar e falar sem medo",
+      "oferta": "avaliação clara, plano de tratamento e acompanhamento próximo",
+      "acao": "Agendar uma avaliação",
+      "prova": "equipe identificada, estrutura real e explicações sem promessa milagrosa",
+      "heroi": "sorriso natural em luz suave",
+      "ambientes": [
+        "recepção acolhedora",
+        "consultório limpo",
+        "cadeira odontológica",
+        "área de orientação"
+      ],
+      "detalhes": [
+        "instrumentos organizados",
+        "luz limpa",
+        "expressão relaxada",
+        "detalhe do sorriso sem exagero"
+      ],
+      "cuidado": "Não garanta cura, prazo ou resultado estético. Saúde pede linguagem responsável e profissional identificado.",
+      "paleta": {
+        "fundo": "#f4fbff",
+        "destaque": "#087ea4",
+        "texto": "#12394a"
+      }
+    },
+    {
+      "codigo": "EST",
+      "slug": "clinica-de-estetica",
+      "nome": "Clínica de estética",
+      "publico": "pessoas que querem melhorar a aparência sem perder naturalidade",
+      "desejo": "se sentir bem na própria pele, com segurança",
+      "oferta": "avaliação individual e procedimentos explicados sem exagero",
+      "acao": "Pedir uma avaliação",
+      "prova": "profissionais, protocolos reais e cuidados antes e depois",
+      "heroi": "rosto sereno recebendo luz natural",
+      "ambientes": [
+        "recepção calma",
+        "sala de avaliação",
+        "maca preparada",
+        "espaço de recuperação"
+      ],
+      "detalhes": [
+        "textura da pele sem filtro pesado",
+        "toalhas limpas",
+        "luz difusa",
+        "gestos cuidadosos"
+      ],
+      "cuidado": "Não use antes e depois enganoso, não prometa rejuvenescimento garantido e não esconda contraindicações.",
+      "paleta": {
+        "fundo": "#fbf6ef",
+        "destaque": "#a66a4f",
+        "texto": "#3d2b23"
+      }
+    },
+    {
+      "codigo": "ACA",
+      "slug": "academia",
+      "nome": "Academia",
+      "publico": "pessoas que querem começar ou voltar a treinar sem se sentir deslocadas",
+      "desejo": "ganhar força, energia e constância",
+      "oferta": "treino orientado, estrutura completa e primeiro passo sem pressão",
+      "acao": "Começar minha matrícula",
+      "prova": "equipamentos reais, professores e alunos que autorizaram aparecer",
+      "heroi": "atleta levantando peso com técnica",
+      "ambientes": [
+        "entrada energética",
+        "área de musculação",
+        "espaço funcional",
+        "área de alongamento"
+      ],
+      "detalhes": [
+        "suor e esforço reais",
+        "metal e borracha",
+        "respiração marcada",
+        "mãos firmes na barra"
+      ],
+      "cuidado": "Não prometa perda de peso em prazo certo e não use corpo de banco de imagem como resultado de aluno.",
+      "paleta": {
+        "fundo": "#101418",
+        "destaque": "#d7ff3f",
+        "texto": "#f2f5f7"
+      }
+    },
+    {
+      "codigo": "PIL",
+      "slug": "estudio-de-pilates",
+      "nome": "Estúdio de pilates",
+      "publico": "pessoas com dor, rigidez ou vontade de se mover melhor",
+      "desejo": "respirar, alongar e recuperar controle do corpo",
+      "oferta": "aulas guiadas em turmas pequenas e avaliação do movimento",
+      "acao": "Agendar uma aula experimental",
+      "prova": "instrutores identificados e relatos sem promessa médica",
+      "heroi": "corpo alinhado no reformer",
+      "ambientes": [
+        "sala com luz natural",
+        "reformer",
+        "parede de acessórios",
+        "espaço de respiração"
+      ],
+      "detalhes": [
+        "movimento lento",
+        "madeira clara",
+        "respiração visível",
+        "postura precisa"
+      ],
+      "cuidado": "Não trate pilates como cura garantida e diferencie bem-estar de tratamento de saúde.",
+      "paleta": {
+        "fundo": "#f6f1e7",
+        "destaque": "#7a8b5a",
+        "texto": "#33402a"
+      }
+    },
+    {
+      "codigo": "RES",
+      "slug": "restaurante",
+      "nome": "Restaurante",
+      "publico": "pessoas escolhendo onde comer bem e viver um momento especial",
+      "desejo": "sentir o sabor antes de sentar à mesa",
+      "oferta": "pratos da casa, ambiente acolhedor e reserva fácil",
+      "acao": "Reservar uma mesa",
+      "prova": "cardápio real, fotos dos pratos servidos e avaliações verdadeiras",
+      "heroi": "prato principal soltando vapor",
+      "ambientes": [
+        "fachada",
+        "salão",
+        "cozinha em ação",
+        "mesa posta"
+      ],
+      "detalhes": [
+        "vapor subindo",
+        "molho brilhando",
+        "mãos empratando",
+        "taças e talheres em uso"
+      ],
+      "cuidado": "Não invente prato, ingrediente, preço ou prêmio. Foto precisa representar o que é servido.",
+      "paleta": {
+        "fundo": "#1d130d",
+        "destaque": "#d99a45",
+        "texto": "#fff1dd"
+      }
+    },
+    {
+      "codigo": "PIZ",
+      "slug": "pizzaria",
+      "nome": "Pizzaria",
+      "publico": "famílias e grupos decidindo o pedido da noite",
+      "desejo": "ver a pizza saindo do forno e pedir sem complicação",
+      "oferta": "pizza artesanal, entrega rápida na área atendida e pedido direto",
+      "acao": "Pedir minha pizza",
+      "prova": "sabores reais, tamanhos, bairros atendidos e tempo estimado honesto",
+      "heroi": "pizza borbulhando ao sair do forno",
+      "ambientes": [
+        "forno aceso",
+        "bancada de montagem",
+        "caixa aberta",
+        "mesa da família"
+      ],
+      "detalhes": [
+        "queijo puxando",
+        "borda dourada",
+        "farinha na bancada",
+        "fatia sendo levantada"
+      ],
+      "cuidado": "Não prometa tempo de entrega que a operação não cumpre e não mostre ingrediente que não entra na pizza.",
+      "paleta": {
+        "fundo": "#fff6e8",
+        "destaque": "#c0392b",
+        "texto": "#2e1a12"
+      }
+    },
+    {
+      "codigo": "HAM",
+      "slug": "hamburgueria",
+      "nome": "Hamburgueria",
+      "publico": "pessoas com fome de um lanche marcante e bem montado",
+      "desejo": "sentir o ponto da carne e a montagem camada por camada",
+      "oferta": "hambúrgueres autorais, combos claros e pedido direto",
+      "acao": "Montar meu pedido",
+      "prova": "cardápio real, ponto da carne e fotos do lanche servido",
+      "heroi": "hambúrguer alto com queijo derretendo",
+      "ambientes": [
+        "chapa quente",
+        "bancada de montagem",
+        "balcão",
+        "mesa com o combo"
+      ],
+      "detalhes": [
+        "carne selando",
+        "queijo escorrendo",
+        "pão tostado",
+        "molho na medida"
+      ],
+      "cuidado": "Não aumente o lanche na foto além do tamanho real e não invente ingrediente ou promoção.",
+      "paleta": {
+        "fundo": "#17100b",
+        "destaque": "#f2a007",
+        "texto": "#fff3df"
+      }
+    },
+    {
+      "codigo": "CAF",
+      "slug": "cafeteria",
+      "nome": "Cafeteria",
+      "publico": "pessoas que procuram pausa, trabalho leve ou encontro sem pressa",
+      "desejo": "sentir o cheiro do café e desacelerar por alguns minutos",
+      "oferta": "cafés bem tirados, doces da casa e um lugar para ficar",
+      "acao": "Ver o cardápio",
+      "prova": "grãos, métodos de preparo e ambiente real",
+      "heroi": "xícara com latte art sobre madeira",
+      "ambientes": [
+        "vitrine de doces",
+        "balcão do barista",
+        "mesas perto da janela",
+        "cantinho de leitura"
+      ],
+      "detalhes": [
+        "leite desenhando a superfície",
+        "vapor fino",
+        "grãos torrados",
+        "luz da manhã"
+      ],
+      "cuidado": "Não invente origem do grão, nota de avaliação ou método que a casa não oferece.",
+      "paleta": {
+        "fundo": "#fbf3e7",
+        "destaque": "#8a5a33",
+        "texto": "#2f2118"
+      }
+    },
+    {
+      "codigo": "PAD",
+      "slug": "padaria",
+      "nome": "Padaria",
+      "publico": "vizinhos que compram pão fresco e encomendas para a família",
+      "desejo": "acordar com cheiro de pão saindo do forno",
+      "oferta": "pães do dia, bolos sob encomenda e atendimento de bairro",
+      "acao": "Fazer uma encomenda",
+      "prova": "horários de fornada, produtos reais e encomendas entregues",
+      "heroi": "pão dourado sendo fatiado",
+      "ambientes": [
+        "forno",
+        "vitrine cheia",
+        "balcão de encomendas",
+        "mesa do café da manhã"
+      ],
+      "detalhes": [
+        "casca crocante",
+        "miolo macio",
+        "farinha no ar",
+        "mãos retirando a forma"
+      ],
+      "cuidado": "Não prometa fornada em horário que muda sem aviso e não use foto de produto que não é da padaria.",
+      "paleta": {
+        "fundo": "#fff8ec",
+        "destaque": "#b96a25",
+        "texto": "#402613"
+      }
+    },
+    {
+      "codigo": "CON",
+      "slug": "confeitaria",
+      "nome": "Confeitaria",
+      "publico": "pessoas encomendando bolo para celebrar alguém",
+      "desejo": "imaginar a reação de quem vai receber o bolo",
+      "oferta": "bolos personalizados, doces finos e encomenda com prazo claro",
+      "acao": "Pedir um orçamento",
+      "prova": "bolos reais já entregues, sabores e tamanhos disponíveis",
+      "heroi": "bolo decorado girando devagar",
+      "ambientes": [
+        "mesa de decoração",
+        "vitrine de doces",
+        "caixa de entrega",
+        "mesa da festa"
+      ],
+      "detalhes": [
+        "confeitos caindo",
+        "creme sendo alisado",
+        "fatia revelando camadas",
+        "laço da caixa"
+      ],
+      "cuidado": "Não copie bolo de outra confeiteira como portfólio e não prometa prazo sem confirmar a agenda.",
+      "paleta": {
+        "fundo": "#fff7fa",
+        "destaque": "#c65d7b",
+        "texto": "#4a2432"
+      }
+    },
+    {
+      "codigo": "HOT",
+      "slug": "hotel-e-pousada",
+      "nome": "Hotel e pousada",
+      "publico": "viajantes escolhendo onde descansar sem surpresa ruim",
+      "desejo": "chegar, respirar e sentir que escolheu bem",
+      "oferta": "quartos confortáveis, café da manhã e localização explicada com clareza",
+      "acao": "Ver datas disponíveis",
+      "prova": "fotos reais dos quartos, regras da estadia e avaliações verificáveis",
+      "heroi": "quarto com cama posta e luz da manhã",
+      "ambientes": [
+        "fachada",
+        "recepção",
+        "quarto",
+        "café da manhã e área de lazer"
+      ],
+      "detalhes": [
+        "lençol limpo",
+        "vista da janela",
+        "chave ou cartão na mão",
+        "mesa de café posta"
+      ],
+      "cuidado": "Não esconda taxa, regra de cancelamento nem distância real dos pontos citados.",
+      "paleta": {
+        "fundo": "#f4f7f5",
+        "destaque": "#2f6f62",
+        "texto": "#17332d"
+      }
+    },
+    {
+      "codigo": "IMO",
+      "slug": "imobiliaria",
+      "nome": "Imobiliária",
+      "publico": "pessoas comprando, vendendo ou alugando sem cair em armadilha",
+      "desejo": "entender o imóvel e o bairro antes de decidir",
+      "oferta": "curadoria de imóveis, visita acompanhada e negociação transparente",
+      "acao": "Falar com um corretor",
+      "prova": "imóveis reais, registro profissional e condições completas",
+      "heroi": "sala ampla com luz entrando pela janela",
+      "ambientes": [
+        "fachada do prédio",
+        "sala de estar",
+        "cozinha",
+        "vista e entorno"
+      ],
+      "detalhes": [
+        "porta se abrindo",
+        "chave na mão",
+        "planta sobre a mesa",
+        "rua arborizada"
+      ],
+      "cuidado": "Não invente metragem, preço, disponibilidade nem valorização futura. Imóvel vendido sai do ar ou fica marcado.",
+      "paleta": {
+        "fundo": "#f7f8fa",
+        "destaque": "#2456a6",
+        "texto": "#17263f"
+      }
+    },
+    {
+      "codigo": "ARQ",
+      "slug": "arquitetura-e-interiores",
+      "nome": "Arquitetura e interiores",
+      "publico": "pessoas reformando ou construindo com medo de errar e gastar duas vezes",
+      "desejo": "enxergar a casa pronta antes da obra começar",
+      "oferta": "projeto, acompanhamento e escolhas explicadas em linguagem simples",
+      "acao": "Conversar sobre meu projeto",
+      "prova": "projetos entregues, processo de trabalho e responsáveis identificados",
+      "heroi": "ambiente projetado ganhando luz e móveis",
+      "ambientes": [
+        "planta sobre a mesa",
+        "sala em transformação",
+        "cozinha planejada",
+        "detalhe de material"
+      ],
+      "detalhes": [
+        "amostras de tecido e madeira",
+        "linha do desenho virando parede",
+        "luz mudando no ambiente",
+        "mão ajustando um objeto"
+      ],
+      "cuidado": "Não apresente render como obra entregue e não prometa custo fechado sem escopo e levantamento.",
+      "paleta": {
+        "fundo": "#f5f1ea",
+        "destaque": "#9a6b3f",
+        "texto": "#2c241c"
+      }
+    },
+    {
+      "codigo": "MOD",
+      "slug": "loja-de-moda",
+      "nome": "Loja de moda",
+      "publico": "clientes procurando uma peça que combine com o corpo e com a vida real",
+      "desejo": "se imaginar usando e se sentindo bem",
+      "oferta": "coleção escolhida a dedo, troca facilitada e atendimento que ajuda a combinar",
+      "acao": "Ver a coleção",
+      "prova": "peças reais, tamanhos, medidas e política de troca",
+      "heroi": "modelo girando com a peça em movimento",
+      "ambientes": [
+        "vitrine",
+        "arara da coleção",
+        "provador",
+        "detalhe do tecido"
+      ],
+      "detalhes": [
+        "tecido balançando",
+        "costura de perto",
+        "espelho do provador",
+        "sacola sendo entregue"
+      ],
+      "cuidado": "Não altere corpo em foto para vender tamanho irreal e não esconda tecido, medida ou regra de troca.",
+      "paleta": {
+        "fundo": "#faf7f2",
+        "destaque": "#111111",
+        "texto": "#c8a96a"
+      }
+    },
+    {
+      "codigo": "CAL",
+      "slug": "loja-de-calcados",
+      "nome": "Loja de calçados",
+      "publico": "pessoas que querem conforto sem abrir mão do estilo",
+      "desejo": "sentir o passo leve antes de calçar",
+      "oferta": "modelos para cada rotina, numeração conferida e troca simples",
+      "acao": "Encontrar meu número",
+      "prova": "fotos reais, grade disponível e medidas do solado quando importar",
+      "heroi": "tênis pousando no chão em câmera lenta",
+      "ambientes": [
+        "vitrine",
+        "prateleira de modelos",
+        "banco de prova",
+        "rua em movimento"
+      ],
+      "detalhes": [
+        "solado flexionando",
+        "cadarço sendo amarrado",
+        "passo firme",
+        "detalhe da costura"
+      ],
+      "cuidado": "Não prometa conforto médico sem base e não anuncie número esgotado como disponível.",
+      "paleta": {
+        "fundo": "#111827",
+        "destaque": "#38bdf8",
+        "texto": "#f8fafc"
+      }
+    },
+    {
+      "codigo": "JOI",
+      "slug": "joalheria",
+      "nome": "Joalheria",
+      "publico": "pessoas comprando um presente ou marco que precisa durar",
+      "desejo": "sentir o peso, o brilho e a história da peça",
+      "oferta": "joias com procedência, certificado quando houver e atendimento reservado",
+      "acao": "Conversar com a loja",
+      "prova": "material, garantia, certificado e peças reais em detalhe",
+      "heroi": "anel girando e captando luz",
+      "ambientes": [
+        "vitrine escura",
+        "estojo aberto",
+        "bancada do ourives",
+        "mão usando a peça"
+      ],
+      "detalhes": [
+        "brilho da pedra",
+        "metal polido",
+        "fecho se abrindo",
+        "tecido macio sob a peça"
+      ],
+      "cuidado": "Não invente quilate, origem da pedra nem certificado. Brilho digital não pode mudar a cor real da peça.",
+      "paleta": {
+        "fundo": "#100d0b",
+        "destaque": "#c9a227",
+        "texto": "#f7ecd0"
+      }
+    },
+    {
+      "codigo": "OTI",
+      "slug": "otica",
+      "nome": "Ótica",
+      "publico": "pessoas que precisam enxergar bem e gostar do que veem no espelho",
+      "desejo": "provar armações sem pressa e entender a lente certa",
+      "oferta": "armações para cada rosto, lente explicada sem enrolação e ajuste na entrega",
+      "acao": "Provar armações",
+      "prova": "marcas reais, prazos do laboratório e garantia escrita",
+      "heroi": "armação sendo colocada no rosto",
+      "ambientes": [
+        "vitrine de armações",
+        "espelho de prova",
+        "mesa de ajuste",
+        "rua vista com nitidez"
+      ],
+      "detalhes": [
+        "lente limpando o desfoque",
+        "haste dobrando",
+        "reflexo controlado",
+        "olhar ganhando foco"
+      ],
+      "cuidado": "Não prometa grau, prazo ou garantia sem confirmação e não substitua orientação de profissional de saúde visual.",
+      "paleta": {
+        "fundo": "#f4f8fb",
+        "destaque": "#0f766e",
+        "texto": "#14323a"
+      }
+    },
+    {
+      "codigo": "PER",
+      "slug": "perfumaria-e-cosmeticos",
+      "nome": "Perfumaria e cosméticos",
+      "publico": "clientes buscando cheiro, cuidado e presente sem errar",
+      "desejo": "imaginar a fragrância e a textura antes de abrir o frasco",
+      "oferta": "curadoria por gosto, amostras quando houver e troca explicada",
+      "acao": "Descobrir meu perfume",
+      "prova": "notas reais da fragrância, volume, validade e procedência",
+      "heroi": "frasco de perfume entre luz e névoa",
+      "ambientes": [
+        "prateleira iluminada",
+        "mesa de prova",
+        "frasco em detalhe",
+        "caixa de presente"
+      ],
+      "detalhes": [
+        "névoa do borrifo",
+        "gota na pele",
+        "vidro refratando luz",
+        "fita olfativa"
+      ],
+      "cuidado": "Não prometa fixação igual para toda pele e não invente nota, marca ou benefício cosmético.",
+      "paleta": {
+        "fundo": "#17121c",
+        "destaque": "#c08497",
+        "texto": "#f7eef3"
+      }
+    },
+    {
+      "codigo": "PET",
+      "slug": "pet-shop-e-veterinaria",
+      "nome": "Pet shop e clínica veterinária",
+      "publico": "tutores que tratam o animal como família",
+      "desejo": "ver o pet calmo, cuidado e feliz",
+      "oferta": "banho, consulta e produtos com equipe que conhece o animal pelo nome",
+      "acao": "Agendar para meu pet",
+      "prova": "equipe, estrutura, serviços reais e cuidados com animais ansiosos",
+      "heroi": "cachorro relaxado recebendo cuidado",
+      "ambientes": [
+        "recepção com pets",
+        "sala de banho",
+        "consultório",
+        "área de produtos"
+      ],
+      "detalhes": [
+        "patinha na mão",
+        "pelagem escovada",
+        "olhar tranquilo",
+        "brinquedo favorito"
+      ],
+      "cuidado": "Não prometa diagnóstico pela página e não use imagem de animal sofrendo para forçar clique.",
+      "paleta": {
+        "fundo": "#f2fbf6",
+        "destaque": "#159947",
+        "texto": "#173d28"
+      }
+    },
+    {
+      "codigo": "OFI",
+      "slug": "oficina-mecanica",
+      "nome": "Oficina mecânica",
+      "publico": "motoristas com medo de orçamento inventado e carro parado",
+      "desejo": "entender o problema e aprovar só o necessário",
+      "oferta": "diagnóstico explicado, orçamento antes do serviço e peça antiga devolvida quando aplicável",
+      "acao": "Pedir um diagnóstico",
+      "prova": "equipe, equipamentos, garantia do serviço e avaliações reais",
+      "heroi": "carro elevado com mecânico inspecionando",
+      "ambientes": [
+        "entrada da oficina",
+        "elevador",
+        "bancada de peças",
+        "carro pronto para sair"
+      ],
+      "detalhes": [
+        "ferramenta na mão",
+        "peça desgastada ao lado da nova",
+        "luz de inspeção",
+        "chave sendo entregue"
+      ],
+      "cuidado": "Não condene peça sem diagnóstico e não prometa prazo sem considerar disponibilidade de peça.",
+      "paleta": {
+        "fundo": "#121417",
+        "destaque": "#f59e0b",
+        "texto": "#f5f5f4"
+      }
+    },
+    {
+      "codigo": "VEI",
+      "slug": "loja-de-veiculos",
+      "nome": "Loja de veículos",
+      "publico": "pessoas comprando carro com medo de defeito escondido",
+      "desejo": "entrar no carro, ver detalhes e confiar no histórico",
+      "oferta": "veículos revisados, documentação conferida e financiamento explicado",
+      "acao": "Agendar uma visita",
+      "prova": "ano, quilometragem, laudo quando houver e condições completas",
+      "heroi": "carro girando sob luz de estúdio",
+      "ambientes": [
+        "fachada da loja",
+        "interior do carro",
+        "motor e porta-malas",
+        "rua em teste"
+      ],
+      "detalhes": [
+        "porta fechando firme",
+        "volante em detalhe",
+        "farol acendendo",
+        "chave na mão"
+      ],
+      "cuidado": "Não esconda batida, leilão, quilometragem ou custo do financiamento. Foto precisa ser do veículo anunciado.",
+      "paleta": {
+        "fundo": "#0f172a",
+        "destaque": "#e11d48",
+        "texto": "#f8fafc"
+      }
+    },
+    {
+      "codigo": "ESC",
+      "slug": "escola-e-cursos",
+      "nome": "Escola e cursos",
+      "publico": "alunos e pais escolhendo onde aprender de verdade",
+      "desejo": "ver a aula acontecendo e imaginar o próximo passo",
+      "oferta": "aula com prática, professor presente e caminho claro até o objetivo",
+      "acao": "Conhecer o curso",
+      "prova": "grade real, professores, carga horária e trabalhos de alunos autorizados",
+      "heroi": "aluno praticando e acertando pela primeira vez",
+      "ambientes": [
+        "sala de aula",
+        "mesa de prática",
+        "professor orientando",
+        "apresentação do resultado"
+      ],
+      "detalhes": [
+        "caderno aberto",
+        "mão levantada",
+        "tela do exercício",
+        "certificado apenas se existir"
+      ],
+      "cuidado": "Não prometa emprego, nota ou certificado que o curso não entrega e não invente aluno aprovado.",
+      "paleta": {
+        "fundo": "#f7f9ff",
+        "destaque": "#4f46e5",
+        "texto": "#1e2447"
+      }
+    },
+    {
+      "codigo": "ADV",
+      "slug": "advocacia",
+      "nome": "Advocacia",
+      "publico": "pessoas com um problema jurídico e medo de dar o passo errado",
+      "desejo": "entender direitos e caminhos sem juridiquês",
+      "oferta": "análise do caso, estratégia explicada e sigilo no atendimento",
+      "acao": "Falar com o escritório",
+      "prova": "área de atuação, registro profissional e limites do atendimento",
+      "heroi": "pasta do caso sendo aberta com calma",
+      "ambientes": [
+        "escritório reservado",
+        "mesa de reunião",
+        "documentos organizados",
+        "assinatura consciente"
+      ],
+      "detalhes": [
+        "papel alinhado",
+        "caneta pousando",
+        "luz de janela",
+        "aperto de mão sóbrio"
+      ],
+      "cuidado": "Não prometa ganhar causa, prazo de decisão ou valor de indenização. Publicidade jurídica tem regra própria.",
+      "paleta": {
+        "fundo": "#101826",
+        "destaque": "#b9975b",
+        "texto": "#eef2f7"
+      }
+    },
+    {
+      "codigo": "CTB",
+      "slug": "contabilidade",
+      "nome": "Contabilidade",
+      "publico": "empresários cansados de imposto surpresa e papelada",
+      "desejo": "saber o que pagar, quando pagar e o que sobra",
+      "oferta": "rotina fiscal organizada, folha e orientação para decidir com número real",
+      "acao": "Organizar minha empresa",
+      "prova": "serviços reais, prazos, canais de atendimento e responsável técnico",
+      "heroi": "painel financeiro simples ganhando ordem",
+      "ambientes": [
+        "mesa do empresário",
+        "documentos separados",
+        "reunião de fechamento",
+        "calendário de obrigações"
+      ],
+      "detalhes": [
+        "nota sendo conferida",
+        "gráfico simples subindo",
+        "carimbo ou assinatura digital",
+        "celular com lembrete"
+      ],
+      "cuidado": "Não prometa economia de imposto sem análise e não exponha dado de cliente em exemplo.",
+      "paleta": {
+        "fundo": "#f5f8f7",
+        "destaque": "#0f766e",
+        "texto": "#17332f"
+      }
+    },
+    {
+      "codigo": "CNS",
+      "slug": "consultoria-empresarial",
+      "nome": "Consultoria empresarial",
+      "publico": "donos de empresa travados em venda, equipe ou processo",
+      "desejo": "enxergar o gargalo e o próximo passo sem discurso vazio",
+      "oferta": "diagnóstico, plano priorizado e acompanhamento da execução",
+      "acao": "Pedir um diagnóstico",
+      "prova": "método, entregas, prazos e casos somente com autorização",
+      "heroi": "mapa do negócio sendo desenhado na parede",
+      "ambientes": [
+        "sala de reunião",
+        "quadro de prioridades",
+        "equipe trabalhando",
+        "indicador acompanhado"
+      ],
+      "detalhes": [
+        "postite mudando de lugar",
+        "linha ligando etapas",
+        "número conferido na fonte",
+        "decisão registrada"
+      ],
+      "cuidado": "Não invente resultado de cliente, faturamento ou garantia de crescimento.",
+      "paleta": {
+        "fundo": "#f8f7f4",
+        "destaque": "#7c3aed",
+        "texto": "#241b35"
+      }
+    },
+    {
+      "codigo": "AGE",
+      "slug": "agencia-de-marketing",
+      "nome": "Agência de marketing",
+      "publico": "empresas que precisam de cliente, não de post bonito sem retorno",
+      "desejo": "ver estratégia virando demanda mensurável",
+      "oferta": "posicionamento, campanha e página trabalhando juntos",
+      "acao": "Pedir uma análise",
+      "prova": "trabalhos reais, processo, entregas e métricas com contexto",
+      "heroi": "campanha saindo da ideia para a tela do cliente",
+      "ambientes": [
+        "mesa de estratégia",
+        "produção de conteúdo",
+        "anúncio no celular",
+        "reunião de resultados"
+      ],
+      "detalhes": [
+        "roteiro sendo marcado",
+        "câmera gravando",
+        "gráfico com período claro",
+        "mensagem de cliente chegando"
+      ],
+      "cuidado": "Não prometa venda, retorno sobre anúncio ou posição no Google. Número sem período e custo é propaganda vazia.",
+      "paleta": {
+        "fundo": "#120f1d",
+        "destaque": "#ff5c39",
+        "texto": "#fff4ed"
+      }
+    },
+    {
+      "codigo": "SAA",
+      "slug": "software-saas",
+      "nome": "Software SaaS",
+      "publico": "equipes perdendo tempo em tarefa repetida e planilha solta",
+      "desejo": "ver o trabalho andando sozinho, com controle",
+      "oferta": "automação, painel claro e implantação acompanhada",
+      "acao": "Começar o teste",
+      "prova": "recursos reais, preço, limites do plano e suporte disponível",
+      "heroi": "painel do sistema organizando tarefas em tempo real",
+      "ambientes": [
+        "tela inicial do produto",
+        "fluxo de automação",
+        "equipe usando",
+        "relatório final"
+      ],
+      "detalhes": [
+        "cursor clicando de verdade",
+        "status mudando",
+        "alerta útil",
+        "busca encontrando o item"
+      ],
+      "cuidado": "Não mostre tela de recurso que não existe e não invente integração, cliente ou economia de tempo.",
+      "paleta": {
+        "fundo": "#0b1020",
+        "destaque": "#6d5cff",
+        "texto": "#eef2ff"
+      }
+    },
+    {
+      "codigo": "APP",
+      "slug": "aplicativo-mobile",
+      "nome": "Aplicativo mobile",
+      "publico": "pessoas decidindo baixar e dar uma chance ao app",
+      "desejo": "entender em segundos o que o app resolve",
+      "oferta": "benefício principal, telas reais e download direto",
+      "acao": "Baixar o aplicativo",
+      "prova": "telas atuais, avaliações reais e requisitos do aparelho",
+      "heroi": "celular na mão resolvendo a tarefa principal",
+      "ambientes": [
+        "tela inicial",
+        "fluxo principal",
+        "notificação útil",
+        "resultado na mão do usuário"
+      ],
+      "detalhes": [
+        "dedo tocando o botão",
+        "tela respondendo rápido",
+        "ícone reconhecível",
+        "uso na rua ou em casa"
+      ],
+      "cuidado": "Não use tela antiga, avaliação inventada nem botão de loja que leva para lugar errado.",
+      "paleta": {
+        "fundo": "#f6f7fb",
+        "destaque": "#2563eb",
+        "texto": "#172554"
+      }
+    },
+    {
+      "codigo": "FOT",
+      "slug": "fotografo-e-videomaker",
+      "nome": "Fotógrafo e videomaker",
+      "publico": "pessoas e marcas querendo registrar um momento sem foto genérica",
+      "desejo": "sentir a cena antes de contratar",
+      "oferta": "direção leve, olhar autoral e entrega organizada",
+      "acao": "Ver disponibilidade",
+      "prova": "portfólio real, pacotes, prazo de entrega e bastidores",
+      "heroi": "câmera focando o instante decisivo",
+      "ambientes": [
+        "bastidor da sessão",
+        "retrato final",
+        "detalhe da lente",
+        "galeria entregue"
+      ],
+      "detalhes": [
+        "foco respirando",
+        "luz mudando no rosto",
+        "clique no momento certo",
+        "álbum sendo aberto"
+      ],
+      "cuidado": "Não use foto de outro profissional no portfólio e não prometa prazo de entrega que a agenda não sustenta.",
+      "paleta": {
+        "fundo": "#111111",
+        "destaque": "#d6c7a8",
+        "texto": "#f7f3ea"
+      }
+    },
+    {
+      "codigo": "MUS",
+      "slug": "musico-e-banda",
+      "nome": "Músico e banda",
+      "publico": "contratantes e fãs querendo sentir o show antes de chamar",
+      "desejo": "ouvir a energia e imaginar a pista cheia",
+      "oferta": "show ao vivo, repertório claro e contato direto para data",
+      "acao": "Consultar uma data",
+      "prova": "vídeos reais de palco, repertório, estrutura levada e cidades atendidas",
+      "heroi": "palco acendendo no primeiro acorde",
+      "ambientes": [
+        "entrada do público",
+        "palco em ação",
+        "plateia cantando",
+        "bastidor antes do show"
+      ],
+      "detalhes": [
+        "luz cortando a fumaça",
+        "mão no instrumento",
+        "refrão com a plateia",
+        "setlist sobre o palco"
+      ],
+      "cuidado": "Não use áudio de estúdio como se fosse ao vivo e não invente agenda, público ou contratante.",
+      "paleta": {
+        "fundo": "#0d0a14",
+        "destaque": "#eab308",
+        "texto": "#fff7db"
+      }
+    },
+    {
+      "codigo": "EVE",
+      "slug": "evento-e-casamento",
+      "nome": "Evento e casamento",
+      "publico": "noivos e organizadores com medo de o dia sair do controle",
+      "desejo": "ver a festa pronta e sentir alívio",
+      "oferta": "planejamento, fornecedores coordenados e cronograma do dia",
+      "acao": "Contar meu plano",
+      "prova": "eventos reais, serviços incluídos e limites de cada pacote",
+      "heroi": "salão pronto segundos antes dos convidados",
+      "ambientes": [
+        "entrada decorada",
+        "mesa principal",
+        "pista de dança",
+        "detalhe do buquê ou do convite"
+      ],
+      "detalhes": [
+        "vela acendendo",
+        "cadeiras alinhadas",
+        "música começando",
+        "abraço de alívio"
+      ],
+      "cuidado": "Não prometa fornecedor, data ou preço sem contrato e não use foto de evento que não organizou.",
+      "paleta": {
+        "fundo": "#fbf7f0",
+        "destaque": "#b08d57",
+        "texto": "#3b2d20"
+      }
+    },
+    {
+      "codigo": "TUR",
+      "slug": "turismo-e-passeios",
+      "nome": "Turismo e passeios",
+      "publico": "viajantes querendo aproveitar o lugar sem cair em furada",
+      "desejo": "se imaginar no passeio e saber exatamente o que está incluído",
+      "oferta": "roteiro guiado, ponto de encontro claro e grupo no tamanho certo",
+      "acao": "Reservar meu passeio",
+      "prova": "roteiro real, duração, o que inclui, o que não inclui e política de chuva",
+      "heroi": "barco ou trilha revelando a paisagem principal",
+      "ambientes": [
+        "ponto de encontro",
+        "caminho até a vista",
+        "parada principal",
+        "retorno no fim do dia"
+      ],
+      "detalhes": [
+        "mapa na mão",
+        "água e vento em movimento",
+        "guia apontando o detalhe",
+        "foto do grupo autorizada"
+      ],
+      "cuidado": "Não esconda taxa, esforço físico, risco ou tempo de deslocamento. Natureza não aceita promessa de clima perfeito.",
+      "paleta": {
+        "fundo": "#eef8f5",
+        "destaque": "#0e7490",
+        "texto": "#12333d"
+      }
+    },
+    {
+      "codigo": "CST",
+      "slug": "construtora",
+      "nome": "Construtora",
+      "publico": "famílias e investidores acompanhando obra com medo de atraso",
+      "desejo": "ver a obra avançando com método e transparência",
+      "oferta": "cronograma, visitas acompanhadas e acabamento conferido",
+      "acao": "Conhecer o empreendimento",
+      "prova": "obras entregues, estágio atual, responsáveis técnicos e condições completas",
+      "heroi": "estrutura subindo andar por andar",
+      "ambientes": [
+        "terreno e fundação",
+        "estrutura em obra",
+        "apartamento decorado",
+        "entrega das chaves"
+      ],
+      "detalhes": [
+        "guindaste em movimento",
+        "capacete e prancheta",
+        "concreto sendo nivelado",
+        "luz entrando no ambiente pronto"
+      ],
+      "cuidado": "Não prometa entrega, valorização ou acabamento fora do memorial. Render precisa ser identificado como ilustração.",
+      "paleta": {
+        "fundo": "#f4f4f2",
+        "destaque": "#c2410c",
+        "texto": "#292524"
+      }
+    },
+    {
+      "codigo": "SOL",
+      "slug": "energia-solar",
+      "nome": "Energia solar",
+      "publico": "famílias e empresas cansadas da conta de luz",
+      "desejo": "entender quanto gera, quanto custa e quando se paga",
+      "oferta": "estudo do telhado, projeto aprovado e instalação acompanhada",
+      "acao": "Pedir um estudo",
+      "prova": "equipamentos reais, garantia, processo de homologação e contas somente autorizadas",
+      "heroi": "painel solar captando a primeira luz do dia",
+      "ambientes": [
+        "telhado antes",
+        "instalação dos painéis",
+        "inversor em funcionamento",
+        "casa usando a energia"
+      ],
+      "detalhes": [
+        "sol refletindo no vidro",
+        "cabo sendo conectado",
+        "aplicativo mostrando geração real",
+        "conta sendo comparada com período claro"
+      ],
+      "cuidado": "Não prometa zerar a conta nem retorno em prazo fixo sem estudo do consumo e da tarifa.",
+      "paleta": {
+        "fundo": "#071827",
+        "destaque": "#facc15",
+        "texto": "#e0f2fe"
+      }
+    },
+    {
+      "codigo": "LIM",
+      "slug": "limpeza-e-manutencao",
+      "nome": "Limpeza e manutenção",
+      "publico": "pessoas e empresas querendo o lugar pronto sem dor de cabeça",
+      "desejo": "ver o antes virar depois com método e cuidado",
+      "oferta": "equipe identificada, checklist do serviço e retorno se algo ficar fora do combinado",
+      "acao": "Pedir um orçamento",
+      "prova": "serviços reais, área atendida, produtos usados e garantia escrita",
+      "heroi": "ambiente sendo limpo em sequência satisfatória",
+      "ambientes": [
+        "entrada do imóvel",
+        "equipe trabalhando",
+        "detalhe conferido",
+        "ambiente pronto"
+      ],
+      "detalhes": [
+        "pano revelando a superfície",
+        "ferramenta certa na mão",
+        "checklist marcado",
+        "luz entrando no ambiente limpo"
+      ],
+      "cuidado": "Não use antes e depois de outro serviço e não prometa remoção de mancha sem avaliar o material.",
+      "paleta": {
+        "fundo": "#f2fbf8",
+        "destaque": "#0d9488",
+        "texto": "#173a36"
+      }
+    },
+    {
+      "codigo": "DEL",
+      "slug": "delivery-e-lanchonete",
+      "nome": "Delivery e lanchonete",
+      "publico": "clientes com fome decidindo rápido pelo celular",
+      "desejo": "montar o pedido em poucos toques e saber quando chega",
+      "oferta": "cardápio direto, taxa clara e acompanhamento do pedido",
+      "acao": "Ver o cardápio e pedir",
+      "prova": "itens reais, bairros, taxa, tempo estimado e formas de pagamento",
+      "heroi": "pedido sendo montado e saindo para entrega",
+      "ambientes": [
+        "cozinha em ritmo",
+        "montagem do lanche",
+        "embalagem fechando",
+        "entregador chegando"
+      ],
+      "detalhes": [
+        "vapor do preparo",
+        "molho sendo colocado",
+        "selo da embalagem",
+        "celular confirmando o pedido"
+      ],
+      "cuidado": "Não esconda taxa, pedido mínimo ou bairro fora da área. Tempo estimado precisa nascer da operação real.",
+      "paleta": {
+        "fundo": "#fff7ed",
+        "destaque": "#dc2626",
+        "texto": "#2a120b"
+      }
+    },
+    {
+      "codigo": "PRO",
+      "slug": "produto-fisico-premium",
+      "nome": "Produto físico premium",
+      "publico": "compradores comparando qualidade antes de pagar mais caro",
+      "desejo": "sentir material, peso e acabamento pela tela",
+      "oferta": "produto autoral, garantia clara e compra sem letra miúda",
+      "acao": "Comprar o meu",
+      "prova": "medidas, materiais, prazo de envio, troca e garantia reais",
+      "heroi": "produto girando sobre fundo limpo",
+      "ambientes": [
+        "produto fechado",
+        "detalhe do material",
+        "uso na mão",
+        "caixa e acessórios"
+      ],
+      "detalhes": [
+        "luz deslizando na superfície",
+        "fecho abrindo",
+        "textura de perto",
+        "embalagem sendo aberta"
+      ],
+      "cuidado": "Não invente material, origem, certificação nem escassez. Produto precisa ser o mesmo que chega na caixa.",
+      "paleta": {
+        "fundo": "#111111",
+        "destaque": "#c8a96a",
+        "texto": "#f7f2e7"
+      }
+    },
+    {
+      "codigo": "POR",
+      "slug": "portfolio-pessoal",
+      "nome": "Portfólio pessoal",
+      "publico": "clientes e empregadores avaliando se a pessoa resolve o problema deles",
+      "desejo": "ver prova de trabalho e entender o diferencial em minutos",
+      "oferta": "especialidade clara, casos reais e contato direto",
+      "acao": "Conversar sobre um projeto",
+      "prova": "trabalhos reais, papel exercido em cada caso e resultados com contexto",
+      "heroi": "mesa de trabalho com o projeto principal aberto",
+      "ambientes": [
+        "retrato profissional",
+        "projeto em destaque",
+        "processo de trabalho",
+        "entrega final"
+      ],
+      "detalhes": [
+        "anotação sendo feita",
+        "tela com o trabalho real",
+        "ferramenta da profissão",
+        "assinatura visual discreta"
+      ],
+      "cuidado": "Não assine trabalho de equipe como se fosse só seu e não invente cliente, prêmio ou resultado.",
+      "paleta": {
+        "fundo": "#f7f5ef",
+        "destaque": "#1d4ed8",
+        "texto": "#1c2430"
+      }
+    }
+  ],
+  "estruturas": [
+    {
+      "slug": "filme-na-rolagem",
+      "nome": "Filme na rolagem",
+      "resumo": "A rolagem vira o botão de play. O visitante desce a página e a história avança, volta e avança de novo.",
+      "quando_usar": "Quando existe uma transformação, um processo ou um produto que precisa ser visto em movimento.",
+      "quando_evitar": "Quando a pessoa precisa de preço e telefone em cinco segundos. Nesse caso, use a página direta de vendas.",
+      "composicao": "Palco fixo em tela cheia, texto curto entrando por cena e página normal depois do filme.",
+      "movimento": "Progresso único da rolagem controla filme, texto e botão. Nada anda sozinho sem a mão do visitante.",
+      "secoes": [
+        "Abertura com promessa visual",
+        "Cenas da transformação",
+        "Prova real",
+        "Oferta e condições",
+        "Chamada para ação"
+      ],
+      "midia": "Vídeo curto de câmera contínua ou sequência de imagens do mesmo ângulo. Sem vídeo, use fotos reais com zoom e deslocamento suaves.",
+      "interacao": "Rolar para avançar e voltar. Botão principal sempre alcançável no fim de cada bloco importante.",
+      "celular": "No celular, enquadramento vertical, texto fora do centro do assunto e filme mais leve. Se a conexão falhar, a primeira imagem já conta a história.",
+      "tecnica": "Use um único valor de progresso, suavize a leitura da rolagem e desenhe quadros já decodificados ou imagens otimizadas. Não dependa de mudar o tempo do vídeo a cada rolagem, porque isso costuma travar.",
+      "cenas": [
+        "A cena abre no ponto mais reconhecível de {heroi}.",
+        "A câmera aproxima e revela o primeiro detalhe importante.",
+        "O processo acontece diante do visitante, sem corte escondido.",
+        "O resultado aparece junto da prova que sustenta a promessa.",
+        "A oferta entra com preço ou condição somente se forem reais, e o botão chama para {acao}."
+      ]
+    },
+    {
+      "slug": "entrar-no-lugar",
+      "nome": "Entrar no lugar",
+      "resumo": "O visitante sai da rua, atravessa a porta e chega ao ponto que vende o lugar.",
+      "quando_usar": "Para negócio com endereço, ambiente e experiência presencial.",
+      "quando_evitar": "Quando o lugar ainda não existe ou as fotos não representam o espaço real.",
+      "composicao": "Câmera em primeira pessoa, paradas curtas com legenda e página de serviços depois da entrada.",
+      "movimento": "Rolagem ou arraste move a câmera. Cada parada acende um texto e, no fim, um botão real.",
+      "secoes": [
+        "Rua ou entrada",
+        "Travessia da porta",
+        "Ponto principal do lugar",
+        "Serviços e prova",
+        "Como chegar e agir"
+      ],
+      "midia": "Vídeo de caminhada contínua, fotos dos ambientes na mesma ordem ou cena 3D simples. A alternativa honesta é uma sequência de fotos reais com transição suave.",
+      "interacao": "Rolar para andar, voltar para sair e tocar nos pontos de interesse.",
+      "celular": "Mapa, telefone e botão de rota precisam ficar a um toque. No celular, a câmera não pode esconder o botão atrás de texto.",
+      "tecnica": "Mantenha uma linha do tempo só, com paradas nomeadas. Pré-carregue a imagem inicial e não deixe tela preta enquanto o filme carrega.",
+      "cenas": [
+        "O visitante começa fora, vendo {ambiente1} como quem chega da rua.",
+        "A porta abre e a câmera entra sem corte brusco.",
+        "O caminho passa pelo detalhe que prova cuidado e organização.",
+        "A câmera para no ponto que mais vende a experiência.",
+        "O convite final mostra endereço somente se for real e chama para {acao}."
+      ]
+    },
+    {
+      "slug": "produto-que-se-abre",
+      "nome": "Produto que se abre",
+      "resumo": "O produto se separa em camadas, mostra o que tem dentro e volta a fechar.",
+      "quando_usar": "Para produto com partes, ingredientes, tecnologia ou montagem que merece explicação.",
+      "quando_evitar": "Quando abrir o produto exigiria inventar peça, ingrediente ou funcionamento.",
+      "composicao": "Produto grande no centro, rótulos curtos surgindo ao lado e comparação no fim.",
+      "movimento": "Rolagem separa, gira levemente e fecha. Cada camada ganha nome e benefício comprovável.",
+      "secoes": [
+        "Produto fechado",
+        "Camadas nomeadas",
+        "Detalhe que diferencia",
+        "Variações ou tamanhos",
+        "Compra ou pedido"
+      ],
+      "midia": "Foto ou modelo do produto em fundo limpo, imagens das partes reais ou ilustração técnica identificada como ilustração.",
+      "interacao": "Rolar para abrir e fechar. Toque em uma camada para ler o detalhe sem sair da cena.",
+      "celular": "Rótulos viram lista abaixo do produto no celular. Nada de letra miúda sobre a imagem.",
+      "tecnica": "Use transformações de posição, escala e opacidade. Evite animar largura e altura, porque isso pesa e quebra o layout.",
+      "cenas": [
+        "{heroi} aparece fechado, grande e reconhecível.",
+        "A primeira camada se afasta e ganha nome.",
+        "As partes internas surgem na ordem em que a pessoa usaria o produto.",
+        "Um detalhe de qualidade ocupa a tela por alguns segundos.",
+        "O produto fecha, as opções reais aparecem e o botão chama para {acao}."
+      ]
+    },
+    {
+      "slug": "produto-3d-giratorio",
+      "nome": "Produto 3D giratório",
+      "resumo": "A pessoa gira, aproxima e inspeciona o objeto como se estivesse na mão dela.",
+      "quando_usar": "Para produto, peça, imóvel em miniatura ou objeto que precisa ser visto de vários ângulos.",
+      "quando_evitar": "Quando o modelo 3D ficaria pior que uma boa foto. Modelo feio destrói confiança.",
+      "composicao": "Objeto ocupando metade da tela, controles simples e informações ao redor sem competir.",
+      "movimento": "Arrastar gira, pinçar aproxima e botões levam a ângulos importantes. A página continua rolando fora do objeto.",
+      "secoes": [
+        "Objeto em destaque",
+        "Pontos de detalhe",
+        "Variações reais",
+        "Prova e condições",
+        "Ação principal"
+      ],
+      "midia": "Modelo 3D real, sequência de fotos em volta do produto ou objeto simples construído em código com boa luz.",
+      "interacao": "Arrastar, tocar nos pontos e trocar variação quando existir.",
+      "celular": "No celular, o dedo sobre o objeto gira o objeto, mas a página ainda precisa rolar com gesto claro fora dele ou com botão de continuar.",
+      "tecnica": "Comece com imagem de pôster, carregue o 3D depois e reduza a nitidez em aparelho fraco. Sem WebGL, mostre fotos e o mesmo conteúdo.",
+      "cenas": [
+        "{heroi} surge com luz boa e tamanho de protagonista.",
+        "Um convite curto ensina a arrastar para girar.",
+        "Pontos de detalhe aparecem nos lugares que importam.",
+        "A variação real muda cor, tamanho ou acabamento sem trocar o produto.",
+        "Preço, prazo e garantia reais entram antes do botão para {acao}."
+      ]
+    },
+    {
+      "slug": "hero-vivo",
+      "nome": "Primeira tela viva",
+      "resumo": "A primeira tela já mostra o mundo do negócio em movimento, com uma frase forte e um botão claro.",
+      "quando_usar": "Quando a decisão é rápida e a imagem certa vende em segundos.",
+      "quando_evitar": "Quando movimento de fundo atrapalha leitura, preço ou confiança.",
+      "composicao": "Mídia em tela cheia ou metade da tela, título grande, prova curta e botão sem concorrência.",
+      "movimento": "Movimento ambiente lento, entrada única do título e microinteração no botão. Sem efeito em tudo.",
+      "secoes": [
+        "Primeira tela",
+        "Benefícios prováveis",
+        "Como funciona",
+        "Prova",
+        "Oferta e ação"
+      ],
+      "midia": "Vídeo curto em loop sem som, foto forte ou cena desenhada em código. A imagem precisa ser do negócio ou claramente ilustrativa.",
+      "interacao": "Botão principal, rolagem natural e prova acessível sem abrir dez telas.",
+      "celular": "Título curto, botão acima da dobra e vídeo leve ou foto no celular fraco.",
+      "tecnica": "Defina fundo e título antes da mídia chegar. Use imagem de pôster e respeite a preferência por menos movimento.",
+      "cenas": [
+        "A primeira imagem mostra {heroi} sem precisar de explicação.",
+        "O título promete somente o que a oferta sustenta.",
+        "Uma prova curta aparece perto do botão.",
+        "A rolagem revela como funciona em três passos simples.",
+        "O fechamento repete a ação principal: {acao}."
+      ]
+    },
+    {
+      "slug": "historia-em-capitulos",
+      "nome": "História em capítulos",
+      "resumo": "A página conta uma história curta em capítulos, com imagem fixa mudando conforme o texto avança.",
+      "quando_usar": "Para marca, processo, trajetória ou serviço que precisa de confiança antes do preço.",
+      "quando_evitar": "Quando a história é enfeite e o visitante só quer resolver um problema urgente.",
+      "composicao": "Texto de um lado, imagem fixa do outro, capítulos numerados somente porque existe sequência real.",
+      "movimento": "Cada capítulo troca a imagem com transição suave e mantém o progresso visível.",
+      "secoes": [
+        "Problema ou desejo",
+        "Virada",
+        "Método",
+        "Prova",
+        "Convite"
+      ],
+      "midia": "Fotos reais do processo, bastidores autorizados ou ilustrações coerentes com a marca.",
+      "interacao": "Rolar capítulo por capítulo, com índice curto para pular ao preço ou contato.",
+      "celular": "Imagem acima do texto, capítulo curto e botão fixo discreto quando fizer sentido.",
+      "tecnica": "Use observação de entrada na tela ou linha do tempo de rolagem. Conteúdo precisa existir no HTML, não só dentro da imagem.",
+      "cenas": [
+        "O primeiro capítulo nomeia o desejo de {publico}.",
+        "O obstáculo aparece sem dramatizar nem inventar dor.",
+        "O método mostra o que a empresa faz de diferente.",
+        "A prova entra com nome, contexto e autorização quando envolver cliente.",
+        "O último capítulo convida para {acao} sem pressão falsa."
+      ]
+    },
+    {
+      "slug": "antes-e-depois",
+      "nome": "Antes e depois",
+      "resumo": "A pessoa arrasta uma linha e vê a mudança com os próprios olhos.",
+      "quando_usar": "Para reforma, limpeza, beleza, organização, design e qualquer transformação visual comprovável.",
+      "quando_evitar": "Quando não há autorização, quando a luz muda para enganar ou quando o resultado varia muito.",
+      "composicao": "Imagem grande comparável, legenda honesta do contexto e explicação do processo logo abaixo.",
+      "movimento": "Arraste revela o depois. Na rolagem, a linha pode avançar uma vez para ensinar o gesto.",
+      "secoes": [
+        "Comparação principal",
+        "Processo da transformação",
+        "Cuidados e limites",
+        "Prova com contexto",
+        "Ação principal"
+      ],
+      "midia": "Par de imagens do mesmo ângulo, mesma luz e mesmo enquadramento. Sem par honesto, não use este modelo.",
+      "interacao": "Arrastar a linha, tocar nos rótulos e abrir o processo.",
+      "celular": "Alvo de toque grande, rótulos legíveis e alternativa em duas fotos empilhadas.",
+      "tecnica": "Use recorte por máscara e controle acessível por teclado. Descreva a imagem para leitor de tela sem exagerar o resultado.",
+      "cenas": [
+        "O antes aparece com contexto, sem humilhar ninguém.",
+        "A linha de comparação convida ao arraste.",
+        "O depois surge no mesmo ângulo e na mesma luz.",
+        "O processo explica tempo, cuidado e limite do resultado.",
+        "O convite para {acao} vem depois da prova, não antes dela."
+      ]
+    },
+    {
+      "slug": "vitrine-viva",
+      "nome": "Vitrine viva",
+      "resumo": "Cardápio, catálogo ou coleção vira uma vitrine que a pessoa explora sem se perder.",
+      "quando_usar": "Para muitos itens, sabores, peças, serviços ou planos que precisam de comparação.",
+      "quando_evitar": "Quando há um único produto e a vitrine só cria distração.",
+      "composicao": "Grade viva com destaque rotativo, filtros simples e detalhe abrindo sem sair da página.",
+      "movimento": "Troca de categoria com movimento curto, item escolhido crescendo e botão de pedido sempre visível.",
+      "secoes": [
+        "Destaque do dia ou da coleção",
+        "Categorias",
+        "Itens com preço real",
+        "Detalhe do item",
+        "Pedido ou contato"
+      ],
+      "midia": "Foto real de cada item importante. Item sem foto coerente entra sem foto, nunca com imagem errada.",
+      "interacao": "Filtrar, tocar para detalhar, favoritar quando fizer sentido e agir.",
+      "celular": "Busca e categorias alcançáveis com o polegar. Preço e disponibilidade legíveis sem zoom.",
+      "tecnica": "Carregue imagens fora da tela com atraso, reserve espaço para não pular o layout e mantenha filtro funcionando sem animação.",
+      "cenas": [
+        "Um item de destaque abre a vitrine e mostra o padrão de qualidade.",
+        "As categorias ajudam {publico} a achar rápido o que procura.",
+        "Cada item mostra nome, descrição curta e preço somente se for real.",
+        "O detalhe abre com opções verdadeiras e sem surpresa no fim.",
+        "O botão final chama para {acao} com o item escolhido já indicado."
+      ]
+    },
+    {
+      "slug": "tour-por-ambientes",
+      "nome": "Tour por ambientes",
+      "resumo": "A pessoa visita os espaços em ordem, com mapa simples e pontos de interesse.",
+      "quando_usar": "Para hotel, clínica, escola, academia, imóvel e qualquer lugar com vários ambientes.",
+      "quando_evitar": "Quando os ambientes são poucos e uma boa foto resolve.",
+      "composicao": "Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada.",
+      "movimento": "Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.",
+      "secoes": [
+        "Visão geral",
+        "Ambientes principais",
+        "Detalhes de conforto ou segurança",
+        "Regras e prova",
+        "Reserva ou visita"
+      ],
+      "midia": "Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.",
+      "interacao": "Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.",
+      "celular": "Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.",
+      "tecnica": "Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.",
+      "cenas": [
+        "A visão geral mostra onde cada ambiente fica.",
+        "A primeira parada é {ambiente1}, com o benefício mais visível.",
+        "As paradas seguintes provam cuidado, estrutura e organização.",
+        "Um detalhe de segurança ou conforto ganha tela própria.",
+        "O tour termina no convite para {acao}, com rota ou contato real."
+      ]
+    },
+    {
+      "slug": "prova-em-numeros",
+      "nome": "Prova em números",
+      "resumo": "Números reais viram uma história visual curta, com fonte e período ao lado.",
+      "quando_usar": "Quando existem dados verdadeiros que ajudam a decidir.",
+      "quando_evitar": "Quando o número é inventado, sem período ou escolhido para enganar.",
+      "composicao": "Número grande, explicação curta e gráfico simples somente se o dado pedir comparação.",
+      "movimento": "Contagem suave uma única vez, barra crescendo e fonte sempre visível.",
+      "secoes": [
+        "Pergunta que o número responde",
+        "Números principais",
+        "Como foi medido",
+        "Limites da prova",
+        "Ação"
+      ],
+      "midia": "Dados reais da empresa, documentos ou medições próprias. Sem dado, use prova qualitativa e troque de modelo.",
+      "interacao": "Tocar em um número para ver fonte, período e significado.",
+      "celular": "Número grande sem quebrar a linha e explicação logo abaixo, sem gráfico apertado.",
+      "tecnica": "Não anime número se a pessoa prefere menos movimento. Tabela simples acompanha qualquer gráfico.",
+      "cenas": [
+        "A página abre com a pergunta principal de {publico}.",
+        "O primeiro número responde sem rodeio e mostra o período.",
+        "O segundo número explica custo, tempo ou alcance com contexto.",
+        "A fonte e o limite da medição aparecem sem letra miúda.",
+        "Com a prova entendida, o botão chama para {acao}."
+      ]
+    },
+    {
+      "slug": "processo-passo-a-passo",
+      "nome": "Processo passo a passo",
+      "resumo": "O caminho inteiro aparece em etapas claras, do primeiro contato até a entrega.",
+      "quando_usar": "Para serviço com medo de surpresa, prazo, obra, tratamento, curso ou implantação.",
+      "quando_evitar": "Quando o processo é simples demais e a página vira burocracia visual.",
+      "composicao": "Linha de caminho com etapas, imagem ou ícone por etapa e tempo estimado somente se for real.",
+      "movimento": "Rolagem acende etapa por etapa. Etapa concluída muda de estado sem esconder as próximas.",
+      "secoes": [
+        "Primeiro contato",
+        "Avaliação ou escolha",
+        "Execução",
+        "Conferência",
+        "Entrega e próximo passo"
+      ],
+      "midia": "Fotos do processo real, telas do sistema ou ilustrações simples da mesma família visual.",
+      "interacao": "Tocar em uma etapa para ver o que a pessoa precisa fazer e o que a empresa faz.",
+      "celular": "Etapas verticais, texto curto e botão de ajuda sempre perto.",
+      "tecnica": "Use lista ordenada de verdade no HTML. Movimento é enfeite, a ordem precisa existir sem JavaScript.",
+      "cenas": [
+        "A primeira etapa mostra como começar sem compromisso escondido.",
+        "A avaliação explica o que será conferido antes de prometer.",
+        "A execução aparece com responsáveis e cuidados reais.",
+        "A conferência mostra como erro é pego antes da entrega.",
+        "A entrega termina com garantia ou suporte real e botão para {acao}."
+      ]
+    },
+    {
+      "slug": "colecao-em-carrossel-3d",
+      "nome": "Coleção em carrossel 3D",
+      "resumo": "Itens passam em uma prateleira curva e o item do centro abre sua história.",
+      "quando_usar": "Para portfólio, filmes, livros, peças, sabores e coleções com capas fortes.",
+      "quando_evitar": "Quando os itens precisam ser comparados lado a lado com preço e detalhe técnico.",
+      "composicao": "Prateleira curva, item central grande e painel de detalhe ao lado ou abaixo.",
+      "movimento": "Arrastar gira a coleção. Item central ganha escala, luz e texto.",
+      "secoes": [
+        "Coleção em movimento",
+        "Item em destaque",
+        "Detalhe e história",
+        "Outras opções",
+        "Ação"
+      ],
+      "midia": "Capas ou fotos reais dos itens, com mesmo tratamento visual. Não invente capa para item que não existe.",
+      "interacao": "Arrastar, usar setas e tocar no item central.",
+      "celular": "Carrossel vira lista horizontal com encaixe suave e botões grandes.",
+      "tecnica": "Use transformação 3D com moderação e alternativa em grade. Teclado precisa alcançar cada item.",
+      "cenas": [
+        "A coleção entra girando devagar para mostrar variedade.",
+        "Um item para no centro e ganha nome e história.",
+        "O detalhe mostra para quem ele serve e o que o diferencia.",
+        "A pessoa gira de novo sem perder o item que estava vendo.",
+        "O botão do item escolhido chama para {acao}."
+      ]
+    },
+    {
+      "slug": "configurador-visual",
+      "nome": "Configurador visual",
+      "resumo": "A pessoa escolhe opções e vê o resultado mudar na hora, com preço somente quando ele é calculável de verdade.",
+      "quando_usar": "Para produto com cor, tamanho, pacote, plano, montagem ou orçamento por escolhas claras.",
+      "quando_evitar": "Quando o preço depende de avaliação e o configurador fingiria precisão.",
+      "composicao": "Prévia grande, opções em botões claros e resumo sempre visível.",
+      "movimento": "Cada escolha atualiza a prévia com transição curta e marca o resumo.",
+      "secoes": [
+        "Prévia inicial",
+        "Escolhas principais",
+        "Resumo do que foi montado",
+        "Condições reais",
+        "Envio ou compra"
+      ],
+      "midia": "Fotos ou camadas do produto real, amostras de cor fiéis e ícones simples para opções sem imagem.",
+      "interacao": "Tocar nas opções, desfazer, comparar e enviar o resumo.",
+      "celular": "Prévia fixa no topo em tamanho menor e opções rolando abaixo.",
+      "tecnica": "Estado único das escolhas, resumo em texto e validação antes de enviar. Nada de preço calculado por chute.",
+      "cenas": [
+        "A prévia inicial mostra {heroi} na configuração mais comum.",
+        "A primeira escolha muda a prévia na hora.",
+        "Opções incompatíveis somem ou explicam por que não combinam.",
+        "O resumo lista tudo em linguagem simples, sem código interno.",
+        "O envio já leva as escolhas e chama para {acao}."
+      ]
+    },
+    {
+      "slug": "mapa-e-rota",
+      "nome": "Mapa e rota",
+      "resumo": "O lugar ganha contexto: bairro, caminho, pontos próximos e tempo de chegada sem inventar distância.",
+      "quando_usar": "Para negócio local, evento, passeio, imóvel e ponto de atendimento.",
+      "quando_evitar": "Quando o endereço não pode ser público ou a área atendida é o que importa, não o ponto exato.",
+      "composicao": "Mapa estilizado ou incorporado, rota desenhada e cartões de referência ao redor.",
+      "movimento": "Rolagem desenha a rota. Toque em um ponto mostra o que há ali.",
+      "secoes": [
+        "Onde fica",
+        "Como chegar",
+        "O que há por perto",
+        "Horário e contato reais",
+        "Traçar rota ou agir"
+      ],
+      "midia": "Mapa real, foto da fachada e referências verdadeiras do entorno. Distância só com fonte ou medição.",
+      "interacao": "Tocar nos pontos, abrir rota no aplicativo de mapas e ligar ou chamar no WhatsApp quando houver.",
+      "celular": "Botões de rota e contato grandes, endereço copiável e mapa que não rouba a rolagem da página.",
+      "tecnica": "Não carregue mapa pesado antes do conteúdo principal. Ofereça endereço em texto e link de rota como alternativa.",
+      "cenas": [
+        "A fachada ou o ponto de partida aparece primeiro.",
+        "A rota é desenhada até {ambiente1} sem esconder o caminho real.",
+        "Referências próximas ajudam a pessoa a se localizar.",
+        "Horário, estacionamento e acessibilidade entram somente se forem reais.",
+        "O botão final traça a rota ou chama para {acao}."
+      ]
+    },
+    {
+      "slug": "revista-editorial",
+      "nome": "Revista editorial",
+      "resumo": "A página parece uma matéria de revista boa: título forte, foto grande, texto com ritmo e prova no lugar certo.",
+      "quando_usar": "Para marca com história, especialista, produto de desejo e conteúdo que sustenta leitura.",
+      "quando_evitar": "Quando a pessoa precisa resolver urgência e não quer ler.",
+      "composicao": "Grade editorial assimétrica, foto sangrando na borda, citações reais e blocos de serviço entre capítulos.",
+      "movimento": "Revelação discreta por bloco, imagem com leve parallax e nenhum efeito competindo com a leitura.",
+      "secoes": [
+        "Capa da matéria",
+        "História ou ponto de vista",
+        "Serviços ou produtos",
+        "Prova e bastidores",
+        "Convite final"
+      ],
+      "midia": "Fotografia editorial real, retratos autorizados e detalhes do trabalho. Banco de imagem genérico enfraquece este modelo.",
+      "interacao": "Ler, pular por índice curto e agir quando estiver convencido.",
+      "celular": "Coluna única, título sem quebrar palavra e foto com legenda curta.",
+      "tecnica": "Tipografia com escala clara, contraste conferido e largura de linha confortável. Movimento reduzido desliga parallax.",
+      "cenas": [
+        "A capa apresenta {heroi} como assunto principal, sem enfeite vazio.",
+        "O texto conta o ponto de vista da marca em linguagem humana.",
+        "Serviços entram como capítulos, não como lista fria.",
+        "Bastidores e prova mostram quem faz e como faz.",
+        "O convite final chama para {acao} com a mesma elegância da capa."
+      ]
+    },
+    {
+      "slug": "pagina-direta-de-vendas",
+      "nome": "Página direta de vendas",
+      "resumo": "Página rápida e clara para decidir: oferta, prova, preço ou condição, perguntas e botão. Movimento só onde ajuda.",
+      "quando_usar": "Para anúncio, campanha, produto com preço e serviço que precisa converter sem rodeio.",
+      "quando_evitar": "Quando a marca precisa de imersão antes da oferta. Aí o filme ou a história trabalham melhor.",
+      "composicao": "Primeira tela com oferta e prova, blocos curtos de benefício, condições sem letra miúda e botão repetido com o mesmo nome.",
+      "movimento": "Entrada única, botão com resposta ao toque e perguntas abrindo sem pular a página.",
+      "secoes": [
+        "Oferta e botão",
+        "Para quem é e para quem não é",
+        "Como funciona",
+        "Preço, condição e garantia reais",
+        "Perguntas e ação final"
+      ],
+      "midia": "Foto ou vídeo curto do produto ou serviço real. Sem mídia boa, tipografia forte e prova valem mais que imagem genérica.",
+      "interacao": "Ler pouco, tirar dúvida e agir. Formulário curto, com erro explicado em linguagem simples.",
+      "celular": "Botão alcançável com o polegar, preço legível e formulário sem campo desnecessário.",
+      "tecnica": "HTML semântico, contraste alto, imagens leves e nenhum script bloqueando o botão. Meça velocidade no celular real ou em emulação honesta.",
+      "cenas": [
+        "A primeira tela diz o que é, para quem é e chama para {acao}.",
+        "Benefícios aparecem ligados a prova, não a adjetivo solto.",
+        "O como funciona cabe em três passos que uma pessoa leiga entende.",
+        "Preço, prazo, garantia e limite entram antes do formulário.",
+        "Perguntas frequentes removem o medo final e o botão repete a mesma ação."
+      ]
+    }
+  ],
+  "pares_de_fontes": [
+    {
+      "titulo": "Fraunces",
+      "texto": "Inter"
+    },
+    {
+      "titulo": "Sora",
+      "texto": "Inter"
+    },
+    {
+      "titulo": "Manrope",
+      "texto": "Manrope"
+    },
+    {
+      "titulo": "Playfair Display",
+      "texto": "Source Sans 3"
+    },
+    {
+      "titulo": "Archivo",
+      "texto": "Archivo"
+    },
+    {
+      "titulo": "Libre Baskerville",
+      "texto": "Public Sans"
+    },
+    {
+      "titulo": "Space Grotesk",
+      "texto": "Inter"
+    },
+    {
+      "titulo": "DM Serif Display",
+      "texto": "DM Sans"
+    },
+    {
+      "titulo": "Bricolage Grotesque",
+      "texto": "Inter"
+    },
+    {
+      "titulo": "Instrument Serif",
+      "texto": "Instrument Sans"
+    },
+    {
+      "titulo": "Outfit",
+      "texto": "Outfit"
+    },
+    {
+      "titulo": "Lora",
+      "texto": "Nunito Sans"
+    }
+  ]
+}

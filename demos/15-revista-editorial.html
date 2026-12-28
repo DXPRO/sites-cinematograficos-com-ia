@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revista editorial | Demonstração</title>
+<meta name="description" content="Capa, texto com ritmo, bastidor e convite final em grade editorial.">
+<style>:root{--bg:#fbf7f0;--surface:#ffffff;--ink:#3b2d20;--accent:#b08d57;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.cover{min-height:76vh;display:grid;align-content:end;border-radius:36px;padding:clamp(24px,6vw,72px);color:white;background:linear-gradient(180deg,transparent,#241a12),radial-gradient(circle at 75% 20%,#e7c58a,transparent 28%),linear-gradient(135deg,#8a6a45,#3b2d20)}.columns{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;margin-top:28px}.quote{font-size:clamp(1.6rem,4vw,3rem);line-height:1.05;letter-spacing:-.04em}@media(max-width:760px){.columns{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><section class='cover'><p>Matéria de capa</p><h1>O trabalho por dentro.</h1><p class='lead'>História, bastidor e prova com ritmo de revista boa, sem texto genérico ocupando espaço.</p></section><section class='columns'><article><h2>Um ponto de vista, não um slogan</h2><p>A página editorial funciona quando a marca tem algo para dizer. O texto conta como o trabalho é feito, o que ele recusa fazer e onde o cuidado aparece. Serviço entra como capítulo, não como lista fria.</p><p>Foto editorial real, retrato autorizado e detalhe do processo sustentam a leitura. Banco de imagem genérico enfraquece justamente o modelo que depende de verdade.</p></article><aside class='card'><p class='quote'>Detalhe pequeno, feito todo dia, vira reputação.</p><p class='note'>Citação de demonstração. Em página real, citação precisa de autor e autorização quando envolver cliente.</p><a class='btn' href='index.html'>Ver outras estruturas</a></aside></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Revista editorial. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script></script>
+</body>
+</html>

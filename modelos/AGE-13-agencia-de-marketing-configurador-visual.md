@@ -1,0 +1,171 @@
+---
+id: "AGE-13"
+segmento: "Agência de marketing"
+estrutura: "Configurador visual"
+publico: "empresas que precisam de cliente, não de post bonito sem retorno"
+acao_principal: "Pedir uma análise"
+forca_da_combinacao: "forte"
+---
+
+# AGE-13: Agência de marketing: Configurador visual
+
+A pessoa escolhe opções e vê o resultado mudar na hora, com preço somente quando ele é calculável de verdade.
+
+## Para quem este modelo serve
+
+- **Segmento:** Agência de marketing
+- **Público:** empresas que precisam de cliente, não de post bonito sem retorno
+- **Desejo que a página precisa despertar:** ver estratégia virando demanda mensurável
+- **Oferta que a página apresenta:** posicionamento, campanha e página trabalhando juntos
+- **Ação principal:** Pedir uma análise
+- **Prova que sustenta a página:** trabalhos reais, processo, entregas e métricas com contexto
+
+**Use quando:** Para produto com cor, tamanho, pacote, plano, montagem ou orçamento por escolhas claras.
+
+**Evite quando:** Quando o preço depende de avaliação e o configurador fingiria precisão.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por gráfico com período claro e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. A prévia inicial mostra campanha saindo da ideia para a tela do cliente na configuração mais comum.
+2. A primeira escolha muda a prévia na hora.
+3. Opções incompatíveis somem ou explicam por que não combinam.
+4. O resumo lista tudo em linguagem simples, sem código interno.
+5. O envio já leva as escolhas e chama para Pedir uma análise.
+
+## Estrutura da página
+
+1. **Prévia inicial.** Mostre campanha saindo da ideia para a tela do cliente e deixe claro, em uma frase, que a oferta é posicionamento, campanha e página trabalhando juntos.
+2. **Escolhas principais.** Conecte a cena ao desejo real de empresas que precisam de cliente, não de post bonito sem retorno: ver estratégia virando demanda mensurável.
+3. **Resumo do que foi montado.** Traga a prova sem enfeite: trabalhos reais, processo, entregas e métricas com contexto.
+4. **Condições reais.** Explique condição, limite e próximo passo em linguagem simples. Não prometa venda, retorno sobre anúncio ou posição no Google. Número sem período e custo é propaganda vazia.
+5. **Envio ou compra.** Feche com um único botão chamado "Pedir uma análise" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** campanha saindo da ideia para a tela do cliente
+- **Composição:** Prévia grande, opções em botões claros e resumo sempre visível.
+- **Assinatura deste modelo:** cartões com cantos bem marcados, título centralizado só na abertura, botão principal em barra inferior no celular.
+- **Paleta de partida:** fundo `#120f1d`, destaque `#ff5c39`, texto `#fff4ed`.
+- **Tipografia de partida:** Instrument Serif nos títulos e Instrument Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Conheça o trabalho por dentro". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Cor bonita que ninguém lê não serve. Teste título, texto comum e botão sobre o fundo real da página. O mínimo para texto comum é 4,5 para 1.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- mesa de estratégia
+- produção de conteúdo
+- anúncio no celular
+- reunião de resultados
+
+### Detalhes que dão verdade à página
+
+- roteiro sendo marcado
+- câmera gravando
+- gráfico com período claro
+- mensagem de cliente chegando
+
+## Movimento e interação
+
+Cada escolha atualiza a prévia com transição curta e marca o resumo.
+
+Tocar nas opções, desfazer, comparar e enviar o resumo.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Fotos ou camadas do produto real, amostras de cor fiéis e ícones simples para opções sem imagem.
+
+Não use imagem errada para preencher buraco. Item sem foto coerente entra sem foto, com texto claro. Buraco honesto é melhor que vitrine mentindo.
+
+## Celular, acessibilidade e velocidade
+
+Prévia fixa no topo em tamanho menor e opções rolando abaixo.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Estado único das escolhas, resumo em texto e validação antes de enviar. Nada de preço calculado por chute.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa venda, retorno sobre anúncio ou posição no Google. Número sem período e custo é propaganda vazia.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento agência de marketing, usando o modelo AGE-13: Configurador visual.
+
+Público: empresas que precisam de cliente, não de post bonito sem retorno.
+Desejo principal: ver estratégia virando demanda mensurável.
+Oferta real: posicionamento, campanha e página trabalhando juntos.
+Ação principal: Pedir uma análise.
+Prova permitida: trabalhos reais, processo, entregas e métricas com contexto.
+Assunto visual principal: campanha saindo da ideia para a tela do cliente.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Prévia inicial
+2. Escolhas principais
+3. Resumo do que foi montado
+4. Condições reais
+5. Envio ou compra
+
+Roteiro visual:
+1. A prévia inicial mostra campanha saindo da ideia para a tela do cliente na configuração mais comum.
+2. A primeira escolha muda a prévia na hora.
+3. Opções incompatíveis somem ou explicam por que não combinam.
+4. O resumo lista tudo em linguagem simples, sem código interno.
+5. O envio já leva as escolhas e chama para Pedir uma análise.
+
+Composição: Prévia grande, opções em botões claros e resumo sempre visível. Assinatura visual deste modelo: cartões com cantos bem marcados, título centralizado só na abertura, botão principal em barra inferior no celular.
+Movimento: Cada escolha atualiza a prévia com transição curta e marca o resumo.
+Interação: Tocar nas opções, desfazer, comparar e enviar o resumo.
+Mídia: Fotos ou camadas do produto real, amostras de cor fiéis e ícones simples para opções sem imagem.
+Celular: Prévia fixa no topo em tamanho menor e opções rolando abaixo.
+Técnica: Estado único das escolhas, resumo em texto e validação antes de enviar. Nada de preço calculado por chute.
+
+Direção visual inicial: fundo #120f1d, cor de destaque #ff5c39, texto #fff4ed. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Instrument Serif nos títulos e Instrument Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Conheça o trabalho por dentro". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

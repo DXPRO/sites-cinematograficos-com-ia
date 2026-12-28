@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página direta de vendas | Demonstração</title>
+<meta name="description" content="Oferta, prova, condição, perguntas e formulário curto sem rodeio.">
+<style>:root{--bg:#fff7ed;--surface:#ffffff;--ink:#2a120b;--accent:#dc2626;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.offer{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:center}.price{font-size:clamp(2.4rem,6vw,4.5rem);font-weight:900;letter-spacing:-.05em;line-height:1}form{display:grid;gap:14px}label{font-weight:750}input{width:100%;min-height:50px;border:1px solid #0003;border-radius:14px;padding:12px 14px}details{border-top:1px solid #0002;padding:16px 0}summary{font-weight:850;cursor:pointer}@media(max-width:760px){.offer{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><section class='offer'><div><p class='tag'>Oferta de demonstração, sem preço real de cliente</p><h1>Decida sem caçar informação.</h1><p class='lead'>O que é, para quem é, qual é a prova, qual é a condição e onde clica. Tudo antes do formulário.</p><ul><li>Benefício ligado a prova, não a adjetivo solto.</li><li>Taxa, prazo e limite antes do pedido.</li><li>Botão com o mesmo nome do começo ao fim.</li></ul></div><div class='card'><p class='note'>Exemplo de apresentação de preço</p><div class='price'>R$ 99</div><p>Valor fictício desta demonstração. Em página real, preço, parcela, taxa e garantia precisam ser verdadeiros.</p><form id='form' novalidate><div><label for='name'>Seu nome</label><input id='name' name='name' autocomplete='name' required></div><div><label for='phone'>WhatsApp</label><input id='phone' name='phone' autocomplete='tel' inputmode='tel' required></div><button class='btn' type='submit'>Quero começar</button><p class='note' id='feedback' role='status'>Formulário de prévia: ele não envia dados nesta demonstração.</p></form></div></section><section class='card' style='margin-top:22px'><h2>Perguntas que removem o medo final</h2><details><summary>Como funciona?</summary><p>Em três passos simples, com o que você faz e o que a empresa faz em cada um.</p></details><details><summary>Existe taxa escondida?</summary><p>Se existir taxa real, ela aparece antes do formulário. Nesta demonstração, nenhum valor é cobrança de verdade.</p></details><details><summary>E se eu me arrepender?</summary><p>Regra de troca, cancelamento ou garantia real entra aqui, sem letra miúda.</p></details></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Página direta de vendas. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script>form.addEventListener('submit',e=>{e.preventDefault();if(!name.value.trim()||!phone.value.trim()){feedback.textContent='Preencha nome e WhatsApp para continuar. Nada foi enviado.';return}feedback.textContent='Prévia conferida. Em página real, este ponto confirma o recebimento de verdade.'});</script>
+</body>
+</html>

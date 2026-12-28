@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produto que se abre | Demonstração</title>
+<meta name="description" content="Camadas se separam com um controle simples e voltam a fechar.">
+<style>:root{--bg:#111111;--surface:#1d1d1d;--ink:#f7f2e7;--accent:#c8a96a;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.layers{height:430px;display:grid;place-items:center;perspective:900px}.layer{width:min(420px,80vw);height:72px;border-radius:20px;display:grid;place-items:center;font-weight:800;margin:-8px;transition:transform .25s}.l1{background:#f2d492;color:#241a0d}.l2{background:#c0392b}.l3{background:#f7ead7;color:#241a0d}.l4{background:#7a4a21}input[type=range]{width:100%;min-height:44px}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><h1>Abra para entender.</h1><p class='lead'>Arraste e veja cada camada ganhar nome. Volte e o produto fecha de novo.</p><section class='card'><div class='layers' id='layers'><div class='layer l1'>Acabamento</div><div class='layer l2'>Recheio ou função principal</div><div class='layer l3'>Estrutura</div><div class='layer l4'>Base</div></div><label for='open'>Abrir o produto</label><input id='open' type='range' min='0' max='100' value='0'><p class='note'>Em produto real, cada camada precisa existir de verdade. Nada de peça inventada para enfeitar a cena.</p></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Produto que se abre. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script>const input=document.getElementById('open');const layers=[...document.querySelectorAll('.layer')];function update(){const v=input.value/100;layers.forEach((el,i)=>{el.style.transform='translateY('+((i-1.5)*v*54)+'px) rotateX('+(v*8)+'deg)'})}input.addEventListener('input',update);update();</script>
+</body>
+</html>

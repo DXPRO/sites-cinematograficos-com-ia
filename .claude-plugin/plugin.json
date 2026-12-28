@@ -1,0 +1,22 @@
+{
+  "name": "sites-cinematograficos-com-ia",
+  "description": "640 receitas de modelos de site em português, 5 skills, 16 demonstrações funcionais e regras claras contra dado inventado.",
+  "version": "1.0.0",
+  "author": {
+    "name": "David Ricardo",
+    "url": "https://github.com/DXPRO"
+  },
+  "homepage": "https://2base64.org/sites-cinematograficos/",
+  "repository": "https://github.com/DXPRO/sites-cinematograficos-com-ia",
+  "license": "MIT",
+  "keywords": [
+    "site",
+    "landing-page",
+    "cinematografico",
+    "rolagem",
+    "3d",
+    "portugues",
+    "catalogo",
+    "skill"
+  ]
+}

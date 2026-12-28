@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primeira tela viva | Demonstração</title>
+<meta name="description" content="A primeira tela mostra o mundo do negócio, a promessa provada e o botão.">
+<style>:root{--bg:#120f1d;--surface:#1d1830;--ink:#fff4ed;--accent:#ff5c39;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.hero{min-height:78vh;display:grid;align-content:center;position:relative;overflow:hidden;border-radius:36px;padding:clamp(24px,6vw,72px);background:radial-gradient(circle at 78% 22%,#ffb199,transparent 24%),linear-gradient(135deg,#24143d,#120f1d 62%)}.orb{position:absolute;width:340px;height:340px;border-radius:50%;right:-70px;top:12%;background:conic-gradient(from 40deg,#ff5c39,#facc15,#7c3aed,#ff5c39);filter:blur(2px);opacity:.85;animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.hero>*{position:relative;z-index:1}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><section class='hero'><div class='orb' aria-hidden='true'></div><p class='tag'>Primeira tela com assunto, prova curta e botão</p><h1>O cliente entende em segundos.</h1><p class='lead'>Movimento ambiente ajuda a olhar. Quem convence é a oferta clara com prova verdadeira do lado.</p><p><a class='btn' href='#prova'>Ver como funciona</a></p></section><section id='prova' class='grid three' style='margin-top:18px'><article class='card'><h2>Assunto claro</h2><p>A imagem mostra o mundo do negócio, não um fundo qualquer.</p></article><article class='card'><h2>Prova perto</h2><p>Avaliação, processo ou trabalho real aparece antes da dúvida crescer.</p></article><article class='card'><h2>Botão sem concorrência</h2><p>Uma ação principal, com nome que diz o que acontece.</p></article></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Primeira tela viva. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+---
+id: "APP-09"
+segmento: "Aplicativo mobile"
+estrutura: "Tour por ambientes"
+publico: "pessoas decidindo baixar e dar uma chance ao app"
+acao_principal: "Baixar o aplicativo"
+forca_da_combinacao: "experimental"
+---
+
+# APP-09: Aplicativo mobile: Tour por ambientes
+
+A pessoa visita os espaços em ordem, com mapa simples e pontos de interesse.
+
+## Para quem este modelo serve
+
+- **Segmento:** Aplicativo mobile
+- **Público:** pessoas decidindo baixar e dar uma chance ao app
+- **Desejo que a página precisa despertar:** entender em segundos o que o app resolve
+- **Oferta que a página apresenta:** benefício principal, telas reais e download direto
+- **Ação principal:** Baixar o aplicativo
+- **Prova que sustenta a página:** telas atuais, avaliações reais e requisitos do aparelho
+
+**Use quando:** Para hotel, clínica, escola, academia, imóvel e qualquer lugar com vários ambientes.
+
+**Evite quando:** Quando os ambientes são poucos e uma boa foto resolve.
+
+**Força desta combinação: experimental.** A combinação é possível, mas exige tradução cuidadosa: transforme itens, ambientes ou camadas em serviços, etapas, provas ou objetos reais deste segmento. Se a tradução ficar forçada, escolha uma combinação forte em vez de enfeitar a página.
+
+Se eu tivesse que escolher um detalhe para caprichar, seria tela respondendo rápido. É o tipo de coisa pequena que faz a pessoa acreditar no resto.
+
+## Roteiro em cinco cenas
+
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é tela inicial, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Baixar o aplicativo, com rota ou contato real.
+
+## Estrutura da página
+
+1. **Visão geral.** Mostre celular na mão resolvendo a tarefa principal e deixe claro, em uma frase, que a oferta é benefício principal, telas reais e download direto.
+2. **Ambientes principais.** Conecte a cena ao desejo real de pessoas decidindo baixar e dar uma chance ao app: entender em segundos o que o app resolve.
+3. **Detalhes de conforto ou segurança.** Traga a prova sem enfeite: telas atuais, avaliações reais e requisitos do aparelho.
+4. **Regras e prova.** Explique condição, limite e próximo passo em linguagem simples. Não use tela antiga, avaliação inventada nem botão de loja que leva para lugar errado.
+5. **Reserva ou visita.** Feche com um único botão chamado "Baixar o aplicativo" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** celular na mão resolvendo a tarefa principal
+- **Composição:** Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada.
+- **Assinatura deste modelo:** coluna lateral fixa no computador, conteúdo principal largo e calmo, botão principal visível na coluna e no fechamento.
+- **Paleta de partida:** fundo `#f6f7fb`, destaque `#2563eb`, texto `#172554`.
+- **Tipografia de partida:** Lora nos títulos e Nunito Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Clareza para decidir, beleza para lembrar". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- tela inicial
+- fluxo principal
+- notificação útil
+- resultado na mão do usuário
+
+### Detalhes que dão verdade à página
+
+- dedo tocando o botão
+- tela respondendo rápido
+- ícone reconhecível
+- uso na rua ou em casa
+
+## Movimento e interação
+
+Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+
+Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não use tela antiga, avaliação inventada nem botão de loja que leva para lugar errado.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento aplicativo mobile, usando o modelo APP-09: Tour por ambientes.
+
+Público: pessoas decidindo baixar e dar uma chance ao app.
+Desejo principal: entender em segundos o que o app resolve.
+Oferta real: benefício principal, telas reais e download direto.
+Ação principal: Baixar o aplicativo.
+Prova permitida: telas atuais, avaliações reais e requisitos do aparelho.
+Assunto visual principal: celular na mão resolvendo a tarefa principal.
+Força da combinação: experimental. A combinação é possível, mas exige tradução cuidadosa: transforme itens, ambientes ou camadas em serviços, etapas, provas ou objetos reais deste segmento. Se a tradução ficar forçada, escolha uma combinação forte em vez de enfeitar a página.
+
+Estrutura obrigatória, nesta ordem:
+1. Visão geral
+2. Ambientes principais
+3. Detalhes de conforto ou segurança
+4. Regras e prova
+5. Reserva ou visita
+
+Roteiro visual:
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é tela inicial, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Baixar o aplicativo, com rota ou contato real.
+
+Composição: Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada. Assinatura visual deste modelo: coluna lateral fixa no computador, conteúdo principal largo e calmo, botão principal visível na coluna e no fechamento.
+Movimento: Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+Interação: Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+Mídia: Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+Celular: Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+Técnica: Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Direção visual inicial: fundo #f6f7fb, cor de destaque #2563eb, texto #172554. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Lora nos títulos e Nunito Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Clareza para decidir, beleza para lembrar". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configurador visual | Demonstração</title>
+<meta name="description" content="Escolhas atualizam a prévia e o resumo na hora.">
+<style>:root{--bg:#f6f7fb;--surface:#ffffff;--ink:#172554;--accent:#2563eb;--on-accent:#ffffff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:-.02em}.tag{font-size:.9rem;opacity:.78}
+h1{font-size:clamp(2.4rem,7vw,5.8rem);line-height:.95;letter-spacing:-.055em;margin:.2em 0}.lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:42rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:800;text-decoration:none}
+.btn.secondary{background:transparent;color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.card{background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:24px;padding:24px;box-shadow:0 20px 50px rgb(0 0 0/.08)}
+.note{font-size:.92rem;opacity:.78}.grid{display:grid;gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}footer{padding:48px 0}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--surface);padding:10px;z-index:10}
+@media(max-width:760px){.grid.two,.grid.three{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+.config{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.preview{min-height:440px;border-radius:32px;display:grid;place-items:center;background:var(--preview,#dbeafe);transition:.3s}.product{width:210px;height:280px;border-radius:38px;background:var(--product,#2563eb);display:grid;place-items:center;color:white;font-weight:900;transform:scale(var(--scale,1));transition:.3s}.options{display:grid;gap:18px}.choice{display:flex;gap:10px;flex-wrap:wrap}.choice button{min-height:44px;border-radius:999px;border:1px solid #0003;background:white;padding:8px 16px;font-weight:750}.choice button[aria-pressed=true]{background:var(--accent);color:white}@media(max-width:760px){.config{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="wrap top"><a class="brand" href="index.html">Sites Cinematográficos</a><span class="tag">Demonstração de estrutura, sem cliente fictício fingindo ser real</span></header>
+<main id="conteudo" class="wrap"><h1>Monte e veja na hora.</h1><p class='lead'>Escolha cor e tamanho. O resumo acompanha sem código interno e sem preço inventado.</p><section class='config'><div class='preview' id='preview'><div class='product' id='product'>PRODUTO</div></div><div class='card options'><div><h2>Cor</h2><div class='choice' data-group='cor'><button aria-pressed='true' data-value='Azul' data-color='#2563eb'>Azul</button><button aria-pressed='false' data-value='Verde' data-color='#0f766e'>Verde</button><button aria-pressed='false' data-value='Vinho' data-color='#9f1239'>Vinho</button></div></div><div><h2>Tamanho</h2><div class='choice' data-group='tamanho'><button aria-pressed='false' data-value='Pequeno' data-scale='.82'>Pequeno</button><button aria-pressed='true' data-value='Médio' data-scale='1'>Médio</button><button aria-pressed='false' data-value='Grande' data-scale='1.16'>Grande</button></div></div><p id='summary'><strong>Resumo:</strong> cor Azul, tamanho Médio.</p><button class='btn' type='button'>Enviar esta configuração</button><p class='note'>Preço calculado só entra quando a tabela real permite conta verdadeira.</p></div></section></main>
+<footer class="wrap"><p class="note">Exemplo funcional da estrutura Configurador visual. Troque texto, mídia e dados pelos do negócio real antes de publicar. <a href="index.html">Voltar para todas as demonstrações</a>.</p></footer>
+<script>const state={cor:'Azul',tamanho:'Médio'};function summary(){document.getElementById('summary').innerHTML='<strong>Resumo:</strong> cor '+state.cor+', tamanho '+state.tamanho+'.'}document.querySelectorAll('.choice').forEach(group=>{group.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');state[group.dataset.group]=btn.dataset.value;if(btn.dataset.color)product.style.background=btn.dataset.color;if(btn.dataset.scale)product.style.setProperty('--scale',btn.dataset.scale);summary()})});</script>
+</body>
+</html>
