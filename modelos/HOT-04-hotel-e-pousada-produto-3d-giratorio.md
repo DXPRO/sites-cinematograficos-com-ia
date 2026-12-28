@@ -1,0 +1,171 @@
+---
+id: "HOT-04"
+segmento: "Hotel e pousada"
+estrutura: "Produto 3D giratório"
+publico: "viajantes escolhendo onde descansar sem surpresa ruim"
+acao_principal: "Ver datas disponíveis"
+forca_da_combinacao: "possível"
+---
+
+# HOT-04: Hotel e pousada: Produto 3D giratório
+
+A pessoa gira, aproxima e inspeciona o objeto como se estivesse na mão dela.
+
+## Para quem este modelo serve
+
+- **Segmento:** Hotel e pousada
+- **Público:** viajantes escolhendo onde descansar sem surpresa ruim
+- **Desejo que a página precisa despertar:** chegar, respirar e sentir que escolheu bem
+- **Oferta que a página apresenta:** quartos confortáveis, café da manhã e localização explicada com clareza
+- **Ação principal:** Ver datas disponíveis
+- **Prova que sustenta a página:** fotos reais dos quartos, regras da estadia e avaliações verificáveis
+
+**Use quando:** Para produto, peça, imóvel em miniatura ou objeto que precisa ser visto de vários ângulos.
+
+**Evite quando:** Quando o modelo 3D ficaria pior que uma boa foto. Modelo feio destrói confiança.
+
+**Força desta combinação: possível.** A combinação funciona quando a mídia e a prova reais sustentam a cena. Confira o roteiro antes de construir e troque de estrutura se o visitante precisar de decisão mais rápida.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por chave ou cartão na mão e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. Quarto com cama posta e luz da manhã surge com luz boa e tamanho de protagonista.
+2. Um convite curto ensina a arrastar para girar.
+3. Pontos de detalhe aparecem nos lugares que importam.
+4. A variação real muda cor, tamanho ou acabamento sem trocar o produto.
+5. Preço, prazo e garantia reais entram antes do botão para Ver datas disponíveis.
+
+## Estrutura da página
+
+1. **Objeto em destaque.** Mostre quarto com cama posta e luz da manhã e deixe claro, em uma frase, que a oferta é quartos confortáveis, café da manhã e localização explicada com clareza.
+2. **Pontos de detalhe.** Conecte a cena ao desejo real de viajantes escolhendo onde descansar sem surpresa ruim: chegar, respirar e sentir que escolheu bem.
+3. **Variações reais.** Traga a prova sem enfeite: fotos reais dos quartos, regras da estadia e avaliações verificáveis.
+4. **Prova e condições.** Explique condição, limite e próximo passo em linguagem simples. Não esconda taxa, regra de cancelamento nem distância real dos pontos citados.
+5. **Ação principal.** Feche com um único botão chamado "Ver datas disponíveis" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** quarto com cama posta e luz da manhã
+- **Composição:** Objeto ocupando metade da tela, controles simples e informações ao redor sem competir.
+- **Assinatura deste modelo:** grade assimétrica com um bloco dominante, texto em coluna estreita, botão principal repetido ao fim de cada bloco de decisão.
+- **Paleta de partida:** fundo `#f4f7f5`, destaque `#2f6f62`, texto `#17332d`.
+- **Tipografia de partida:** Playfair Display nos títulos e Source Sans 3 no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Conheça o trabalho por dentro". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- fachada
+- recepção
+- quarto
+- café da manhã e área de lazer
+
+### Detalhes que dão verdade à página
+
+- lençol limpo
+- vista da janela
+- chave ou cartão na mão
+- mesa de café posta
+
+## Movimento e interação
+
+Arrastar gira, pinçar aproxima e botões levam a ângulos importantes. A página continua rolando fora do objeto.
+
+Arrastar, tocar nos pontos e trocar variação quando existir.
+
+Animação não conserta texto fraco. Primeiro a pessoa entende o que você vende. Depois o movimento ajuda ela a continuar olhando.
+
+## Mídia necessária
+
+Modelo 3D real, sequência de fotos em volta do produto ou objeto simples construído em código com boa luz.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+No celular, o dedo sobre o objeto gira o objeto, mas a página ainda precisa rolar com gesto claro fora dele ou com botão de continuar.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Comece com imagem de pôster, carregue o 3D depois e reduza a nitidez em aparelho fraco. Sem WebGL, mostre fotos e o mesmo conteúdo.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não esconda taxa, regra de cancelamento nem distância real dos pontos citados.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento hotel e pousada, usando o modelo HOT-04: Produto 3D giratório.
+
+Público: viajantes escolhendo onde descansar sem surpresa ruim.
+Desejo principal: chegar, respirar e sentir que escolheu bem.
+Oferta real: quartos confortáveis, café da manhã e localização explicada com clareza.
+Ação principal: Ver datas disponíveis.
+Prova permitida: fotos reais dos quartos, regras da estadia e avaliações verificáveis.
+Assunto visual principal: quarto com cama posta e luz da manhã.
+Força da combinação: possível. A combinação funciona quando a mídia e a prova reais sustentam a cena. Confira o roteiro antes de construir e troque de estrutura se o visitante precisar de decisão mais rápida.
+
+Estrutura obrigatória, nesta ordem:
+1. Objeto em destaque
+2. Pontos de detalhe
+3. Variações reais
+4. Prova e condições
+5. Ação principal
+
+Roteiro visual:
+1. Quarto com cama posta e luz da manhã surge com luz boa e tamanho de protagonista.
+2. Um convite curto ensina a arrastar para girar.
+3. Pontos de detalhe aparecem nos lugares que importam.
+4. A variação real muda cor, tamanho ou acabamento sem trocar o produto.
+5. Preço, prazo e garantia reais entram antes do botão para Ver datas disponíveis.
+
+Composição: Objeto ocupando metade da tela, controles simples e informações ao redor sem competir. Assinatura visual deste modelo: grade assimétrica com um bloco dominante, texto em coluna estreita, botão principal repetido ao fim de cada bloco de decisão.
+Movimento: Arrastar gira, pinçar aproxima e botões levam a ângulos importantes. A página continua rolando fora do objeto.
+Interação: Arrastar, tocar nos pontos e trocar variação quando existir.
+Mídia: Modelo 3D real, sequência de fotos em volta do produto ou objeto simples construído em código com boa luz.
+Celular: No celular, o dedo sobre o objeto gira o objeto, mas a página ainda precisa rolar com gesto claro fora dele ou com botão de continuar.
+Técnica: Comece com imagem de pôster, carregue o 3D depois e reduza a nitidez em aparelho fraco. Sem WebGL, mostre fotos e o mesmo conteúdo.
+
+Direção visual inicial: fundo #f4f7f5, cor de destaque #2f6f62, texto #17332d. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Playfair Display nos títulos e Source Sans 3 no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Conheça o trabalho por dentro". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

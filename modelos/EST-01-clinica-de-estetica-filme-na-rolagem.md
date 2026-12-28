@@ -1,0 +1,171 @@
+---
+id: "EST-01"
+segmento: "Clínica de estética"
+estrutura: "Filme na rolagem"
+publico: "pessoas que querem melhorar a aparência sem perder naturalidade"
+acao_principal: "Pedir uma avaliação"
+forca_da_combinacao: "forte"
+---
+
+# EST-01: Clínica de estética: Filme na rolagem
+
+A rolagem vira o botão de play. O visitante desce a página e a história avança, volta e avança de novo.
+
+## Para quem este modelo serve
+
+- **Segmento:** Clínica de estética
+- **Público:** pessoas que querem melhorar a aparência sem perder naturalidade
+- **Desejo que a página precisa despertar:** se sentir bem na própria pele, com segurança
+- **Oferta que a página apresenta:** avaliação individual e procedimentos explicados sem exagero
+- **Ação principal:** Pedir uma avaliação
+- **Prova que sustenta a página:** profissionais, protocolos reais e cuidados antes e depois
+
+**Use quando:** Quando existe uma transformação, um processo ou um produto que precisa ser visto em movimento.
+
+**Evite quando:** Quando a pessoa precisa de preço e telefone em cinco segundos. Nesse caso, use a página direta de vendas.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por luz difusa e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. A cena abre no ponto mais reconhecível de rosto sereno recebendo luz natural.
+2. A câmera aproxima e revela o primeiro detalhe importante.
+3. O processo acontece diante do visitante, sem corte escondido.
+4. O resultado aparece junto da prova que sustenta a promessa.
+5. A oferta entra com preço ou condição somente se forem reais, e o botão chama para Pedir uma avaliação.
+
+## Estrutura da página
+
+1. **Abertura com promessa visual.** Mostre rosto sereno recebendo luz natural e deixe claro, em uma frase, que a oferta é avaliação individual e procedimentos explicados sem exagero.
+2. **Cenas da transformação.** Conecte a cena ao desejo real de pessoas que querem melhorar a aparência sem perder naturalidade: se sentir bem na própria pele, com segurança.
+3. **Prova real.** Traga a prova sem enfeite: profissionais, protocolos reais e cuidados antes e depois.
+4. **Oferta e condições.** Explique condição, limite e próximo passo em linguagem simples. Não use antes e depois enganoso, não prometa rejuvenescimento garantido e não esconda contraindicações.
+5. **Chamada para ação.** Feche com um único botão chamado "Pedir uma avaliação" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** rosto sereno recebendo luz natural
+- **Composição:** Palco fixo em tela cheia, texto curto entrando por cena e página normal depois do filme.
+- **Assinatura deste modelo:** cartões com cantos bem marcados, título centralizado só na abertura, botão principal em barra inferior no celular.
+- **Paleta de partida:** fundo `#fbf6ef`, destaque `#a66a4f`, texto `#3d2b23`.
+- **Tipografia de partida:** Instrument Serif nos títulos e Instrument Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Feito para quem quer acertar na primeira vez". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Cor bonita que ninguém lê não serve. Teste título, texto comum e botão sobre o fundo real da página. O mínimo para texto comum é 4,5 para 1.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- recepção calma
+- sala de avaliação
+- maca preparada
+- espaço de recuperação
+
+### Detalhes que dão verdade à página
+
+- textura da pele sem filtro pesado
+- toalhas limpas
+- luz difusa
+- gestos cuidadosos
+
+## Movimento e interação
+
+Progresso único da rolagem controla filme, texto e botão. Nada anda sozinho sem a mão do visitante.
+
+Rolar para avançar e voltar. Botão principal sempre alcançável no fim de cada bloco importante.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Vídeo curto de câmera contínua ou sequência de imagens do mesmo ângulo. Sem vídeo, use fotos reais com zoom e deslocamento suaves.
+
+Não use imagem errada para preencher buraco. Item sem foto coerente entra sem foto, com texto claro. Buraco honesto é melhor que vitrine mentindo.
+
+## Celular, acessibilidade e velocidade
+
+No celular, enquadramento vertical, texto fora do centro do assunto e filme mais leve. Se a conexão falhar, a primeira imagem já conta a história.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Use um único valor de progresso, suavize a leitura da rolagem e desenhe quadros já decodificados ou imagens otimizadas. Não dependa de mudar o tempo do vídeo a cada rolagem, porque isso costuma travar.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não use antes e depois enganoso, não prometa rejuvenescimento garantido e não esconda contraindicações.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento clínica de estética, usando o modelo EST-01: Filme na rolagem.
+
+Público: pessoas que querem melhorar a aparência sem perder naturalidade.
+Desejo principal: se sentir bem na própria pele, com segurança.
+Oferta real: avaliação individual e procedimentos explicados sem exagero.
+Ação principal: Pedir uma avaliação.
+Prova permitida: profissionais, protocolos reais e cuidados antes e depois.
+Assunto visual principal: rosto sereno recebendo luz natural.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Abertura com promessa visual
+2. Cenas da transformação
+3. Prova real
+4. Oferta e condições
+5. Chamada para ação
+
+Roteiro visual:
+1. A cena abre no ponto mais reconhecível de rosto sereno recebendo luz natural.
+2. A câmera aproxima e revela o primeiro detalhe importante.
+3. O processo acontece diante do visitante, sem corte escondido.
+4. O resultado aparece junto da prova que sustenta a promessa.
+5. A oferta entra com preço ou condição somente se forem reais, e o botão chama para Pedir uma avaliação.
+
+Composição: Palco fixo em tela cheia, texto curto entrando por cena e página normal depois do filme. Assinatura visual deste modelo: cartões com cantos bem marcados, título centralizado só na abertura, botão principal em barra inferior no celular.
+Movimento: Progresso único da rolagem controla filme, texto e botão. Nada anda sozinho sem a mão do visitante.
+Interação: Rolar para avançar e voltar. Botão principal sempre alcançável no fim de cada bloco importante.
+Mídia: Vídeo curto de câmera contínua ou sequência de imagens do mesmo ângulo. Sem vídeo, use fotos reais com zoom e deslocamento suaves.
+Celular: No celular, enquadramento vertical, texto fora do centro do assunto e filme mais leve. Se a conexão falhar, a primeira imagem já conta a história.
+Técnica: Use um único valor de progresso, suavize a leitura da rolagem e desenhe quadros já decodificados ou imagens otimizadas. Não dependa de mudar o tempo do vídeo a cada rolagem, porque isso costuma travar.
+
+Direção visual inicial: fundo #fbf6ef, cor de destaque #a66a4f, texto #3d2b23. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Instrument Serif nos títulos e Instrument Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Feito para quem quer acertar na primeira vez". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

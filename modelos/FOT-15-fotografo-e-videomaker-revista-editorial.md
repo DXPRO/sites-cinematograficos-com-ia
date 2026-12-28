@@ -1,0 +1,171 @@
+---
+id: "FOT-15"
+segmento: "Fotógrafo e videomaker"
+estrutura: "Revista editorial"
+publico: "pessoas e marcas querendo registrar um momento sem foto genérica"
+acao_principal: "Ver disponibilidade"
+forca_da_combinacao: "forte"
+---
+
+# FOT-15: Fotógrafo e videomaker: Revista editorial
+
+A página parece uma matéria de revista boa: título forte, foto grande, texto com ritmo e prova no lugar certo.
+
+## Para quem este modelo serve
+
+- **Segmento:** Fotógrafo e videomaker
+- **Público:** pessoas e marcas querendo registrar um momento sem foto genérica
+- **Desejo que a página precisa despertar:** sentir a cena antes de contratar
+- **Oferta que a página apresenta:** direção leve, olhar autoral e entrega organizada
+- **Ação principal:** Ver disponibilidade
+- **Prova que sustenta a página:** portfólio real, pacotes, prazo de entrega e bastidores
+
+**Use quando:** Para marca com história, especialista, produto de desejo e conteúdo que sustenta leitura.
+
+**Evite quando:** Quando a pessoa precisa resolver urgência e não quer ler.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Comece pelo básico bem feito: retrato final com luz decente, texto curto e botão fácil de achar. O movimento entra depois, para guiar o olho, não para esconder falta de conteúdo.
+
+## Roteiro em cinco cenas
+
+1. A capa apresenta câmera focando o instante decisivo como assunto principal, sem enfeite vazio.
+2. O texto conta o ponto de vista da marca em linguagem humana.
+3. Serviços entram como capítulos, não como lista fria.
+4. Bastidores e prova mostram quem faz e como faz.
+5. O convite final chama para Ver disponibilidade com a mesma elegância da capa.
+
+## Estrutura da página
+
+1. **Capa da matéria.** Mostre câmera focando o instante decisivo e deixe claro, em uma frase, que a oferta é direção leve, olhar autoral e entrega organizada.
+2. **História ou ponto de vista.** Conecte a cena ao desejo real de pessoas e marcas querendo registrar um momento sem foto genérica: sentir a cena antes de contratar.
+3. **Serviços ou produtos.** Traga a prova sem enfeite: portfólio real, pacotes, prazo de entrega e bastidores.
+4. **Prova e bastidores.** Explique condição, limite e próximo passo em linguagem simples. Não use foto de outro profissional no portfólio e não prometa prazo de entrega que a agenda não sustenta.
+5. **Convite final.** Feche com um único botão chamado "Ver disponibilidade" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** câmera focando o instante decisivo
+- **Composição:** Grade editorial assimétrica, foto sangrando na borda, citações reais e blocos de serviço entre capítulos.
+- **Assinatura deste modelo:** grade assimétrica com um bloco dominante, texto em coluna estreita, botão principal repetido ao fim de cada bloco de decisão.
+- **Paleta de partida:** fundo `#111111`, destaque `#d6c7a8`, texto `#f7f3ea`.
+- **Tipografia de partida:** Bricolage Grotesque nos títulos e Inter no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "A experiência começa antes da visita". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Confira o contraste de cada texto sobre o fundo onde ele realmente aparece. Texto comum precisa de pelo menos 4,5 para 1. Se a cor da marca não passar no texto, use um tom mais escuro ou mais claro da mesma família e mantenha a cor original em área grande ou no botão, conferindo também o texto do botão.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- bastidor da sessão
+- retrato final
+- detalhe da lente
+- galeria entregue
+
+### Detalhes que dão verdade à página
+
+- foco respirando
+- luz mudando no rosto
+- clique no momento certo
+- álbum sendo aberto
+
+## Movimento e interação
+
+Revelação discreta por bloco, imagem com leve parallax e nenhum efeito competindo com a leitura.
+
+Ler, pular por índice curto e agir quando estiver convencido.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Fotografia editorial real, retratos autorizados e detalhes do trabalho. Banco de imagem genérico enfraquece este modelo.
+
+Se o negócio ainda não tem mídia boa, não trave o projeto e não finja que tem. Comece com foto real bem iluminada, tipografia forte e cor bem usada. Junto da entrega, deixe uma lista curta de fotos e vídeos para produzir, com enquadramento, duração e onde cada arquivo entra.
+
+## Celular, acessibilidade e velocidade
+
+Coluna única, título sem quebrar palavra e foto com legenda curta.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Tipografia com escala clara, contraste conferido e largura de linha confortável. Movimento reduzido desliga parallax.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não use foto de outro profissional no portfólio e não prometa prazo de entrega que a agenda não sustenta.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento fotógrafo e videomaker, usando o modelo FOT-15: Revista editorial.
+
+Público: pessoas e marcas querendo registrar um momento sem foto genérica.
+Desejo principal: sentir a cena antes de contratar.
+Oferta real: direção leve, olhar autoral e entrega organizada.
+Ação principal: Ver disponibilidade.
+Prova permitida: portfólio real, pacotes, prazo de entrega e bastidores.
+Assunto visual principal: câmera focando o instante decisivo.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Capa da matéria
+2. História ou ponto de vista
+3. Serviços ou produtos
+4. Prova e bastidores
+5. Convite final
+
+Roteiro visual:
+1. A capa apresenta câmera focando o instante decisivo como assunto principal, sem enfeite vazio.
+2. O texto conta o ponto de vista da marca em linguagem humana.
+3. Serviços entram como capítulos, não como lista fria.
+4. Bastidores e prova mostram quem faz e como faz.
+5. O convite final chama para Ver disponibilidade com a mesma elegância da capa.
+
+Composição: Grade editorial assimétrica, foto sangrando na borda, citações reais e blocos de serviço entre capítulos. Assinatura visual deste modelo: grade assimétrica com um bloco dominante, texto em coluna estreita, botão principal repetido ao fim de cada bloco de decisão.
+Movimento: Revelação discreta por bloco, imagem com leve parallax e nenhum efeito competindo com a leitura.
+Interação: Ler, pular por índice curto e agir quando estiver convencido.
+Mídia: Fotografia editorial real, retratos autorizados e detalhes do trabalho. Banco de imagem genérico enfraquece este modelo.
+Celular: Coluna única, título sem quebrar palavra e foto com legenda curta.
+Técnica: Tipografia com escala clara, contraste conferido e largura de linha confortável. Movimento reduzido desliga parallax.
+
+Direção visual inicial: fundo #111111, cor de destaque #d6c7a8, texto #f7f3ea. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Bricolage Grotesque nos títulos e Inter no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "A experiência começa antes da visita". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

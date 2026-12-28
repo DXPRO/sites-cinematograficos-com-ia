@@ -1,0 +1,171 @@
+---
+id: "HOT-03"
+segmento: "Hotel e pousada"
+estrutura: "Produto que se abre"
+publico: "viajantes escolhendo onde descansar sem surpresa ruim"
+acao_principal: "Ver datas disponíveis"
+forca_da_combinacao: "possível"
+---
+
+# HOT-03: Hotel e pousada: Produto que se abre
+
+O produto se separa em camadas, mostra o que tem dentro e volta a fechar.
+
+## Para quem este modelo serve
+
+- **Segmento:** Hotel e pousada
+- **Público:** viajantes escolhendo onde descansar sem surpresa ruim
+- **Desejo que a página precisa despertar:** chegar, respirar e sentir que escolheu bem
+- **Oferta que a página apresenta:** quartos confortáveis, café da manhã e localização explicada com clareza
+- **Ação principal:** Ver datas disponíveis
+- **Prova que sustenta a página:** fotos reais dos quartos, regras da estadia e avaliações verificáveis
+
+**Use quando:** Para produto com partes, ingredientes, tecnologia ou montagem que merece explicação.
+
+**Evite quando:** Quando abrir o produto exigiria inventar peça, ingrediente ou funcionamento.
+
+**Força desta combinação: possível.** A combinação funciona quando a mídia e a prova reais sustentam a cena. Confira o roteiro antes de construir e troque de estrutura se o visitante precisar de decisão mais rápida.
+
+Comece pelo básico bem feito: recepção com luz decente, texto curto e botão fácil de achar. O movimento entra depois, para guiar o olho, não para esconder falta de conteúdo.
+
+## Roteiro em cinco cenas
+
+1. Quarto com cama posta e luz da manhã aparece fechado, grande e reconhecível.
+2. A primeira camada se afasta e ganha nome.
+3. As partes internas surgem na ordem em que a pessoa usaria o produto.
+4. Um detalhe de qualidade ocupa a tela por alguns segundos.
+5. O produto fecha, as opções reais aparecem e o botão chama para Ver datas disponíveis.
+
+## Estrutura da página
+
+1. **Produto fechado.** Mostre quarto com cama posta e luz da manhã e deixe claro, em uma frase, que a oferta é quartos confortáveis, café da manhã e localização explicada com clareza.
+2. **Camadas nomeadas.** Conecte a cena ao desejo real de viajantes escolhendo onde descansar sem surpresa ruim: chegar, respirar e sentir que escolheu bem.
+3. **Detalhe que diferencia.** Traga a prova sem enfeite: fotos reais dos quartos, regras da estadia e avaliações verificáveis.
+4. **Variações ou tamanhos.** Explique condição, limite e próximo passo em linguagem simples. Não esconda taxa, regra de cancelamento nem distância real dos pontos citados.
+5. **Compra ou pedido.** Feche com um único botão chamado "Ver datas disponíveis" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** quarto com cama posta e luz da manhã
+- **Composição:** Produto grande no centro, rótulos curtos surgindo ao lado e comparação no fim.
+- **Assinatura deste modelo:** moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+- **Paleta de partida:** fundo `#f4f7f5`, destaque `#2f6f62`, texto `#17332d`.
+- **Tipografia de partida:** Manrope nos títulos e Manrope no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Do primeiro olhar ao próximo passo". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Antes de fechar a paleta, olhe a página no celular com brilho comum, fora do ambiente escuro do escritório. Se precisar apertar o olho para ler, o contraste ainda não está bom.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- fachada
+- recepção
+- quarto
+- café da manhã e área de lazer
+
+### Detalhes que dão verdade à página
+
+- lençol limpo
+- vista da janela
+- chave ou cartão na mão
+- mesa de café posta
+
+## Movimento e interação
+
+Rolagem separa, gira levemente e fecha. Cada camada ganha nome e benefício comprovável.
+
+Rolar para abrir e fechar. Toque em uma camada para ler o detalhe sem sair da cena.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Foto ou modelo do produto em fundo limpo, imagens das partes reais ou ilustração técnica identificada como ilustração.
+
+Quando a mídia ideal não existir, entregue a versão honesta primeiro e anote o que falta produzir. O dono do negócio precisa saber exatamente o que fotografar, não receber um pedido vago de mais conteúdo.
+
+## Celular, acessibilidade e velocidade
+
+Rótulos viram lista abaixo do produto no celular. Nada de letra miúda sobre a imagem.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Use transformações de posição, escala e opacidade. Evite animar largura e altura, porque isso pesa e quebra o layout.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não esconda taxa, regra de cancelamento nem distância real dos pontos citados.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento hotel e pousada, usando o modelo HOT-03: Produto que se abre.
+
+Público: viajantes escolhendo onde descansar sem surpresa ruim.
+Desejo principal: chegar, respirar e sentir que escolheu bem.
+Oferta real: quartos confortáveis, café da manhã e localização explicada com clareza.
+Ação principal: Ver datas disponíveis.
+Prova permitida: fotos reais dos quartos, regras da estadia e avaliações verificáveis.
+Assunto visual principal: quarto com cama posta e luz da manhã.
+Força da combinação: possível. A combinação funciona quando a mídia e a prova reais sustentam a cena. Confira o roteiro antes de construir e troque de estrutura se o visitante precisar de decisão mais rápida.
+
+Estrutura obrigatória, nesta ordem:
+1. Produto fechado
+2. Camadas nomeadas
+3. Detalhe que diferencia
+4. Variações ou tamanhos
+5. Compra ou pedido
+
+Roteiro visual:
+1. Quarto com cama posta e luz da manhã aparece fechado, grande e reconhecível.
+2. A primeira camada se afasta e ganha nome.
+3. As partes internas surgem na ordem em que a pessoa usaria o produto.
+4. Um detalhe de qualidade ocupa a tela por alguns segundos.
+5. O produto fecha, as opções reais aparecem e o botão chama para Ver datas disponíveis.
+
+Composição: Produto grande no centro, rótulos curtos surgindo ao lado e comparação no fim. Assinatura visual deste modelo: moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+Movimento: Rolagem separa, gira levemente e fecha. Cada camada ganha nome e benefício comprovável.
+Interação: Rolar para abrir e fechar. Toque em uma camada para ler o detalhe sem sair da cena.
+Mídia: Foto ou modelo do produto em fundo limpo, imagens das partes reais ou ilustração técnica identificada como ilustração.
+Celular: Rótulos viram lista abaixo do produto no celular. Nada de letra miúda sobre a imagem.
+Técnica: Use transformações de posição, escala e opacidade. Evite animar largura e altura, porque isso pesa e quebra o layout.
+
+Direção visual inicial: fundo #f4f7f5, cor de destaque #2f6f62, texto #17332d. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Manrope nos títulos e Manrope no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Do primeiro olhar ao próximo passo". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.
