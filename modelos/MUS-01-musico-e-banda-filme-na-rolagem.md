@@ -1,0 +1,171 @@
+---
+id: "MUS-01"
+segmento: "Músico e banda"
+estrutura: "Filme na rolagem"
+publico: "contratantes e fãs querendo sentir o show antes de chamar"
+acao_principal: "Consultar uma data"
+forca_da_combinacao: "forte"
+---
+
+# MUS-01: Músico e banda: Filme na rolagem
+
+A rolagem vira o botão de play. O visitante desce a página e a história avança, volta e avança de novo.
+
+## Para quem este modelo serve
+
+- **Segmento:** Músico e banda
+- **Público:** contratantes e fãs querendo sentir o show antes de chamar
+- **Desejo que a página precisa despertar:** ouvir a energia e imaginar a pista cheia
+- **Oferta que a página apresenta:** show ao vivo, repertório claro e contato direto para data
+- **Ação principal:** Consultar uma data
+- **Prova que sustenta a página:** vídeos reais de palco, repertório, estrutura levada e cidades atendidas
+
+**Use quando:** Quando existe uma transformação, um processo ou um produto que precisa ser visto em movimento.
+
+**Evite quando:** Quando a pessoa precisa de preço e telefone em cinco segundos. Nesse caso, use a página direta de vendas.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Se eu tivesse que escolher um detalhe para caprichar, seria mão no instrumento. É o tipo de coisa pequena que faz a pessoa acreditar no resto.
+
+## Roteiro em cinco cenas
+
+1. A cena abre no ponto mais reconhecível de palco acendendo no primeiro acorde.
+2. A câmera aproxima e revela o primeiro detalhe importante.
+3. O processo acontece diante do visitante, sem corte escondido.
+4. O resultado aparece junto da prova que sustenta a promessa.
+5. A oferta entra com preço ou condição somente se forem reais, e o botão chama para Consultar uma data.
+
+## Estrutura da página
+
+1. **Abertura com promessa visual.** Mostre palco acendendo no primeiro acorde e deixe claro, em uma frase, que a oferta é show ao vivo, repertório claro e contato direto para data.
+2. **Cenas da transformação.** Conecte a cena ao desejo real de contratantes e fãs querendo sentir o show antes de chamar: ouvir a energia e imaginar a pista cheia.
+3. **Prova real.** Traga a prova sem enfeite: vídeos reais de palco, repertório, estrutura levada e cidades atendidas.
+4. **Oferta e condições.** Explique condição, limite e próximo passo em linguagem simples. Não use áudio de estúdio como se fosse ao vivo e não invente agenda, público ou contratante.
+5. **Chamada para ação.** Feche com um único botão chamado "Consultar uma data" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** palco acendendo no primeiro acorde
+- **Composição:** Palco fixo em tela cheia, texto curto entrando por cena e página normal depois do filme.
+- **Assinatura deste modelo:** fundo texturizado com véu de leitura, blocos alternando alinhamento, botão principal em cor de ação única em toda a página.
+- **Paleta de partida:** fundo `#0d0a14`, destaque `#eab308`, texto `#fff7db`.
+- **Tipografia de partida:** Instrument Serif nos títulos e Instrument Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Conheça o trabalho por dentro". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Cor bonita que ninguém lê não serve. Teste título, texto comum e botão sobre o fundo real da página. O mínimo para texto comum é 4,5 para 1.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- entrada do público
+- palco em ação
+- plateia cantando
+- bastidor antes do show
+
+### Detalhes que dão verdade à página
+
+- luz cortando a fumaça
+- mão no instrumento
+- refrão com a plateia
+- setlist sobre o palco
+
+## Movimento e interação
+
+Progresso único da rolagem controla filme, texto e botão. Nada anda sozinho sem a mão do visitante.
+
+Rolar para avançar e voltar. Botão principal sempre alcançável no fim de cada bloco importante.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Vídeo curto de câmera contínua ou sequência de imagens do mesmo ângulo. Sem vídeo, use fotos reais com zoom e deslocamento suaves.
+
+Não use imagem errada para preencher buraco. Item sem foto coerente entra sem foto, com texto claro. Buraco honesto é melhor que vitrine mentindo.
+
+## Celular, acessibilidade e velocidade
+
+No celular, enquadramento vertical, texto fora do centro do assunto e filme mais leve. Se a conexão falhar, a primeira imagem já conta a história.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Use um único valor de progresso, suavize a leitura da rolagem e desenhe quadros já decodificados ou imagens otimizadas. Não dependa de mudar o tempo do vídeo a cada rolagem, porque isso costuma travar.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não use áudio de estúdio como se fosse ao vivo e não invente agenda, público ou contratante.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento músico e banda, usando o modelo MUS-01: Filme na rolagem.
+
+Público: contratantes e fãs querendo sentir o show antes de chamar.
+Desejo principal: ouvir a energia e imaginar a pista cheia.
+Oferta real: show ao vivo, repertório claro e contato direto para data.
+Ação principal: Consultar uma data.
+Prova permitida: vídeos reais de palco, repertório, estrutura levada e cidades atendidas.
+Assunto visual principal: palco acendendo no primeiro acorde.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Abertura com promessa visual
+2. Cenas da transformação
+3. Prova real
+4. Oferta e condições
+5. Chamada para ação
+
+Roteiro visual:
+1. A cena abre no ponto mais reconhecível de palco acendendo no primeiro acorde.
+2. A câmera aproxima e revela o primeiro detalhe importante.
+3. O processo acontece diante do visitante, sem corte escondido.
+4. O resultado aparece junto da prova que sustenta a promessa.
+5. A oferta entra com preço ou condição somente se forem reais, e o botão chama para Consultar uma data.
+
+Composição: Palco fixo em tela cheia, texto curto entrando por cena e página normal depois do filme. Assinatura visual deste modelo: fundo texturizado com véu de leitura, blocos alternando alinhamento, botão principal em cor de ação única em toda a página.
+Movimento: Progresso único da rolagem controla filme, texto e botão. Nada anda sozinho sem a mão do visitante.
+Interação: Rolar para avançar e voltar. Botão principal sempre alcançável no fim de cada bloco importante.
+Mídia: Vídeo curto de câmera contínua ou sequência de imagens do mesmo ângulo. Sem vídeo, use fotos reais com zoom e deslocamento suaves.
+Celular: No celular, enquadramento vertical, texto fora do centro do assunto e filme mais leve. Se a conexão falhar, a primeira imagem já conta a história.
+Técnica: Use um único valor de progresso, suavize a leitura da rolagem e desenhe quadros já decodificados ou imagens otimizadas. Não dependa de mudar o tempo do vídeo a cada rolagem, porque isso costuma travar.
+
+Direção visual inicial: fundo #0d0a14, cor de destaque #eab308, texto #fff7db. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Instrument Serif nos títulos e Instrument Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Conheça o trabalho por dentro". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

@@ -1,0 +1,171 @@
+---
+id: "JOI-08"
+segmento: "Joalheria"
+estrutura: "Vitrine viva"
+publico: "pessoas comprando um presente ou marco que precisa durar"
+acao_principal: "Conversar com a loja"
+forca_da_combinacao: "forte"
+---
+
+# JOI-08: Joalheria: Vitrine viva
+
+Cardápio, catálogo ou coleção vira uma vitrine que a pessoa explora sem se perder.
+
+## Para quem este modelo serve
+
+- **Segmento:** Joalheria
+- **Público:** pessoas comprando um presente ou marco que precisa durar
+- **Desejo que a página precisa despertar:** sentir o peso, o brilho e a história da peça
+- **Oferta que a página apresenta:** joias com procedência, certificado quando houver e atendimento reservado
+- **Ação principal:** Conversar com a loja
+- **Prova que sustenta a página:** material, garantia, certificado e peças reais em detalhe
+
+**Use quando:** Para muitos itens, sabores, peças, serviços ou planos que precisam de comparação.
+
+**Evite quando:** Quando há um único produto e a vitrine só cria distração.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Na prática, o que segura esta página não é o efeito. É brilho da pedra aparecendo na hora certa, com vitrine escura reconhecível para quem já conhece o lugar ou o produto.
+
+## Roteiro em cinco cenas
+
+1. Um item de destaque abre a vitrine e mostra o padrão de qualidade.
+2. As categorias ajudam pessoas comprando um presente ou marco que precisa durar a achar rápido o que procura.
+3. Cada item mostra nome, descrição curta e preço somente se for real.
+4. O detalhe abre com opções verdadeiras e sem surpresa no fim.
+5. O botão final chama para Conversar com a loja com o item escolhido já indicado.
+
+## Estrutura da página
+
+1. **Destaque do dia ou da coleção.** Mostre anel girando e captando luz e deixe claro, em uma frase, que a oferta é joias com procedência, certificado quando houver e atendimento reservado.
+2. **Categorias.** Conecte a cena ao desejo real de pessoas comprando um presente ou marco que precisa durar: sentir o peso, o brilho e a história da peça.
+3. **Itens com preço real.** Traga a prova sem enfeite: material, garantia, certificado e peças reais em detalhe.
+4. **Detalhe do item.** Explique condição, limite e próximo passo em linguagem simples. Não invente quilate, origem da pedra nem certificado. Brilho digital não pode mudar a cor real da peça.
+5. **Pedido ou contato.** Feche com um único botão chamado "Conversar com a loja" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** anel girando e captando luz
+- **Composição:** Grade viva com destaque rotativo, filtros simples e detalhe abrindo sem sair da página.
+- **Assinatura deste modelo:** fundo texturizado com véu de leitura, blocos alternando alinhamento, botão principal em cor de ação única em toda a página.
+- **Paleta de partida:** fundo `#100d0b`, destaque `#c9a227`, texto `#f7ecd0`.
+- **Tipografia de partida:** Outfit nos títulos e Outfit no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Veja de perto antes de decidir". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Antes de fechar a paleta, olhe a página no celular com brilho comum, fora do ambiente escuro do escritório. Se precisar apertar o olho para ler, o contraste ainda não está bom.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- vitrine escura
+- estojo aberto
+- bancada do ourives
+- mão usando a peça
+
+### Detalhes que dão verdade à página
+
+- brilho da pedra
+- metal polido
+- fecho se abrindo
+- tecido macio sob a peça
+
+## Movimento e interação
+
+Troca de categoria com movimento curto, item escolhido crescendo e botão de pedido sempre visível.
+
+Filtrar, tocar para detalhar, favoritar quando fizer sentido e agir.
+
+Escolha um momento para a pessoa lembrar e deixe o resto quieto. Efeito em toda seção vira ruído, pesa no aparelho e denuncia modelo pronto.
+
+## Mídia necessária
+
+Foto real de cada item importante. Item sem foto coerente entra sem foto, nunca com imagem errada.
+
+Quando a mídia ideal não existir, entregue a versão honesta primeiro e anote o que falta produzir. O dono do negócio precisa saber exatamente o que fotografar, não receber um pedido vago de mais conteúdo.
+
+## Celular, acessibilidade e velocidade
+
+Busca e categorias alcançáveis com o polegar. Preço e disponibilidade legíveis sem zoom.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Carregue imagens fora da tela com atraso, reserve espaço para não pular o layout e mantenha filtro funcionando sem animação.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não invente quilate, origem da pedra nem certificado. Brilho digital não pode mudar a cor real da peça.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento joalheria, usando o modelo JOI-08: Vitrine viva.
+
+Público: pessoas comprando um presente ou marco que precisa durar.
+Desejo principal: sentir o peso, o brilho e a história da peça.
+Oferta real: joias com procedência, certificado quando houver e atendimento reservado.
+Ação principal: Conversar com a loja.
+Prova permitida: material, garantia, certificado e peças reais em detalhe.
+Assunto visual principal: anel girando e captando luz.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Destaque do dia ou da coleção
+2. Categorias
+3. Itens com preço real
+4. Detalhe do item
+5. Pedido ou contato
+
+Roteiro visual:
+1. Um item de destaque abre a vitrine e mostra o padrão de qualidade.
+2. As categorias ajudam pessoas comprando um presente ou marco que precisa durar a achar rápido o que procura.
+3. Cada item mostra nome, descrição curta e preço somente se for real.
+4. O detalhe abre com opções verdadeiras e sem surpresa no fim.
+5. O botão final chama para Conversar com a loja com o item escolhido já indicado.
+
+Composição: Grade viva com destaque rotativo, filtros simples e detalhe abrindo sem sair da página. Assinatura visual deste modelo: fundo texturizado com véu de leitura, blocos alternando alinhamento, botão principal em cor de ação única em toda a página.
+Movimento: Troca de categoria com movimento curto, item escolhido crescendo e botão de pedido sempre visível.
+Interação: Filtrar, tocar para detalhar, favoritar quando fizer sentido e agir.
+Mídia: Foto real de cada item importante. Item sem foto coerente entra sem foto, nunca com imagem errada.
+Celular: Busca e categorias alcançáveis com o polegar. Preço e disponibilidade legíveis sem zoom.
+Técnica: Carregue imagens fora da tela com atraso, reserve espaço para não pular o layout e mantenha filtro funcionando sem animação.
+
+Direção visual inicial: fundo #100d0b, cor de destaque #c9a227, texto #f7ecd0. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Outfit nos títulos e Outfit no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Veja de perto antes de decidir". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.
