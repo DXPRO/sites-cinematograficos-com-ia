@@ -1,0 +1,171 @@
+---
+id: "PRO-02"
+segmento: "Produto físico premium"
+estrutura: "Entrar no lugar"
+publico: "compradores comparando qualidade antes de pagar mais caro"
+acao_principal: "Comprar o meu"
+forca_da_combinacao: "experimental"
+---
+
+# PRO-02: Produto físico premium: Entrar no lugar
+
+O visitante sai da rua, atravessa a porta e chega ao ponto que vende o lugar.
+
+## Para quem este modelo serve
+
+- **Segmento:** Produto físico premium
+- **Público:** compradores comparando qualidade antes de pagar mais caro
+- **Desejo que a página precisa despertar:** sentir material, peso e acabamento pela tela
+- **Oferta que a página apresenta:** produto autoral, garantia clara e compra sem letra miúda
+- **Ação principal:** Comprar o meu
+- **Prova que sustenta a página:** medidas, materiais, prazo de envio, troca e garantia reais
+
+**Use quando:** Para negócio com endereço, ambiente e experiência presencial.
+
+**Evite quando:** Quando o lugar ainda não existe ou as fotos não representam o espaço real.
+
+**Força desta combinação: experimental.** A combinação é possível, mas exige tradução cuidadosa: transforme itens, ambientes ou camadas em serviços, etapas, provas ou objetos reais deste segmento. Se a tradução ficar forçada, escolha uma combinação forte em vez de enfeitar a página.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por textura de perto e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. O visitante começa fora, vendo produto fechado como quem chega da rua.
+2. A porta abre e a câmera entra sem corte brusco.
+3. O caminho passa pelo detalhe que prova cuidado e organização.
+4. A câmera para no ponto que mais vende a experiência.
+5. O convite final mostra endereço somente se for real e chama para Comprar o meu.
+
+## Estrutura da página
+
+1. **Rua ou entrada.** Mostre produto girando sobre fundo limpo e deixe claro, em uma frase, que a oferta é produto autoral, garantia clara e compra sem letra miúda.
+2. **Travessia da porta.** Conecte a cena ao desejo real de compradores comparando qualidade antes de pagar mais caro: sentir material, peso e acabamento pela tela.
+3. **Ponto principal do lugar.** Traga a prova sem enfeite: medidas, materiais, prazo de envio, troca e garantia reais.
+4. **Serviços e prova.** Explique condição, limite e próximo passo em linguagem simples. Não invente material, origem, certificação nem escassez. Produto precisa ser o mesmo que chega na caixa.
+5. **Como chegar e agir.** Feche com um único botão chamado "Comprar o meu" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** produto girando sobre fundo limpo
+- **Composição:** Câmera em primeira pessoa, paradas curtas com legenda e página de serviços depois da entrada.
+- **Assinatura deste modelo:** moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+- **Paleta de partida:** fundo `#111111`, destaque `#c8a96a`, texto `#f7f2e7`.
+- **Tipografia de partida:** DM Serif Display nos títulos e DM Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Conheça o trabalho por dentro". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- produto fechado
+- detalhe do material
+- uso na mão
+- caixa e acessórios
+
+### Detalhes que dão verdade à página
+
+- luz deslizando na superfície
+- fecho abrindo
+- textura de perto
+- embalagem sendo aberta
+
+## Movimento e interação
+
+Rolagem ou arraste move a câmera. Cada parada acende um texto e, no fim, um botão real.
+
+Rolar para andar, voltar para sair e tocar nos pontos de interesse.
+
+Escolha um momento para a pessoa lembrar e deixe o resto quieto. Efeito em toda seção vira ruído, pesa no aparelho e denuncia modelo pronto.
+
+## Mídia necessária
+
+Vídeo de caminhada contínua, fotos dos ambientes na mesma ordem ou cena 3D simples. A alternativa honesta é uma sequência de fotos reais com transição suave.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Mapa, telefone e botão de rota precisam ficar a um toque. No celular, a câmera não pode esconder o botão atrás de texto.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Mantenha uma linha do tempo só, com paradas nomeadas. Pré-carregue a imagem inicial e não deixe tela preta enquanto o filme carrega.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não invente material, origem, certificação nem escassez. Produto precisa ser o mesmo que chega na caixa.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento produto físico premium, usando o modelo PRO-02: Entrar no lugar.
+
+Público: compradores comparando qualidade antes de pagar mais caro.
+Desejo principal: sentir material, peso e acabamento pela tela.
+Oferta real: produto autoral, garantia clara e compra sem letra miúda.
+Ação principal: Comprar o meu.
+Prova permitida: medidas, materiais, prazo de envio, troca e garantia reais.
+Assunto visual principal: produto girando sobre fundo limpo.
+Força da combinação: experimental. A combinação é possível, mas exige tradução cuidadosa: transforme itens, ambientes ou camadas em serviços, etapas, provas ou objetos reais deste segmento. Se a tradução ficar forçada, escolha uma combinação forte em vez de enfeitar a página.
+
+Estrutura obrigatória, nesta ordem:
+1. Rua ou entrada
+2. Travessia da porta
+3. Ponto principal do lugar
+4. Serviços e prova
+5. Como chegar e agir
+
+Roteiro visual:
+1. O visitante começa fora, vendo produto fechado como quem chega da rua.
+2. A porta abre e a câmera entra sem corte brusco.
+3. O caminho passa pelo detalhe que prova cuidado e organização.
+4. A câmera para no ponto que mais vende a experiência.
+5. O convite final mostra endereço somente se for real e chama para Comprar o meu.
+
+Composição: Câmera em primeira pessoa, paradas curtas com legenda e página de serviços depois da entrada. Assinatura visual deste modelo: moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+Movimento: Rolagem ou arraste move a câmera. Cada parada acende um texto e, no fim, um botão real.
+Interação: Rolar para andar, voltar para sair e tocar nos pontos de interesse.
+Mídia: Vídeo de caminhada contínua, fotos dos ambientes na mesma ordem ou cena 3D simples. A alternativa honesta é uma sequência de fotos reais com transição suave.
+Celular: Mapa, telefone e botão de rota precisam ficar a um toque. No celular, a câmera não pode esconder o botão atrás de texto.
+Técnica: Mantenha uma linha do tempo só, com paradas nomeadas. Pré-carregue a imagem inicial e não deixe tela preta enquanto o filme carrega.
+
+Direção visual inicial: fundo #111111, cor de destaque #c8a96a, texto #f7f2e7. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: DM Serif Display nos títulos e DM Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Conheça o trabalho por dentro". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

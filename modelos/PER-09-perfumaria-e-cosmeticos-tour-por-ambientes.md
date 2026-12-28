@@ -1,0 +1,171 @@
+---
+id: "PER-09"
+segmento: "Perfumaria e cosméticos"
+estrutura: "Tour por ambientes"
+publico: "clientes buscando cheiro, cuidado e presente sem errar"
+acao_principal: "Descobrir meu perfume"
+forca_da_combinacao: "forte"
+---
+
+# PER-09: Perfumaria e cosméticos: Tour por ambientes
+
+A pessoa visita os espaços em ordem, com mapa simples e pontos de interesse.
+
+## Para quem este modelo serve
+
+- **Segmento:** Perfumaria e cosméticos
+- **Público:** clientes buscando cheiro, cuidado e presente sem errar
+- **Desejo que a página precisa despertar:** imaginar a fragrância e a textura antes de abrir o frasco
+- **Oferta que a página apresenta:** curadoria por gosto, amostras quando houver e troca explicada
+- **Ação principal:** Descobrir meu perfume
+- **Prova que sustenta a página:** notas reais da fragrância, volume, validade e procedência
+
+**Use quando:** Para hotel, clínica, escola, academia, imóvel e qualquer lugar com vários ambientes.
+
+**Evite quando:** Quando os ambientes são poucos e uma boa foto resolve.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por vidro refratando luz e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é prateleira iluminada, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Descobrir meu perfume, com rota ou contato real.
+
+## Estrutura da página
+
+1. **Visão geral.** Mostre frasco de perfume entre luz e névoa e deixe claro, em uma frase, que a oferta é curadoria por gosto, amostras quando houver e troca explicada.
+2. **Ambientes principais.** Conecte a cena ao desejo real de clientes buscando cheiro, cuidado e presente sem errar: imaginar a fragrância e a textura antes de abrir o frasco.
+3. **Detalhes de conforto ou segurança.** Traga a prova sem enfeite: notas reais da fragrância, volume, validade e procedência.
+4. **Regras e prova.** Explique condição, limite e próximo passo em linguagem simples. Não prometa fixação igual para toda pele e não invente nota, marca ou benefício cosmético.
+5. **Reserva ou visita.** Feche com um único botão chamado "Descobrir meu perfume" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** frasco de perfume entre luz e névoa
+- **Composição:** Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada.
+- **Assinatura deste modelo:** cartões com cantos bem marcados, título centralizado só na abertura, botão principal em barra inferior no celular.
+- **Paleta de partida:** fundo `#17121c`, destaque `#c08497`, texto `#f7eef3`.
+- **Tipografia de partida:** Libre Baskerville nos títulos e Public Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Feito para quem quer acertar na primeira vez". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Cor bonita que ninguém lê não serve. Teste título, texto comum e botão sobre o fundo real da página. O mínimo para texto comum é 4,5 para 1.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- prateleira iluminada
+- mesa de prova
+- frasco em detalhe
+- caixa de presente
+
+### Detalhes que dão verdade à página
+
+- névoa do borrifo
+- gota na pele
+- vidro refratando luz
+- fita olfativa
+
+## Movimento e interação
+
+Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+
+Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+
+Não use imagem errada para preencher buraco. Item sem foto coerente entra sem foto, com texto claro. Buraco honesto é melhor que vitrine mentindo.
+
+## Celular, acessibilidade e velocidade
+
+Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa fixação igual para toda pele e não invente nota, marca ou benefício cosmético.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento perfumaria e cosméticos, usando o modelo PER-09: Tour por ambientes.
+
+Público: clientes buscando cheiro, cuidado e presente sem errar.
+Desejo principal: imaginar a fragrância e a textura antes de abrir o frasco.
+Oferta real: curadoria por gosto, amostras quando houver e troca explicada.
+Ação principal: Descobrir meu perfume.
+Prova permitida: notas reais da fragrância, volume, validade e procedência.
+Assunto visual principal: frasco de perfume entre luz e névoa.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Visão geral
+2. Ambientes principais
+3. Detalhes de conforto ou segurança
+4. Regras e prova
+5. Reserva ou visita
+
+Roteiro visual:
+1. A visão geral mostra onde cada ambiente fica.
+2. A primeira parada é prateleira iluminada, com o benefício mais visível.
+3. As paradas seguintes provam cuidado, estrutura e organização.
+4. Um detalhe de segurança ou conforto ganha tela própria.
+5. O tour termina no convite para Descobrir meu perfume, com rota ou contato real.
+
+Composição: Mapa esquemático, imagem grande do ambiente atual e lista de paradas sincronizada. Assinatura visual deste modelo: cartões com cantos bem marcados, título centralizado só na abertura, botão principal em barra inferior no celular.
+Movimento: Toque em uma parada e a câmera ou a imagem viaja até lá. Rolagem também avança o tour.
+Interação: Tocar no mapa, avançar, voltar e abrir detalhe do ambiente.
+Mídia: Fotos reais de cada ambiente, vídeo curto de ligação ou planta simplificada desenhada a partir do espaço real.
+Celular: Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
+Técnica: Mantenha estado único do ambiente atual e sincronize mapa, imagem e texto. Pré-carregue só a próxima imagem.
+
+Direção visual inicial: fundo #17121c, cor de destaque #c08497, texto #f7eef3. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Libre Baskerville nos títulos e Public Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Feito para quem quer acertar na primeira vez". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

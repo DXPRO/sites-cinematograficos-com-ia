@@ -1,0 +1,171 @@
+---
+id: "PET-03"
+segmento: "Pet shop e clínica veterinária"
+estrutura: "Produto que se abre"
+publico: "tutores que tratam o animal como família"
+acao_principal: "Agendar para meu pet"
+forca_da_combinacao: "forte"
+---
+
+# PET-03: Pet shop e clínica veterinária: Produto que se abre
+
+O produto se separa em camadas, mostra o que tem dentro e volta a fechar.
+
+## Para quem este modelo serve
+
+- **Segmento:** Pet shop e clínica veterinária
+- **Público:** tutores que tratam o animal como família
+- **Desejo que a página precisa despertar:** ver o pet calmo, cuidado e feliz
+- **Oferta que a página apresenta:** banho, consulta e produtos com equipe que conhece o animal pelo nome
+- **Ação principal:** Agendar para meu pet
+- **Prova que sustenta a página:** equipe, estrutura, serviços reais e cuidados com animais ansiosos
+
+**Use quando:** Para produto com partes, ingredientes, tecnologia ou montagem que merece explicação.
+
+**Evite quando:** Quando abrir o produto exigiria inventar peça, ingrediente ou funcionamento.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Não tente mostrar tudo de uma vez. Mostre cachorro relaxado recebendo cuidado, prove uma coisa de cada vez e deixe o botão fazer o trabalho dele no fim.
+
+## Roteiro em cinco cenas
+
+1. Cachorro relaxado recebendo cuidado aparece fechado, grande e reconhecível.
+2. A primeira camada se afasta e ganha nome.
+3. As partes internas surgem na ordem em que a pessoa usaria o produto.
+4. Um detalhe de qualidade ocupa a tela por alguns segundos.
+5. O produto fecha, as opções reais aparecem e o botão chama para Agendar para meu pet.
+
+## Estrutura da página
+
+1. **Produto fechado.** Mostre cachorro relaxado recebendo cuidado e deixe claro, em uma frase, que a oferta é banho, consulta e produtos com equipe que conhece o animal pelo nome.
+2. **Camadas nomeadas.** Conecte a cena ao desejo real de tutores que tratam o animal como família: ver o pet calmo, cuidado e feliz.
+3. **Detalhe que diferencia.** Traga a prova sem enfeite: equipe, estrutura, serviços reais e cuidados com animais ansiosos.
+4. **Variações ou tamanhos.** Explique condição, limite e próximo passo em linguagem simples. Não prometa diagnóstico pela página e não use imagem de animal sofrendo para forçar clique.
+5. **Compra ou pedido.** Feche com um único botão chamado "Agendar para meu pet" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** cachorro relaxado recebendo cuidado
+- **Composição:** Produto grande no centro, rótulos curtos surgindo ao lado e comparação no fim.
+- **Assinatura deste modelo:** moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+- **Paleta de partida:** fundo `#f2fbf6`, destaque `#159947`, texto `#173d28`.
+- **Tipografia de partida:** Manrope nos títulos e Manrope no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Do primeiro olhar ao próximo passo". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Antes de fechar a paleta, olhe a página no celular com brilho comum, fora do ambiente escuro do escritório. Se precisar apertar o olho para ler, o contraste ainda não está bom.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- recepção com pets
+- sala de banho
+- consultório
+- área de produtos
+
+### Detalhes que dão verdade à página
+
+- patinha na mão
+- pelagem escovada
+- olhar tranquilo
+- brinquedo favorito
+
+## Movimento e interação
+
+Rolagem separa, gira levemente e fecha. Cada camada ganha nome e benefício comprovável.
+
+Rolar para abrir e fechar. Toque em uma camada para ler o detalhe sem sair da cena.
+
+A regra aqui é simples: a mão do visitante manda. Rolou, avançou. Voltou, a cena volta junto. Nada disputando atenção com preço, prova e botão.
+
+## Mídia necessária
+
+Foto ou modelo do produto em fundo limpo, imagens das partes reais ou ilustração técnica identificada como ilustração.
+
+Quando a mídia ideal não existir, entregue a versão honesta primeiro e anote o que falta produzir. O dono do negócio precisa saber exatamente o que fotografar, não receber um pedido vago de mais conteúdo.
+
+## Celular, acessibilidade e velocidade
+
+Rótulos viram lista abaixo do produto no celular. Nada de letra miúda sobre a imagem.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Use transformações de posição, escala e opacidade. Evite animar largura e altura, porque isso pesa e quebra o layout.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa diagnóstico pela página e não use imagem de animal sofrendo para forçar clique.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento pet shop e clínica veterinária, usando o modelo PET-03: Produto que se abre.
+
+Público: tutores que tratam o animal como família.
+Desejo principal: ver o pet calmo, cuidado e feliz.
+Oferta real: banho, consulta e produtos com equipe que conhece o animal pelo nome.
+Ação principal: Agendar para meu pet.
+Prova permitida: equipe, estrutura, serviços reais e cuidados com animais ansiosos.
+Assunto visual principal: cachorro relaxado recebendo cuidado.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Produto fechado
+2. Camadas nomeadas
+3. Detalhe que diferencia
+4. Variações ou tamanhos
+5. Compra ou pedido
+
+Roteiro visual:
+1. Cachorro relaxado recebendo cuidado aparece fechado, grande e reconhecível.
+2. A primeira camada se afasta e ganha nome.
+3. As partes internas surgem na ordem em que a pessoa usaria o produto.
+4. Um detalhe de qualidade ocupa a tela por alguns segundos.
+5. O produto fecha, as opções reais aparecem e o botão chama para Agendar para meu pet.
+
+Composição: Produto grande no centro, rótulos curtos surgindo ao lado e comparação no fim. Assinatura visual deste modelo: moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+Movimento: Rolagem separa, gira levemente e fecha. Cada camada ganha nome e benefício comprovável.
+Interação: Rolar para abrir e fechar. Toque em uma camada para ler o detalhe sem sair da cena.
+Mídia: Foto ou modelo do produto em fundo limpo, imagens das partes reais ou ilustração técnica identificada como ilustração.
+Celular: Rótulos viram lista abaixo do produto no celular. Nada de letra miúda sobre a imagem.
+Técnica: Use transformações de posição, escala e opacidade. Evite animar largura e altura, porque isso pesa e quebra o layout.
+
+Direção visual inicial: fundo #f2fbf6, cor de destaque #159947, texto #173d28. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Manrope nos títulos e Manrope no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Do primeiro olhar ao próximo passo". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

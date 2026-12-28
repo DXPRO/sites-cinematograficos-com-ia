@@ -1,0 +1,171 @@
+---
+id: "PET-02"
+segmento: "Pet shop e clínica veterinária"
+estrutura: "Entrar no lugar"
+publico: "tutores que tratam o animal como família"
+acao_principal: "Agendar para meu pet"
+forca_da_combinacao: "forte"
+---
+
+# PET-02: Pet shop e clínica veterinária: Entrar no lugar
+
+O visitante sai da rua, atravessa a porta e chega ao ponto que vende o lugar.
+
+## Para quem este modelo serve
+
+- **Segmento:** Pet shop e clínica veterinária
+- **Público:** tutores que tratam o animal como família
+- **Desejo que a página precisa despertar:** ver o pet calmo, cuidado e feliz
+- **Oferta que a página apresenta:** banho, consulta e produtos com equipe que conhece o animal pelo nome
+- **Ação principal:** Agendar para meu pet
+- **Prova que sustenta a página:** equipe, estrutura, serviços reais e cuidados com animais ansiosos
+
+**Use quando:** Para negócio com endereço, ambiente e experiência presencial.
+
+**Evite quando:** Quando o lugar ainda não existe ou as fotos não representam o espaço real.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Este modelo funciona melhor quando a página parece feita para um negócio só. Troque foto genérica por olhar tranquilo e o visitante percebe a diferença sem ninguém precisar explicar.
+
+## Roteiro em cinco cenas
+
+1. O visitante começa fora, vendo recepção com pets como quem chega da rua.
+2. A porta abre e a câmera entra sem corte brusco.
+3. O caminho passa pelo detalhe que prova cuidado e organização.
+4. A câmera para no ponto que mais vende a experiência.
+5. O convite final mostra endereço somente se for real e chama para Agendar para meu pet.
+
+## Estrutura da página
+
+1. **Rua ou entrada.** Mostre cachorro relaxado recebendo cuidado e deixe claro, em uma frase, que a oferta é banho, consulta e produtos com equipe que conhece o animal pelo nome.
+2. **Travessia da porta.** Conecte a cena ao desejo real de tutores que tratam o animal como família: ver o pet calmo, cuidado e feliz.
+3. **Ponto principal do lugar.** Traga a prova sem enfeite: equipe, estrutura, serviços reais e cuidados com animais ansiosos.
+4. **Serviços e prova.** Explique condição, limite e próximo passo em linguagem simples. Não prometa diagnóstico pela página e não use imagem de animal sofrendo para forçar clique.
+5. **Como chegar e agir.** Feche com um único botão chamado "Agendar para meu pet" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** cachorro relaxado recebendo cuidado
+- **Composição:** Câmera em primeira pessoa, paradas curtas com legenda e página de serviços depois da entrada.
+- **Assinatura deste modelo:** recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+- **Paleta de partida:** fundo `#f2fbf6`, destaque `#159947`, texto `#173d28`.
+- **Tipografia de partida:** Sora nos títulos e Inter no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Clareza para decidir, beleza para lembrar". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Cor bonita que ninguém lê não serve. Teste título, texto comum e botão sobre o fundo real da página. O mínimo para texto comum é 4,5 para 1.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- recepção com pets
+- sala de banho
+- consultório
+- área de produtos
+
+### Detalhes que dão verdade à página
+
+- patinha na mão
+- pelagem escovada
+- olhar tranquilo
+- brinquedo favorito
+
+## Movimento e interação
+
+Rolagem ou arraste move a câmera. Cada parada acende um texto e, no fim, um botão real.
+
+Rolar para andar, voltar para sair e tocar nos pontos de interesse.
+
+Escolha um momento para a pessoa lembrar e deixe o resto quieto. Efeito em toda seção vira ruído, pesa no aparelho e denuncia modelo pronto.
+
+## Mídia necessária
+
+Vídeo de caminhada contínua, fotos dos ambientes na mesma ordem ou cena 3D simples. A alternativa honesta é uma sequência de fotos reais com transição suave.
+
+Não use imagem errada para preencher buraco. Item sem foto coerente entra sem foto, com texto claro. Buraco honesto é melhor que vitrine mentindo.
+
+## Celular, acessibilidade e velocidade
+
+Mapa, telefone e botão de rota precisam ficar a um toque. No celular, a câmera não pode esconder o botão atrás de texto.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Mantenha uma linha do tempo só, com paradas nomeadas. Pré-carregue a imagem inicial e não deixe tela preta enquanto o filme carrega.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa diagnóstico pela página e não use imagem de animal sofrendo para forçar clique.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento pet shop e clínica veterinária, usando o modelo PET-02: Entrar no lugar.
+
+Público: tutores que tratam o animal como família.
+Desejo principal: ver o pet calmo, cuidado e feliz.
+Oferta real: banho, consulta e produtos com equipe que conhece o animal pelo nome.
+Ação principal: Agendar para meu pet.
+Prova permitida: equipe, estrutura, serviços reais e cuidados com animais ansiosos.
+Assunto visual principal: cachorro relaxado recebendo cuidado.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Rua ou entrada
+2. Travessia da porta
+3. Ponto principal do lugar
+4. Serviços e prova
+5. Como chegar e agir
+
+Roteiro visual:
+1. O visitante começa fora, vendo recepção com pets como quem chega da rua.
+2. A porta abre e a câmera entra sem corte brusco.
+3. O caminho passa pelo detalhe que prova cuidado e organização.
+4. A câmera para no ponto que mais vende a experiência.
+5. O convite final mostra endereço somente se for real e chama para Agendar para meu pet.
+
+Composição: Câmera em primeira pessoa, paradas curtas com legenda e página de serviços depois da entrada. Assinatura visual deste modelo: recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+Movimento: Rolagem ou arraste move a câmera. Cada parada acende um texto e, no fim, um botão real.
+Interação: Rolar para andar, voltar para sair e tocar nos pontos de interesse.
+Mídia: Vídeo de caminhada contínua, fotos dos ambientes na mesma ordem ou cena 3D simples. A alternativa honesta é uma sequência de fotos reais com transição suave.
+Celular: Mapa, telefone e botão de rota precisam ficar a um toque. No celular, a câmera não pode esconder o botão atrás de texto.
+Técnica: Mantenha uma linha do tempo só, com paradas nomeadas. Pré-carregue a imagem inicial e não deixe tela preta enquanto o filme carrega.
+
+Direção visual inicial: fundo #f2fbf6, cor de destaque #159947, texto #173d28. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Sora nos títulos e Inter no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Clareza para decidir, beleza para lembrar". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

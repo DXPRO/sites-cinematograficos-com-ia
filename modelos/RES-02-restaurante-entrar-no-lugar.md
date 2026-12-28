@@ -1,0 +1,171 @@
+---
+id: "RES-02"
+segmento: "Restaurante"
+estrutura: "Entrar no lugar"
+publico: "pessoas escolhendo onde comer bem e viver um momento especial"
+acao_principal: "Reservar uma mesa"
+forca_da_combinacao: "forte"
+---
+
+# RES-02: Restaurante: Entrar no lugar
+
+O visitante sai da rua, atravessa a porta e chega ao ponto que vende o lugar.
+
+## Para quem este modelo serve
+
+- **Segmento:** Restaurante
+- **Público:** pessoas escolhendo onde comer bem e viver um momento especial
+- **Desejo que a página precisa despertar:** sentir o sabor antes de sentar à mesa
+- **Oferta que a página apresenta:** pratos da casa, ambiente acolhedor e reserva fácil
+- **Ação principal:** Reservar uma mesa
+- **Prova que sustenta a página:** cardápio real, fotos dos pratos servidos e avaliações verdadeiras
+
+**Use quando:** Para negócio com endereço, ambiente e experiência presencial.
+
+**Evite quando:** Quando o lugar ainda não existe ou as fotos não representam o espaço real.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Se eu tivesse que escolher um detalhe para caprichar, seria molho brilhando. É o tipo de coisa pequena que faz a pessoa acreditar no resto.
+
+## Roteiro em cinco cenas
+
+1. O visitante começa fora, vendo fachada como quem chega da rua.
+2. A porta abre e a câmera entra sem corte brusco.
+3. O caminho passa pelo detalhe que prova cuidado e organização.
+4. A câmera para no ponto que mais vende a experiência.
+5. O convite final mostra endereço somente se for real e chama para Reservar uma mesa.
+
+## Estrutura da página
+
+1. **Rua ou entrada.** Mostre prato principal soltando vapor e deixe claro, em uma frase, que a oferta é pratos da casa, ambiente acolhedor e reserva fácil.
+2. **Travessia da porta.** Conecte a cena ao desejo real de pessoas escolhendo onde comer bem e viver um momento especial: sentir o sabor antes de sentar à mesa.
+3. **Ponto principal do lugar.** Traga a prova sem enfeite: cardápio real, fotos dos pratos servidos e avaliações verdadeiras.
+4. **Serviços e prova.** Explique condição, limite e próximo passo em linguagem simples. Não invente prato, ingrediente, preço ou prêmio. Foto precisa representar o que é servido.
+5. **Como chegar e agir.** Feche com um único botão chamado "Reservar uma mesa" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** prato principal soltando vapor
+- **Composição:** Câmera em primeira pessoa, paradas curtas com legenda e página de serviços depois da entrada.
+- **Assinatura deste modelo:** moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+- **Paleta de partida:** fundo `#1d130d`, destaque `#d99a45`, texto `#fff1dd`.
+- **Tipografia de partida:** DM Serif Display nos títulos e DM Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Conheça o trabalho por dentro". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- fachada
+- salão
+- cozinha em ação
+- mesa posta
+
+### Detalhes que dão verdade à página
+
+- vapor subindo
+- molho brilhando
+- mãos empratando
+- taças e talheres em uso
+
+## Movimento e interação
+
+Rolagem ou arraste move a câmera. Cada parada acende um texto e, no fim, um botão real.
+
+Rolar para andar, voltar para sair e tocar nos pontos de interesse.
+
+Escolha um momento para a pessoa lembrar e deixe o resto quieto. Efeito em toda seção vira ruído, pesa no aparelho e denuncia modelo pronto.
+
+## Mídia necessária
+
+Vídeo de caminhada contínua, fotos dos ambientes na mesma ordem ou cena 3D simples. A alternativa honesta é uma sequência de fotos reais com transição suave.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Mapa, telefone e botão de rota precisam ficar a um toque. No celular, a câmera não pode esconder o botão atrás de texto.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Mantenha uma linha do tempo só, com paradas nomeadas. Pré-carregue a imagem inicial e não deixe tela preta enquanto o filme carrega.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não invente prato, ingrediente, preço ou prêmio. Foto precisa representar o que é servido.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento restaurante, usando o modelo RES-02: Entrar no lugar.
+
+Público: pessoas escolhendo onde comer bem e viver um momento especial.
+Desejo principal: sentir o sabor antes de sentar à mesa.
+Oferta real: pratos da casa, ambiente acolhedor e reserva fácil.
+Ação principal: Reservar uma mesa.
+Prova permitida: cardápio real, fotos dos pratos servidos e avaliações verdadeiras.
+Assunto visual principal: prato principal soltando vapor.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Rua ou entrada
+2. Travessia da porta
+3. Ponto principal do lugar
+4. Serviços e prova
+5. Como chegar e agir
+
+Roteiro visual:
+1. O visitante começa fora, vendo fachada como quem chega da rua.
+2. A porta abre e a câmera entra sem corte brusco.
+3. O caminho passa pelo detalhe que prova cuidado e organização.
+4. A câmera para no ponto que mais vende a experiência.
+5. O convite final mostra endereço somente se for real e chama para Reservar uma mesa.
+
+Composição: Câmera em primeira pessoa, paradas curtas com legenda e página de serviços depois da entrada. Assinatura visual deste modelo: moldura fina e muito respiro, título alinhado à esquerda, botão principal no canto inferior da primeira tela.
+Movimento: Rolagem ou arraste move a câmera. Cada parada acende um texto e, no fim, um botão real.
+Interação: Rolar para andar, voltar para sair e tocar nos pontos de interesse.
+Mídia: Vídeo de caminhada contínua, fotos dos ambientes na mesma ordem ou cena 3D simples. A alternativa honesta é uma sequência de fotos reais com transição suave.
+Celular: Mapa, telefone e botão de rota precisam ficar a um toque. No celular, a câmera não pode esconder o botão atrás de texto.
+Técnica: Mantenha uma linha do tempo só, com paradas nomeadas. Pré-carregue a imagem inicial e não deixe tela preta enquanto o filme carrega.
+
+Direção visual inicial: fundo #1d130d, cor de destaque #d99a45, texto #fff1dd. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: DM Serif Display nos títulos e DM Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Conheça o trabalho por dentro". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

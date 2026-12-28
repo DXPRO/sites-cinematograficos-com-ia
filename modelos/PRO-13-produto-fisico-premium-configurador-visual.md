@@ -1,0 +1,171 @@
+---
+id: "PRO-13"
+segmento: "Produto físico premium"
+estrutura: "Configurador visual"
+publico: "compradores comparando qualidade antes de pagar mais caro"
+acao_principal: "Comprar o meu"
+forca_da_combinacao: "forte"
+---
+
+# PRO-13: Produto físico premium: Configurador visual
+
+A pessoa escolhe opções e vê o resultado mudar na hora, com preço somente quando ele é calculável de verdade.
+
+## Para quem este modelo serve
+
+- **Segmento:** Produto físico premium
+- **Público:** compradores comparando qualidade antes de pagar mais caro
+- **Desejo que a página precisa despertar:** sentir material, peso e acabamento pela tela
+- **Oferta que a página apresenta:** produto autoral, garantia clara e compra sem letra miúda
+- **Ação principal:** Comprar o meu
+- **Prova que sustenta a página:** medidas, materiais, prazo de envio, troca e garantia reais
+
+**Use quando:** Para produto com cor, tamanho, pacote, plano, montagem ou orçamento por escolhas claras.
+
+**Evite quando:** Quando o preço depende de avaliação e o configurador fingiria precisão.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Comece pelo básico bem feito: detalhe do material com luz decente, texto curto e botão fácil de achar. O movimento entra depois, para guiar o olho, não para esconder falta de conteúdo.
+
+## Roteiro em cinco cenas
+
+1. A prévia inicial mostra produto girando sobre fundo limpo na configuração mais comum.
+2. A primeira escolha muda a prévia na hora.
+3. Opções incompatíveis somem ou explicam por que não combinam.
+4. O resumo lista tudo em linguagem simples, sem código interno.
+5. O envio já leva as escolhas e chama para Comprar o meu.
+
+## Estrutura da página
+
+1. **Prévia inicial.** Mostre produto girando sobre fundo limpo e deixe claro, em uma frase, que a oferta é produto autoral, garantia clara e compra sem letra miúda.
+2. **Escolhas principais.** Conecte a cena ao desejo real de compradores comparando qualidade antes de pagar mais caro: sentir material, peso e acabamento pela tela.
+3. **Resumo do que foi montado.** Traga a prova sem enfeite: medidas, materiais, prazo de envio, troca e garantia reais.
+4. **Condições reais.** Explique condição, limite e próximo passo em linguagem simples. Não invente material, origem, certificação nem escassez. Produto precisa ser o mesmo que chega na caixa.
+5. **Envio ou compra.** Feche com um único botão chamado "Comprar o meu" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** produto girando sobre fundo limpo
+- **Composição:** Prévia grande, opções em botões claros e resumo sempre visível.
+- **Assinatura deste modelo:** recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+- **Paleta de partida:** fundo `#111111`, destaque `#c8a96a`, texto `#f7f2e7`.
+- **Tipografia de partida:** Space Grotesk nos títulos e Inter no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Entre, conheça e escolha sem pressa". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Antes de fechar a paleta, olhe a página no celular com brilho comum, fora do ambiente escuro do escritório. Se precisar apertar o olho para ler, o contraste ainda não está bom.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- produto fechado
+- detalhe do material
+- uso na mão
+- caixa e acessórios
+
+### Detalhes que dão verdade à página
+
+- luz deslizando na superfície
+- fecho abrindo
+- textura de perto
+- embalagem sendo aberta
+
+## Movimento e interação
+
+Cada escolha atualiza a prévia com transição curta e marca o resumo.
+
+Tocar nas opções, desfazer, comparar e enviar o resumo.
+
+Movimento bom explica, guia ou responde ao toque. Se ele só enfeita, corte. Página cansativa no celular perde cliente antes de mostrar a oferta.
+
+## Mídia necessária
+
+Fotos ou camadas do produto real, amostras de cor fiéis e ícones simples para opções sem imagem.
+
+Quando a mídia ideal não existir, entregue a versão honesta primeiro e anote o que falta produzir. O dono do negócio precisa saber exatamente o que fotografar, não receber um pedido vago de mais conteúdo.
+
+## Celular, acessibilidade e velocidade
+
+Prévia fixa no topo em tamanho menor e opções rolando abaixo.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Estado único das escolhas, resumo em texto e validação antes de enviar. Nada de preço calculado por chute.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não invente material, origem, certificação nem escassez. Produto precisa ser o mesmo que chega na caixa.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento produto físico premium, usando o modelo PRO-13: Configurador visual.
+
+Público: compradores comparando qualidade antes de pagar mais caro.
+Desejo principal: sentir material, peso e acabamento pela tela.
+Oferta real: produto autoral, garantia clara e compra sem letra miúda.
+Ação principal: Comprar o meu.
+Prova permitida: medidas, materiais, prazo de envio, troca e garantia reais.
+Assunto visual principal: produto girando sobre fundo limpo.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Prévia inicial
+2. Escolhas principais
+3. Resumo do que foi montado
+4. Condições reais
+5. Envio ou compra
+
+Roteiro visual:
+1. A prévia inicial mostra produto girando sobre fundo limpo na configuração mais comum.
+2. A primeira escolha muda a prévia na hora.
+3. Opções incompatíveis somem ou explicam por que não combinam.
+4. O resumo lista tudo em linguagem simples, sem código interno.
+5. O envio já leva as escolhas e chama para Comprar o meu.
+
+Composição: Prévia grande, opções em botões claros e resumo sempre visível. Assinatura visual deste modelo: recorte orgânico na mídia principal, título grande com quebra manual, botão principal encostado na mídia, sem cobrir o assunto.
+Movimento: Cada escolha atualiza a prévia com transição curta e marca o resumo.
+Interação: Tocar nas opções, desfazer, comparar e enviar o resumo.
+Mídia: Fotos ou camadas do produto real, amostras de cor fiéis e ícones simples para opções sem imagem.
+Celular: Prévia fixa no topo em tamanho menor e opções rolando abaixo.
+Técnica: Estado único das escolhas, resumo em texto e validação antes de enviar. Nada de preço calculado por chute.
+
+Direção visual inicial: fundo #111111, cor de destaque #c8a96a, texto #f7f2e7. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Space Grotesk nos títulos e Inter no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Entre, conheça e escolha sem pressa". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

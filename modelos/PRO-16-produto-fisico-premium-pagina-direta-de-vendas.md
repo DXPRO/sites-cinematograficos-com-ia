@@ -1,0 +1,171 @@
+---
+id: "PRO-16"
+segmento: "Produto físico premium"
+estrutura: "Página direta de vendas"
+publico: "compradores comparando qualidade antes de pagar mais caro"
+acao_principal: "Comprar o meu"
+forca_da_combinacao: "forte"
+---
+
+# PRO-16: Produto físico premium: Página direta de vendas
+
+Página rápida e clara para decidir: oferta, prova, preço ou condição, perguntas e botão. Movimento só onde ajuda.
+
+## Para quem este modelo serve
+
+- **Segmento:** Produto físico premium
+- **Público:** compradores comparando qualidade antes de pagar mais caro
+- **Desejo que a página precisa despertar:** sentir material, peso e acabamento pela tela
+- **Oferta que a página apresenta:** produto autoral, garantia clara e compra sem letra miúda
+- **Ação principal:** Comprar o meu
+- **Prova que sustenta a página:** medidas, materiais, prazo de envio, troca e garantia reais
+
+**Use quando:** Para anúncio, campanha, produto com preço e serviço que precisa converter sem rodeio.
+
+**Evite quando:** Quando a marca precisa de imersão antes da oferta. Aí o filme ou a história trabalham melhor.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+A cena pode ser bonita, mas quem decide é a confiança. Por isso medidas, materiais, prazo de envio, troca e garantia reais precisa aparecer perto da oferta, não escondido no rodapé.
+
+## Roteiro em cinco cenas
+
+1. A primeira tela diz o que é, para quem é e chama para Comprar o meu.
+2. Benefícios aparecem ligados a prova, não a adjetivo solto.
+3. O como funciona cabe em três passos que uma pessoa leiga entende.
+4. Preço, prazo, garantia e limite entram antes do formulário.
+5. Perguntas frequentes removem o medo final e o botão repete a mesma ação.
+
+## Estrutura da página
+
+1. **Oferta e botão.** Mostre produto girando sobre fundo limpo e deixe claro, em uma frase, que a oferta é produto autoral, garantia clara e compra sem letra miúda.
+2. **Para quem é e para quem não é.** Conecte a cena ao desejo real de compradores comparando qualidade antes de pagar mais caro: sentir material, peso e acabamento pela tela.
+3. **Como funciona.** Traga a prova sem enfeite: medidas, materiais, prazo de envio, troca e garantia reais.
+4. **Preço, condição e garantia reais.** Explique condição, limite e próximo passo em linguagem simples. Não invente material, origem, certificação nem escassez. Produto precisa ser o mesmo que chega na caixa.
+5. **Perguntas e ação final.** Feche com um único botão chamado "Comprar o meu" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** produto girando sobre fundo limpo
+- **Composição:** Primeira tela com oferta e prova, blocos curtos de benefício, condições sem letra miúda e botão repetido com o mesmo nome.
+- **Assinatura deste modelo:** faixas horizontais que mudam de ritmo, rótulos curtos como sinalização, botão principal depois da primeira prova.
+- **Paleta de partida:** fundo `#111111`, destaque `#c8a96a`, texto `#f7f2e7`.
+- **Tipografia de partida:** Instrument Serif nos títulos e Instrument Sans no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Clareza para decidir, beleza para lembrar". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Cor bonita que ninguém lê não serve. Teste título, texto comum e botão sobre o fundo real da página. O mínimo para texto comum é 4,5 para 1.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- produto fechado
+- detalhe do material
+- uso na mão
+- caixa e acessórios
+
+### Detalhes que dão verdade à página
+
+- luz deslizando na superfície
+- fecho abrindo
+- textura de perto
+- embalagem sendo aberta
+
+## Movimento e interação
+
+Entrada única, botão com resposta ao toque e perguntas abrindo sem pular a página.
+
+Ler pouco, tirar dúvida e agir. Formulário curto, com erro explicado em linguagem simples.
+
+Animação não conserta texto fraco. Primeiro a pessoa entende o que você vende. Depois o movimento ajuda ela a continuar olhando.
+
+## Mídia necessária
+
+Foto ou vídeo curto do produto ou serviço real. Sem mídia boa, tipografia forte e prova valem mais que imagem genérica.
+
+Não use imagem errada para preencher buraco. Item sem foto coerente entra sem foto, com texto claro. Buraco honesto é melhor que vitrine mentindo.
+
+## Celular, acessibilidade e velocidade
+
+Botão alcançável com o polegar, preço legível e formulário sem campo desnecessário.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+HTML semântico, contraste alto, imagens leves e nenhum script bloqueando o botão. Meça velocidade no celular real ou em emulação honesta.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não invente material, origem, certificação nem escassez. Produto precisa ser o mesmo que chega na caixa.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento produto físico premium, usando o modelo PRO-16: Página direta de vendas.
+
+Público: compradores comparando qualidade antes de pagar mais caro.
+Desejo principal: sentir material, peso e acabamento pela tela.
+Oferta real: produto autoral, garantia clara e compra sem letra miúda.
+Ação principal: Comprar o meu.
+Prova permitida: medidas, materiais, prazo de envio, troca e garantia reais.
+Assunto visual principal: produto girando sobre fundo limpo.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Oferta e botão
+2. Para quem é e para quem não é
+3. Como funciona
+4. Preço, condição e garantia reais
+5. Perguntas e ação final
+
+Roteiro visual:
+1. A primeira tela diz o que é, para quem é e chama para Comprar o meu.
+2. Benefícios aparecem ligados a prova, não a adjetivo solto.
+3. O como funciona cabe em três passos que uma pessoa leiga entende.
+4. Preço, prazo, garantia e limite entram antes do formulário.
+5. Perguntas frequentes removem o medo final e o botão repete a mesma ação.
+
+Composição: Primeira tela com oferta e prova, blocos curtos de benefício, condições sem letra miúda e botão repetido com o mesmo nome. Assinatura visual deste modelo: faixas horizontais que mudam de ritmo, rótulos curtos como sinalização, botão principal depois da primeira prova.
+Movimento: Entrada única, botão com resposta ao toque e perguntas abrindo sem pular a página.
+Interação: Ler pouco, tirar dúvida e agir. Formulário curto, com erro explicado em linguagem simples.
+Mídia: Foto ou vídeo curto do produto ou serviço real. Sem mídia boa, tipografia forte e prova valem mais que imagem genérica.
+Celular: Botão alcançável com o polegar, preço legível e formulário sem campo desnecessário.
+Técnica: HTML semântico, contraste alto, imagens leves e nenhum script bloqueando o botão. Meça velocidade no celular real ou em emulação honesta.
+
+Direção visual inicial: fundo #111111, cor de destaque #c8a96a, texto #f7f2e7. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Instrument Serif nos títulos e Instrument Sans no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Clareza para decidir, beleza para lembrar". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.
