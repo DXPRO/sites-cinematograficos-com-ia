@@ -1,0 +1,171 @@
+---
+id: "CNS-10"
+segmento: "Consultoria empresarial"
+estrutura: "Prova em números"
+publico: "donos de empresa travados em venda, equipe ou processo"
+acao_principal: "Pedir um diagnóstico"
+forca_da_combinacao: "forte"
+---
+
+# CNS-10: Consultoria empresarial: Prova em números
+
+Números reais viram uma história visual curta, com fonte e período ao lado.
+
+## Para quem este modelo serve
+
+- **Segmento:** Consultoria empresarial
+- **Público:** donos de empresa travados em venda, equipe ou processo
+- **Desejo que a página precisa despertar:** enxergar o gargalo e o próximo passo sem discurso vazio
+- **Oferta que a página apresenta:** diagnóstico, plano priorizado e acompanhamento da execução
+- **Ação principal:** Pedir um diagnóstico
+- **Prova que sustenta a página:** método, entregas, prazos e casos somente com autorização
+
+**Use quando:** Quando existem dados verdadeiros que ajudam a decidir.
+
+**Evite quando:** Quando o número é inventado, sem período ou escolhido para enganar.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+A cena pode ser bonita, mas quem decide é a confiança. Por isso método, entregas, prazos e casos somente com autorização precisa aparecer perto da oferta, não escondido no rodapé.
+
+## Roteiro em cinco cenas
+
+1. A página abre com a pergunta principal de donos de empresa travados em venda, equipe ou processo.
+2. O primeiro número responde sem rodeio e mostra o período.
+3. O segundo número explica custo, tempo ou alcance com contexto.
+4. A fonte e o limite da medição aparecem sem letra miúda.
+5. Com a prova entendida, o botão chama para Pedir um diagnóstico.
+
+## Estrutura da página
+
+1. **Pergunta que o número responde.** Mostre mapa do negócio sendo desenhado na parede e deixe claro, em uma frase, que a oferta é diagnóstico, plano priorizado e acompanhamento da execução.
+2. **Números principais.** Conecte a cena ao desejo real de donos de empresa travados em venda, equipe ou processo: enxergar o gargalo e o próximo passo sem discurso vazio.
+3. **Como foi medido.** Traga a prova sem enfeite: método, entregas, prazos e casos somente com autorização.
+4. **Limites da prova.** Explique condição, limite e próximo passo em linguagem simples. Não invente resultado de cliente, faturamento ou garantia de crescimento.
+5. **Ação.** Feche com um único botão chamado "Pedir um diagnóstico" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** mapa do negócio sendo desenhado na parede
+- **Composição:** Número grande, explicação curta e gráfico simples somente se o dado pedir comparação.
+- **Assinatura deste modelo:** faixas horizontais que mudam de ritmo, rótulos curtos como sinalização, botão principal depois da primeira prova.
+- **Paleta de partida:** fundo `#f8f7f4`, destaque `#7c3aed`, texto `#241b35`.
+- **Tipografia de partida:** Playfair Display nos títulos e Source Sans 3 no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Feito para quem quer acertar na primeira vez". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+A paleta é ponto de partida, não camisa de força. Ajuste o tom até o texto passar em 4,5 para 1 e preserve a identidade da marca nas áreas grandes.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- sala de reunião
+- quadro de prioridades
+- equipe trabalhando
+- indicador acompanhado
+
+### Detalhes que dão verdade à página
+
+- postite mudando de lugar
+- linha ligando etapas
+- número conferido na fonte
+- decisão registrada
+
+## Movimento e interação
+
+Contagem suave uma única vez, barra crescendo e fonte sempre visível.
+
+Tocar em um número para ver fonte, período e significado.
+
+Escolha um momento para a pessoa lembrar e deixe o resto quieto. Efeito em toda seção vira ruído, pesa no aparelho e denuncia modelo pronto.
+
+## Mídia necessária
+
+Dados reais da empresa, documentos ou medições próprias. Sem dado, use prova qualitativa e troque de modelo.
+
+Falta de vídeo não é desculpa para imagem inventada. Uma foto verdadeira, bem tirada no celular, costuma passar mais confiança que cena bonita de outro negócio.
+
+## Celular, acessibilidade e velocidade
+
+Número grande sem quebrar a linha e explicação logo abaixo, sem gráfico apertado.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Não anime número se a pessoa prefere menos movimento. Tabela simples acompanha qualquer gráfico.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não invente resultado de cliente, faturamento ou garantia de crescimento.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento consultoria empresarial, usando o modelo CNS-10: Prova em números.
+
+Público: donos de empresa travados em venda, equipe ou processo.
+Desejo principal: enxergar o gargalo e o próximo passo sem discurso vazio.
+Oferta real: diagnóstico, plano priorizado e acompanhamento da execução.
+Ação principal: Pedir um diagnóstico.
+Prova permitida: método, entregas, prazos e casos somente com autorização.
+Assunto visual principal: mapa do negócio sendo desenhado na parede.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Pergunta que o número responde
+2. Números principais
+3. Como foi medido
+4. Limites da prova
+5. Ação
+
+Roteiro visual:
+1. A página abre com a pergunta principal de donos de empresa travados em venda, equipe ou processo.
+2. O primeiro número responde sem rodeio e mostra o período.
+3. O segundo número explica custo, tempo ou alcance com contexto.
+4. A fonte e o limite da medição aparecem sem letra miúda.
+5. Com a prova entendida, o botão chama para Pedir um diagnóstico.
+
+Composição: Número grande, explicação curta e gráfico simples somente se o dado pedir comparação. Assinatura visual deste modelo: faixas horizontais que mudam de ritmo, rótulos curtos como sinalização, botão principal depois da primeira prova.
+Movimento: Contagem suave uma única vez, barra crescendo e fonte sempre visível.
+Interação: Tocar em um número para ver fonte, período e significado.
+Mídia: Dados reais da empresa, documentos ou medições próprias. Sem dado, use prova qualitativa e troque de modelo.
+Celular: Número grande sem quebrar a linha e explicação logo abaixo, sem gráfico apertado.
+Técnica: Não anime número se a pessoa prefere menos movimento. Tabela simples acompanha qualquer gráfico.
+
+Direção visual inicial: fundo #f8f7f4, cor de destaque #7c3aed, texto #241b35. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Playfair Display nos títulos e Source Sans 3 no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Feito para quem quer acertar na primeira vez". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.

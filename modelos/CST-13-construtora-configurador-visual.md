@@ -1,0 +1,171 @@
+---
+id: "CST-13"
+segmento: "Construtora"
+estrutura: "Configurador visual"
+publico: "famílias e investidores acompanhando obra com medo de atraso"
+acao_principal: "Conhecer o empreendimento"
+forca_da_combinacao: "forte"
+---
+
+# CST-13: Construtora: Configurador visual
+
+A pessoa escolhe opções e vê o resultado mudar na hora, com preço somente quando ele é calculável de verdade.
+
+## Para quem este modelo serve
+
+- **Segmento:** Construtora
+- **Público:** famílias e investidores acompanhando obra com medo de atraso
+- **Desejo que a página precisa despertar:** ver a obra avançando com método e transparência
+- **Oferta que a página apresenta:** cronograma, visitas acompanhadas e acabamento conferido
+- **Ação principal:** Conhecer o empreendimento
+- **Prova que sustenta a página:** obras entregues, estágio atual, responsáveis técnicos e condições completas
+
+**Use quando:** Para produto com cor, tamanho, pacote, plano, montagem ou orçamento por escolhas claras.
+
+**Evite quando:** Quando o preço depende de avaliação e o configurador fingiria precisão.
+
+**Força desta combinação: forte.** A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Não tente mostrar tudo de uma vez. Mostre estrutura subindo andar por andar, prove uma coisa de cada vez e deixe o botão fazer o trabalho dele no fim.
+
+## Roteiro em cinco cenas
+
+1. A prévia inicial mostra estrutura subindo andar por andar na configuração mais comum.
+2. A primeira escolha muda a prévia na hora.
+3. Opções incompatíveis somem ou explicam por que não combinam.
+4. O resumo lista tudo em linguagem simples, sem código interno.
+5. O envio já leva as escolhas e chama para Conhecer o empreendimento.
+
+## Estrutura da página
+
+1. **Prévia inicial.** Mostre estrutura subindo andar por andar e deixe claro, em uma frase, que a oferta é cronograma, visitas acompanhadas e acabamento conferido.
+2. **Escolhas principais.** Conecte a cena ao desejo real de famílias e investidores acompanhando obra com medo de atraso: ver a obra avançando com método e transparência.
+3. **Resumo do que foi montado.** Traga a prova sem enfeite: obras entregues, estágio atual, responsáveis técnicos e condições completas.
+4. **Condições reais.** Explique condição, limite e próximo passo em linguagem simples. Não prometa entrega, valorização ou acabamento fora do memorial. Render precisa ser identificado como ilustração.
+5. **Envio ou compra.** Feche com um único botão chamado "Conhecer o empreendimento" e um canal real de contato.
+
+## Direção visual
+
+- **Assunto principal:** estrutura subindo andar por andar
+- **Composição:** Prévia grande, opções em botões claros e resumo sempre visível.
+- **Assinatura deste modelo:** grade assimétrica com um bloco dominante, texto em coluna estreita, botão principal repetido ao fim de cada bloco de decisão.
+- **Paleta de partida:** fundo `#f4f4f2`, destaque `#c2410c`, texto `#292524`.
+- **Tipografia de partida:** Space Grotesk nos títulos e Inter no texto. Marca com identidade própria manda mais que esta sugestão.
+- **Título de partida:** "Do primeiro olhar ao próximo passo". Troque pelo nome, pela oferta e pela prova reais antes de publicar.
+
+Antes de fechar a paleta, olhe a página no celular com brilho comum, fora do ambiente escuro do escritório. Se precisar apertar o olho para ler, o contraste ainda não está bom.
+
+### Ambientes e assuntos para fotografar ou filmar
+
+- terreno e fundação
+- estrutura em obra
+- apartamento decorado
+- entrega das chaves
+
+### Detalhes que dão verdade à página
+
+- guindaste em movimento
+- capacete e prancheta
+- concreto sendo nivelado
+- luz entrando no ambiente pronto
+
+## Movimento e interação
+
+Cada escolha atualiza a prévia com transição curta e marca o resumo.
+
+Tocar nas opções, desfazer, comparar e enviar o resumo.
+
+Movimento bom explica, guia ou responde ao toque. Se ele só enfeita, corte. Página cansativa no celular perde cliente antes de mostrar a oferta.
+
+## Mídia necessária
+
+Fotos ou camadas do produto real, amostras de cor fiéis e ícones simples para opções sem imagem.
+
+Quando a mídia ideal não existir, entregue a versão honesta primeiro e anote o que falta produzir. O dono do negócio precisa saber exatamente o que fotografar, não receber um pedido vago de mais conteúdo.
+
+## Celular, acessibilidade e velocidade
+
+Prévia fixa no topo em tamanho menor e opções rolando abaixo.
+
+- Título, preço, condição e botão precisam ser lidos sem zoom em uma tela de 390 pixels de largura.
+- Alvo de toque com pelo menos 44 por 44 pixels e espaço entre botões vizinhos.
+- Foco de teclado visível, ordem de leitura igual à ordem visual e texto alternativo que descreve a função da imagem.
+- Com menos movimento ligado no aparelho, a história continua completa sem filme, parallax ou contagem animada.
+- A primeira tela mostra fundo, título e imagem inicial antes de qualquer vídeo ou 3D terminar de carregar.
+- Imagem fora da primeira tela carrega depois. Vídeo de fundo não pode bloquear botão, texto nem rolagem.
+
+## Nota técnica para quem for construir
+
+Estado único das escolhas, resumo em texto e validação antes de enviar. Nada de preço calculado por chute.
+
+Em projeto existente, construa dentro da tecnologia e das convenções que já estão lá. Sem projeto, um `index.html` completo com CSS e JavaScript no próprio arquivo e mídia em pasta `assets` resolve a maioria dos casos. Biblioteca externa entra com versão fixada e somente quando resolve um problema real da cena.
+
+## Cuidado com a promessa
+
+Não prometa entrega, valorização ou acabamento fora do memorial. Render precisa ser identificado como ilustração.
+
+## Prompt completo para colar na sua IA
+
+Troque os trechos entre colchetes pelos dados reais do negócio. Se ainda não tiver um dado, mantenha o marcador e peça a lista de pendências no fim.
+
+```text
+Crie um site completo para [NOME REAL DO NEGÓCIO], do segmento construtora, usando o modelo CST-13: Configurador visual.
+
+Público: famílias e investidores acompanhando obra com medo de atraso.
+Desejo principal: ver a obra avançando com método e transparência.
+Oferta real: cronograma, visitas acompanhadas e acabamento conferido.
+Ação principal: Conhecer o empreendimento.
+Prova permitida: obras entregues, estágio atual, responsáveis técnicos e condições completas.
+Assunto visual principal: estrutura subindo andar por andar.
+Força da combinação: forte. A estrutura combina naturalmente com este segmento. Comece por ela quando o objetivo da página for o mesmo descrito aqui.
+
+Estrutura obrigatória, nesta ordem:
+1. Prévia inicial
+2. Escolhas principais
+3. Resumo do que foi montado
+4. Condições reais
+5. Envio ou compra
+
+Roteiro visual:
+1. A prévia inicial mostra estrutura subindo andar por andar na configuração mais comum.
+2. A primeira escolha muda a prévia na hora.
+3. Opções incompatíveis somem ou explicam por que não combinam.
+4. O resumo lista tudo em linguagem simples, sem código interno.
+5. O envio já leva as escolhas e chama para Conhecer o empreendimento.
+
+Composição: Prévia grande, opções em botões claros e resumo sempre visível. Assinatura visual deste modelo: grade assimétrica com um bloco dominante, texto em coluna estreita, botão principal repetido ao fim de cada bloco de decisão.
+Movimento: Cada escolha atualiza a prévia com transição curta e marca o resumo.
+Interação: Tocar nas opções, desfazer, comparar e enviar o resumo.
+Mídia: Fotos ou camadas do produto real, amostras de cor fiéis e ícones simples para opções sem imagem.
+Celular: Prévia fixa no topo em tamanho menor e opções rolando abaixo.
+Técnica: Estado único das escolhas, resumo em texto e validação antes de enviar. Nada de preço calculado por chute.
+
+Direção visual inicial: fundo #f4f4f2, cor de destaque #c2410c, texto #292524. Confira o contraste e ajuste o tom sem trocar a identidade. Tipografia sugerida: Space Grotesk nos títulos e Inter no texto. Se a marca já tiver fonte e cor próprias, use as da marca.
+
+Texto: escreva em português simples, com frases curtas. Título de partida: "Do primeiro olhar ao próximo passo". Adapte ao nome e à oferta reais. Não use elogio vazio no lugar de prova.
+
+Regras que não podem ser quebradas:
+1. Não invente preço, prazo, endereço, horário, avaliação, cliente, prêmio, garantia nem resultado.
+2. Dado que eu não fornecer entra como [PREENCHER: nome do dado] e aparece numa lista final de pendências.
+3. Foto de cliente, aluno, paciente ou obra só entra com autorização e representando o trabalho real.
+4. O botão principal precisa levar a um destino real. Formulário que não envia nada deve dizer que é prévia.
+5. A página precisa funcionar no celular, com teclado, com leitor de tela e com a preferência de menos movimento ligada.
+6. Sem mídia boa, entregue versão forte com tipografia, cor e foto real disponível. Não invente endereço de imagem nem vídeo.
+7. Antes de entregar, mostre captura de computador e celular, confira rolagem, toque, contraste, links e console do navegador.
+
+Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
+```
+
+## Checklist de aceite
+
+- [ ] O nome, a oferta e a ação principal são reais e aparecem sem rodeio.
+- [ ] Nenhum preço, prazo, avaliação, cliente, garantia ou resultado foi inventado.
+- [ ] A primeira tela funciona antes do vídeo, do 3D ou da fonte terminar de carregar.
+- [ ] A rolagem avança e volta sem salto, e o botão principal continua alcançável.
+- [ ] No celular, não há rolagem lateral, texto cortado nem botão escondido atrás de barra fixa.
+- [ ] Com menos movimento ligado, todo o conteúdo continua acessível.
+- [ ] Teclado alcança links, botões, filtros e controles na ordem visual.
+- [ ] Contraste conferido no texto comum, no texto grande e no botão.
+- [ ] Formulário envia de verdade ou se apresenta claramente como prévia.
+- [ ] Capturas de computador e celular foram olhadas antes da entrega.
+- [ ] A lista de dados e mídias pendentes foi entregue junto com o site.
