@@ -17,6 +17,8 @@ A conta é esta:
 
 Cada receita traz roteiro em cinco cenas, estrutura da página, direção visual, mídia necessária, cuidados com celular e acessibilidade, prompt completo para colar na IA e checklist de aceite. Não é só um nome bonito numa lista.
 
+Quer ver funcionando antes de baixar qualquer coisa? A [demonstração pública](https://2base64.org/sites-cinematograficos/) tem busca real sobre os 640 modelos, com filtro por segmento, estrutura e força da combinação.
+
 ## Sendo direto sobre o que tem aqui
 
 Isto é um catálogo de **receitas de modelos**. Você escolhe o segmento e a estrutura, pega o prompt completo e pede para sua IA construir o site com os dados reais do negócio.
