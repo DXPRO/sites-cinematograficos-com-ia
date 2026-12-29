@@ -141,6 +141,7 @@ Deixei a auditoria completa em [docs/auditoria-da-promessa.md](docs/auditoria-da
 - [Confira antes de publicar](docs/conferir-antes-de-publicar.md)
 - [Régua de qualidade: responsividade, contraste e PageSpeed 100](docs/regua-de-qualidade.md)
 - [Testadores persona: usar o site como gente de verdade](docs/testadores-persona.md)
+- [Fundação e evidência: construir sem perder o fio](docs/fundacao-e-evidencia.md)
 - [Perguntas frequentes](docs/perguntas-frequentes.md)
 - [Glossário sem juridiquês de tecnologia](docs/glossario.md)
 

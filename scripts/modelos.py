@@ -166,6 +166,7 @@ def validate() -> list[str]:
             "4,5 para 1",
             "100 em Performance, Acessibilidade, Boas práticas e SEO",
             "Testadores persona",
+            "Fundação e evidência",
         ):
             if phrase not in text:
                 errors.append(f"Régua de qualidade incompleta em {model['arquivo']}: {phrase}")

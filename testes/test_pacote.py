@@ -20,6 +20,7 @@ class PacoteTest(unittest.TestCase):
             self.assertIn("360, 390, 768 e 1280", text)
             self.assertIn("100 em Performance, Acessibilidade, Boas práticas e SEO", text)
             self.assertIn("Testadores persona antes de dizer pronto", text)
+            self.assertIn("Fundação e evidência", text)
 
     def test_regua_de_qualidade(self):
         doc = (ROOT / "docs/regua-de-qualidade.md").read_text(encoding="utf-8")
@@ -29,6 +30,11 @@ class PacoteTest(unittest.TestCase):
     def test_testadores_persona(self):
         doc = (ROOT / "docs/testadores-persona.md").read_text(encoding="utf-8")
         for phrase in ("200 por cento", "Capturas numeradas", "vira teste", "não substitui teste"):
+            self.assertIn(phrase, doc)
+
+    def test_fundacao_e_evidencia(self):
+        doc = (ROOT / "docs/fundacao-e-evidencia.md").read_text(encoding="utf-8")
+        for phrase in ("Um componente por vez", "Integração testada", "sobrevive à sessão", "Um escritor por arquivo"):
             self.assertIn(phrase, doc)
 
     def test_demos_sem_recurso_externo(self):

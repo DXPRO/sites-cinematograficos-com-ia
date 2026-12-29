@@ -66,3 +66,13 @@ Além da régua, rode personas usando o site como gente de verdade, conceito ada
 - Achado não é verdade automática: reproduza antes de corrigir.
 - Defeito confirmado vira teste no checklist de aceite, repetível, para não voltar na próxima versão.
 - Persona não substitui teste determinístico de pagamento, login e dado íntegro. Ponha teto de personas e tempo antes de começar.
+
+## Fundação e evidência
+
+Método completo em `docs/fundacao-e-evidencia.md`, conceito adaptado de kits de trabalho com agentes, com texto próprio e sem copiar código de terceiros.
+
+- Projeto existente se inspeciona antes: produto, tecnologia, instruções e conferências atuais. Preserve o que funciona e adote um componente por vez.
+- Caminho da entrega: entender, desenhar, planejar quando o tamanho pede, construir, verificar e revisar. Um escritor por arquivo, revisor somente leitura.
+- Decisão, qualidade e publicação têm documento próprio e atualizado na mesma entrega. Conhecimento precisa sobreviver à sessão.
+- Prova em três níveis, sem misturar: arquivo presente, configuração completa e integração testada no publicado. Só o terceiro autoriza dizer pronto.
+- Revisão olha a mudança exata, de preferência por quem não construiu. Pendência e risco restante ficam escritos, sem maquiagem.

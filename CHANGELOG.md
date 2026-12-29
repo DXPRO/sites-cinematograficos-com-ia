@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 1.3.0, 29 de dezembro de 2026
+
+- Fundação e evidência nas 5 skills e nas 640 receitas, conceito adaptado de kits de trabalho com agentes: projeto existente inspecionado e preservado, um componente por vez, caminho entender, desenhar, planejar, construir, verificar e revisar, um escritor por arquivo e conhecimento em documento próprio que sobrevive à sessão.
+- Prova em três níveis sem misturar: arquivo presente, configuração completa e integração testada no publicado. Só o terceiro autoriza dizer pronto.
+- Guia novo em docs/fundacao-e-evidencia.md. Validador e testes reprovam receita e skill sem a seção.
+
 ## 1.2.0, 28 de dezembro de 2026
 
 - Testadores persona nas 5 skills e nas 640 receitas, conceito adaptado dos testadores com agentes em celulares: 6 personas mínimas usando o site com objetivo real, capturas numeradas, gravidade em três níveis, achado reproduzido antes de corrigir e defeito confirmado virando teste repetível no checklist.
