@@ -105,6 +105,7 @@ Mapa vira lista de botões grandes. Imagem atual sempre com nome do ambiente.
 - No celular, 3 execuções e mediana. Auditoria que falhar vira correção e nova medição, não nota arredondada na conversa.
 - Imagem da primeira tela em WebP ou AVIF, com variantes para celular e computador, largura e altura no HTML e prioridade alta só para ela. O resto carrega depois.
 - Entrega com capturas olhadas, notas medidas com endereço e número de execuções, pares de contraste principais e pendências declaradas.
+- Fundação e evidência: projeto existente inspecionado e preservado, um componente adotado por vez, decisão registrada em documento próprio e prova em três níveis, arquivo presente, configuração completa e integração testada no publicado. Método em docs/fundacao-e-evidencia.md.
 - Testadores persona rodados com objetivo real: apressada em 360 pixels com fonte em 200 por cento, pessoa mais velha, teclado e leitor de tela, conexão lenta com movimento reduzido, outro idioma quando prometido e quem volta, recarrega e gira o celular. Achado reproduzido antes de corrigir e defeito confirmado virando teste repetível no checklist. Método em docs/testadores-persona.md.
 
 ## Nota técnica para quem for construir
@@ -167,7 +168,8 @@ Regras que não podem ser quebradas:
 7. Antes de entregar, aplique a régua de qualidade completa: capturas olhadas em 360, 390, 768 e 1280 pixels, sem rolagem horizontal, sem botão quebrado ou escondido e sem dois botões iguais competindo na mesma tela.
 8. Calcule o contraste de cada texto e de cada botão sobre o fundo real, incluindo botão secundário, botão fixo, selo, preço e nota de rodapé. Texto comum com pelo menos 4,5 para 1.
 9. Rode testadores persona usando o site como gente de verdade: apressada em 360 pixels com fonte em 200 por cento, pessoa mais velha, teclado e leitor de tela, conexão lenta com movimento reduzido e quem volta e recarrega. Objetivo sem roteiro decorado, capturas numeradas, defeito reproduzido antes de corrigir e defeito confirmado virando teste no checklist.
-10. Meça PageSpeed ou Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, no celular e no computador. No celular, rode 3 vezes e use a mediana. Corrija as auditorias que falharem e meça de novo. Só afirme 100 em tudo citando endereço e número de execuções. Se ficar abaixo, entregue a nota real com o motivo.
+10. Antes de construir em projeto existente, inspecione produto, tecnologia e conferências atuais e preserve o que funciona. Registre decisão, qualidade e publicação em documento próprio. Entregue prova em três níveis: arquivo presente, configuração completa e integração testada no publicado. Só o terceiro autoriza dizer pronto.
+11. Meça PageSpeed ou Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, no celular e no computador. No celular, rode 3 vezes e use a mediana. Corrija as auditorias que falharem e meça de novo. Só afirme 100 em tudo citando endereço e número de execuções. Se ficar abaixo, entregue a nota real com o motivo.
 
 Entregue o site funcionando, a lista do que foi inventado como texto de exemplo e a lista do que eu preciso fornecer para publicar.
 ```
@@ -187,5 +189,6 @@ Entregue o site funcionando, a lista do que foi inventado como texto de exemplo 
 - [ ] Nenhum botão quebra em duas linhas sem necessidade, fica escondido ou duplica outro botão igual na mesma tela.
 - [ ] PageSpeed ou Lighthouse medido no celular e no computador, com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO.
 - [ ] Nota abaixo de 100 foi entregue com o número real, a auditoria que falhou e a correção feita ou pendente.
+- [ ] Integração testada no endereço publicado, com decisão registrada e pendência nomeada. Arquivo presente não conta como pronto.
 - [ ] Testadores persona cumpriram o objetivo principal ou o defeito achado foi reproduzido, corrigido e virou teste neste checklist.
 - [ ] A lista de dados e mídias pendentes foi entregue junto com o site.
