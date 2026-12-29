@@ -97,3 +97,13 @@ Antes de dizer que está pronto, aplique a régua completa de `../../docs/regua-
 Entregue o site funcionando, como abrir ou onde ele entrou no projeto, captura final de computador e celular, notas medidas de PageSpeed ou Lighthouse com endereço e número de execuções, pares de contraste principais, modelo escolhido e o que foi adaptado. Liste separadamente texto de exemplo, dado pendente e mídia que precisa ser produzida.
 
 Formulário que não envia nada se apresenta como prévia. Botão sem destino real não pode fingir agendamento, compra ou reserva concluída.
+
+## Testadores persona antes de dizer pronto
+
+Além da régua, rode personas usando o site como gente de verdade, conceito adaptado dos testadores com agentes em celulares. Método completo em `docs/testadores-persona.md`.
+
+- Mínimo: apressada em 360 pixels com fonte em 200 por cento, pessoa mais velha com toque impreciso, teclado e leitor de tela, conexão lenta com movimento reduzido, outro idioma quando o site promete e quem volta, recarrega e gira o celular.
+- Dê objetivo, não roteiro decorado. Cada persona explora sozinha e relata onde travou, com capturas numeradas e gravidade: bloqueia, atrapalha, polimento.
+- Achado não é verdade automática: reproduza antes de corrigir.
+- Defeito confirmado vira teste no checklist de aceite, repetível, para não voltar na próxima versão.
+- Persona não substitui teste determinístico de pagamento, login e dado íntegro. Ponha teto de personas e tempo antes de começar.

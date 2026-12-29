@@ -50,3 +50,13 @@ Antes de dizer que está pronto, aplique a régua completa de `../../docs/regua-
 - PageSpeed e Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, no celular e no computador. Meça o endereço publicado quando existir, rode 3 vezes no celular e use a mediana. Leia as auditorias que falharam, corrija a causa e meça de novo.
 - Só afirme 100 em tudo citando endereço e número de execuções. Se ficar em 99, entregue 99 com o motivo. Nunca arredonde nota na conversa.
 - Entrega inclui capturas olhadas, notas medidas, pares de contraste principais e pendências. Conferência que não pôde ser feita é declarada, nunca omitida.
+
+## Testadores persona antes de dizer pronto
+
+Além da régua, rode personas usando o site como gente de verdade, conceito adaptado dos testadores com agentes em celulares. Método completo em `docs/testadores-persona.md`.
+
+- Mínimo: apressada em 360 pixels com fonte em 200 por cento, pessoa mais velha com toque impreciso, teclado e leitor de tela, conexão lenta com movimento reduzido, outro idioma quando o site promete e quem volta, recarrega e gira o celular.
+- Dê objetivo, não roteiro decorado. Cada persona explora sozinha e relata onde travou, com capturas numeradas e gravidade: bloqueia, atrapalha, polimento.
+- Achado não é verdade automática: reproduza antes de corrigir.
+- Defeito confirmado vira teste no checklist de aceite, repetível, para não voltar na próxima versão.
+- Persona não substitui teste determinístico de pagamento, login e dado íntegro. Ponha teto de personas e tempo antes de começar.

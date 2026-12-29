@@ -118,6 +118,7 @@ O validador confere 40 segmentos, 16 estruturas, 640 combinações únicas, arqu
 - Botão principal precisa levar a destino real. Formulário que não envia nada se apresenta como prévia.
 - Sem mídia boa, a página nasce forte com foto real, tipografia e cor. Endereço de imagem ou vídeo nunca é inventado.
 - Site só é entregue depois de olhar captura de computador e celular, testar rolagem, toque, teclado, contraste e links.
+- Antes de entregar, testadores persona usam o site com objetivo real: apressada em 360 pixels com fonte em 200 por cento, pessoa mais velha, teclado e leitor de tela, conexão lenta e quem volta e recarrega. Defeito confirmado vira teste no checklist.
 - A régua de qualidade é obrigatória: responsividade em 360, 390, 768 e 1280 pixels, contraste calculado de cada botão e PageSpeed ou Lighthouse com meta de 100 em Performance, Acessibilidade, Boas práticas e SEO, medido 3 vezes no celular com mediana. Nota abaixo de 100 é entregue com o número real, nunca arredondada.
 
 ## Por que eu fiz isso
@@ -139,6 +140,7 @@ Deixei a auditoria completa em [docs/auditoria-da-promessa.md](docs/auditoria-da
 - [Celular, acessibilidade e velocidade](docs/celular-acessibilidade-e-velocidade.md)
 - [Confira antes de publicar](docs/conferir-antes-de-publicar.md)
 - [Régua de qualidade: responsividade, contraste e PageSpeed 100](docs/regua-de-qualidade.md)
+- [Testadores persona: usar o site como gente de verdade](docs/testadores-persona.md)
 - [Perguntas frequentes](docs/perguntas-frequentes.md)
 - [Glossário sem juridiquês de tecnologia](docs/glossario.md)
 

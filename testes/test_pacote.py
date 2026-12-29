@@ -19,10 +19,16 @@ class PacoteTest(unittest.TestCase):
             self.assertIn("Régua de qualidade obrigatória", text)
             self.assertIn("360, 390, 768 e 1280", text)
             self.assertIn("100 em Performance, Acessibilidade, Boas práticas e SEO", text)
+            self.assertIn("Testadores persona antes de dizer pronto", text)
 
     def test_regua_de_qualidade(self):
         doc = (ROOT / "docs/regua-de-qualidade.md").read_text(encoding="utf-8")
         for phrase in ("360 pixels", "4,5 para 1", "3 vezes no celular", "mediana", "sem arredondar"):
+            self.assertIn(phrase, doc)
+
+    def test_testadores_persona(self):
+        doc = (ROOT / "docs/testadores-persona.md").read_text(encoding="utf-8")
+        for phrase in ("200 por cento", "Capturas numeradas", "vira teste", "não substitui teste"):
             self.assertIn(phrase, doc)
 
     def test_demos_sem_recurso_externo(self):
